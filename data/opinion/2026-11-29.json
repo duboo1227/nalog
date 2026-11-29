@@ -1,33 +1,7 @@
 {
  "date": "2026-11-29",
- "generatedAt": "2026-11-29T08:22:32.550Z",
+ "generatedAt": "2026-11-29T10:03:44.981Z",
  "debates": [
-  {
-   "topic": [
-    "아동학대",
-    "신고"
-   ],
-   "both": true,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "학부모 출입금지로 ‘악의적 아동학대 신고’ 못 막는다",
-     "link": "https://www.chosun.com/opinion/editorial/2026/11/28/32PXOEQEDZE2ZOUDKEQODPVR4I/",
-     "pubDate": "2026-11-27T15:00:00.000Z",
-     "kind": "사설",
-     "src": "조선일보",
-     "lean": "보수"
-    },
-    {
-     "title": "무고성 아동학대 신고 대책, 신속한 사건 종결이 관건",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289311.html",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
-     "lean": "진보"
-    }
-   ]
-  },
   {
    "topic": [
     "꼬라지"
@@ -49,6 +23,31 @@
      "pubDate": "2026-11-27T09:09:00.000Z",
      "kind": "사설",
      "src": "경향신문",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "정년연장"
+   ],
+   "both": true,
+   "papers": 2,
+   "sides": [
+    {
+     "title": "청년 피눈물 외면하는 정년연장은 안된다",
+     "link": "https://www.joongang.co.kr/article/25482693",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
+     "title": "정년연장 연내 매듭짓되, 청년·소득공백 대책 빈틈없어야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289638.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
      "lean": "진보"
     }
    ]
@@ -378,6 +377,12 @@
      "link": "https://www.hankookilbo.com/news/article/A2026112913470000492",
      "pubDate": null,
      "kind": "칼럼"
+    },
+    {
+     "title": "“제주 제2공항, 허긴 헐 꺼라?”",
+     "link": "https://www.hankookilbo.com/news/article/A2026112710020003164",
+     "pubDate": null,
+     "kind": "칼럼"
     }
    ]
   },
@@ -387,6 +392,24 @@
    "lean": "진보",
    "home": "https://www.hani.co.kr/arti/opinion",
    "items": [
+    {
+     "title": "정년연장 연내 매듭짓되, 청년·소득공백 대책 빈틈없어야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289638.html",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "거꾸로 가는 금융감독 독립·소비자 보호",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289634.html",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "민주당 “분열 대신 민생” 촉구한 152명 의원 뜻 살려야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289627.html",
+     "pubDate": null,
+     "kind": "사설"
+    },
     {
      "title": "최민희 중징계 결정, ‘당내 내전’으로 이어져선 안돼",
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1289498.html",
@@ -406,22 +429,40 @@
      "kind": "사설"
     },
     {
-     "title": "미 관세 15% 선방했지만, ‘추가 인상’ 확실히 막아야",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289329.html",
+     "title": "AI와 공존하기, 시간은 없는데 갈 길은 멀다 [세상읽기]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1289642.html",
      "pubDate": null,
-     "kind": "사설"
+     "kind": "칼럼"
     },
     {
-     "title": "무고성 아동학대 신고 대책, 신속한 사건 종결이 관건",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289311.html",
+     "title": "‘스카프 아저씨’가 던진 과제 [한겨레 프리즘]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1289641.html",
      "pubDate": null,
-     "kind": "사설"
+     "kind": "칼럼"
     },
     {
-     "title": "무분별한 ‘친중-반미’ 딱지 붙이기, 국익에 무슨 도움 되나",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289143.html",
+     "title": "‘동맹 저주론’의 진실과 허구 [문정인 칼럼]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1289640.html",
      "pubDate": null,
-     "kind": "사설"
+     "kind": "칼럼"
+    },
+    {
+     "title": "내년 폭염 전 ‘고온 건강 경보시스템’ 갖추자 [김해동의 기후시민]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1289639.html",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "대통령 시계 [유레카]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1289625.html",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "MIT가 ‘시험 폐지’까지 검토하는 이유 [아침햇발]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1289615.html",
+     "pubDate": null,
+     "kind": "칼럼"
     },
     {
      "title": "소나무 800그루가 주사를 맞았다 [황금비의 수목원 가드닝 다이어리]",
@@ -470,42 +511,6 @@
      "link": "https://www.hani.co.kr/arti/opinion/column/1289321.html",
      "pubDate": null,
      "kind": "칼럼"
-    },
-    {
-     "title": "만리장성 위의 해는 어디를 비추나 [특파원 칼럼] ​",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1289320.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "‘착하게 살자’던 을사오적 [나는 역사다]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1289318.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "세련 [말글살이]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1289317.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "안재홍의 한탄과 이재명 정부 2기 외교·안보라인 [아침햇발]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1289225.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "나쁜 일자리라도 줄 테니 시간과 삶 내놓으라? [왜냐면]",
-     "link": "https://www.hani.co.kr/arti/opinion/because/1289160.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "느림은 미학이 아니다 [김은식의 이사만루]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1289148.html",
-     "pubDate": null,
-     "kind": "칼럼"
     }
    ]
   },
@@ -515,6 +520,18 @@
    "lean": "진보",
    "home": "https://www.khan.co.kr/opinion",
    "items": [
+    {
+     "title": "최민희 당원 자격 정지 중징계, 여당 내분 수습하는 정치력 발휘하길",
+     "link": "https://www.khan.co.kr/article/202611291835001/",
+     "pubDate": "2026-11-29T09:35:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "새롭지 않고 강제력도 없는 야간노동 권고안, 실효성 있겠나",
+     "link": "https://www.khan.co.kr/article/202611291815011/",
+     "pubDate": "2026-11-29T09:15:01.000Z",
+     "kind": "사설"
+    },
     {
      "title": "3명 중 1명이 교통 약자, ‘이동권 보장’되는 사회 서둘러야할 이유",
      "link": "https://www.khan.co.kr/article/202611271812001/",
@@ -526,6 +543,12 @@
      "link": "https://www.khan.co.kr/article/202611271809001/",
      "pubDate": "2026-11-27T09:09:00.000Z",
      "kind": "사설"
+    },
+    {
+     "title": "[여적]배달라이더 출입금지 아파트",
+     "link": "https://www.khan.co.kr/article/202611291815001/",
+     "pubDate": "2026-11-29T09:15:00.000Z",
+     "kind": "칼럼"
     }
    ]
   }
