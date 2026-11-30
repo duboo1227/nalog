@@ -1,24 +1,41 @@
 {
  "date": "2026-11-30",
- "generatedAt": "2026-11-30T06:32:32.564Z",
+ "generatedAt": "2026-11-30T08:57:22.900Z",
  "debates": [
+  {
+   "topic": [
+    "의원"
+   ],
+   "both": true,
+   "papers": 2,
+   "sides": [
+    {
+     "title": "법사위서 지역구 예산 물은 與 의원, 그걸 역성든 野 의원",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111734/2",
+     "pubDate": "2026-11-29T14:27:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "민주당 “분열 대신 민생” 촉구한 152명 의원 뜻 살려야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289627.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
   {
    "topic": [
     "최민희",
     "중징계",
     "내전"
    ],
-   "both": true,
-   "papers": 4,
+   "both": false,
+   "papers": 3,
    "sides": [
-    {
-     "title": "‘조작징계’ 내분 점입가경…진짜 야당 역할 언제 할 건가",
-     "link": "https://www.joongang.co.kr/article/25482993",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
     {
      "title": "최민희 중징계에 내전 치닫는 민주당... 총선 포기하겠단 건가",
      "link": "https://www.hankookilbo.com/news/article/A2026112915560004451",
@@ -47,51 +64,27 @@
   },
   {
    "topic": [
-    "정년연장"
+    "방중",
+    "임박"
    ],
-   "both": true,
+   "both": false,
    "papers": 2,
    "sides": [
     {
-     "title": "청년 피눈물 외면하는 정년연장은 안된다",
-     "link": "https://www.joongang.co.kr/article/25482693",
-     "pubDate": null,
+     "title": "金 방중 임박, ‘韓은 북핵 인질’ 최종 목표 향해 가는 北",
+     "link": "https://www.chosun.com/opinion/editorial/2026/11/30/ZBTDSAWPGBE23FL3W3MYQ3LPAU/",
+     "pubDate": "2026-11-29T15:20:00.000Z",
      "kind": "사설",
-     "src": "중앙일보",
+     "src": "조선일보",
      "lean": "보수"
     },
     {
-     "title": "정년연장 연내 매듭짓되, 청년·소득공백 대책 빈틈없어야",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289638.html",
+     "title": "북미대화 노린 김정은 방중 임박, ‘한국 패싱’ 없도록",
+     "link": "https://www.hankookilbo.com/news/article/A2026112914000001680",
      "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
-     "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "의원"
-   ],
-   "both": true,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "법사위서 지역구 예산 물은 與 의원, 그걸 역성든 野 의원",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111734/2",
-     "pubDate": "2026-11-29T14:27:00.000Z",
-     "kind": "사설",
-     "src": "동아일보",
-     "lean": "보수"
-    },
-    {
-     "title": "민주당 “분열 대신 민생” 촉구한 152명 의원 뜻 살려야",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289627.html",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
-     "lean": "진보"
+     "kind": "칼럼",
+     "src": "한국일보",
+     "lean": "중도"
     }
    ]
   }
@@ -200,128 +193,8 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [
-    {
-     "title": "김정은 핵보유국 지위 노리는데 ‘북핵은 방어용’이라니",
-     "link": "https://www.joongang.co.kr/article/25482996",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "‘조작징계’ 내분 점입가경…진짜 야당 역할 언제 할 건가",
-     "link": "https://www.joongang.co.kr/article/25482993",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "청와대, 미래기금 정당하다면 학계 제안 토론회서 입증하라",
-     "link": "https://www.joongang.co.kr/article/25482990",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "청년 피눈물 외면하는 정년연장은 안된다",
-     "link": "https://www.joongang.co.kr/article/25482693",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "여권 추천해 대통령이 임명하는 특검, 공정한 수사 가능한가",
-     "link": "https://www.joongang.co.kr/article/25482425",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "“미래기금 104조는 빚으로 만든 재정 저수지”…학계 집단성명",
-     "link": "https://www.joongang.co.kr/article/25482422",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "[한 컷] 바다를 나온 잠수함",
-     "link": "https://www.joongang.co.kr/article/25482944",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "민주당이 쫓아내려는 판사, 민주당이 사랑했던 판사",
-     "link": "https://www.joongang.co.kr/article/25482987",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "더 자주 보게 될 러시아 핵폭격기",
-     "link": "https://www.joongang.co.kr/article/25482985",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "상어·스카프 아저씨 ‘알현’ 열풍…사람들은 왜 사서 고생하나",
-     "link": "https://www.joongang.co.kr/article/25482983",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "한·일 두 여당의 징계가 남긴 것",
-     "link": "https://www.joongang.co.kr/article/25482982",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "파브르가 미처 보지 못한 하늘",
-     "link": "https://www.joongang.co.kr/article/25482978",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "대법원장 탄핵의 종착점",
-     "link": "https://www.joongang.co.kr/article/25482975",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "1939년 겨울전쟁",
-     "link": "https://www.joongang.co.kr/article/25482974",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "정년 연장이 청년 입사 기회 빼앗아선 안 돼",
-     "link": "https://www.joongang.co.kr/article/25482971",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "칼로리 디플레이션",
-     "link": "https://www.joongang.co.kr/article/25482970",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "격변의 시장, 한국 자동차의 생존법",
-     "link": "https://www.joongang.co.kr/article/25482967",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "떨고 있는 일본 자동차",
-     "link": "https://www.joongang.co.kr/article/25482966",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
-     "link": "https://www.joongang.co.kr/article/25400758",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
-     "link": "https://www.joongang.co.kr/article/25394046",
-     "pubDate": null,
-     "kind": "칼럼"
-    }
-   ]
+   "items": [],
+   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
   },
   {
    "id": "donga",
@@ -496,7 +369,13 @@
      "kind": "사설"
     },
     {
-     "title": "파산한 회사에 남아 서로를 지키는 사람들 [6411의 목소리]",
+     "title": "‘진짜 같은 가짜’가 넘치는 시대의 언론 [저널리즘책무실]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1289784.html",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "회사 파산했대요, 우리 147명은 매일 출근…그런데 너무 행복합니다 [6411의 목소리]",
      "link": "https://www.hani.co.kr/arti/opinion/column/1289669.html",
      "pubDate": null,
      "kind": "칼럼"
@@ -572,12 +451,6 @@
      "link": "https://www.hani.co.kr/arti/opinion/column/1289366.html",
      "pubDate": null,
      "kind": "칼럼"
-    },
-    {
-     "title": "조희대 아니면 신천지 [슬기로운 기자생활]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1289323.html",
-     "pubDate": null,
-     "kind": "칼럼"
     }
    ]
   },
@@ -604,6 +477,12 @@
      "link": "https://www.khan.co.kr/article/202611291815011/",
      "pubDate": "2026-11-29T09:15:01.000Z",
      "kind": "사설"
+    },
+    {
+     "title": "[김민아 칼럼]‘국정원장 강금실’ 문제 삼는 이들에게",
+     "link": "https://www.khan.co.kr/article/202611301610001/",
+     "pubDate": "2026-11-30T07:10:00.000Z",
+     "kind": "칼럼"
     },
     {
      "title": "‘2026 자랑스러운 성균언론인상’ 언론 부문에 김용준·권남근씨",
