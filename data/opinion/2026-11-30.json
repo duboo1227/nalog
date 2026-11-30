@@ -1,12 +1,12 @@
 {
  "date": "2026-11-30",
- "generatedAt": "2026-11-30T12:19:11.414Z",
+ "generatedAt": "2026-11-30T14:37:00.066Z",
  "debates": [
   {
    "topic": [
     "방중",
     "김정",
-    "이라니"
+    "북핵"
    ],
    "both": true,
    "papers": 6,
@@ -15,6 +15,14 @@
      "title": "반도체 공급 부족도, 車 생산량 감소도 “과잉생산”이라니…",
      "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111732/2",
      "pubDate": "2026-11-29T14:24:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "김정은 첫 국빈 방중… 분수령 맞은 李 북핵 외교",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118697/2",
+     "pubDate": "2026-11-30T14:30:00.000Z",
      "kind": "사설",
      "src": "동아일보",
      "lean": "보수"
@@ -62,6 +70,49 @@
     {
      "title": "가장 안전해야 할 학교에서 ‘스토커 흉기 난동’이라니",
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1289805.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "대법원장",
+    "탄핵",
+    "법관대표회"
+   ],
+   "both": true,
+   "papers": 4,
+   "sides": [
+    {
+     "title": "대법원장 탄핵 반대 입장 표명한 법관대표회의",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118699/2",
+     "pubDate": "2026-11-30T14:27:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "대법원장 탄핵의 종착점",
+     "link": "https://www.joongang.co.kr/article/25482975",
+     "pubDate": null,
+     "kind": "칼럼",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
+     "title": "대법원장 탄핵 비판한 법관대표들, 사법불신 자성해야 공감 얻을 것",
+     "link": "https://www.khan.co.kr/article/202611302039001/",
+     "pubDate": "2026-11-30T11:39:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    },
+    {
+     "title": "사법부 자성 빠진 법관대표회의, 실망스럽다",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289851.html",
      "pubDate": null,
      "kind": "사설",
      "src": "한겨레",
@@ -189,6 +240,30 @@
      "kind": "사설"
     },
     {
+     "title": "[김국현의 과학기술 유행어 도감] [24] AI 버블?",
+     "link": "https://www.chosun.com/opinion/specialist_column/2026/11/30/UQJIIJFD25BUVJAGCYW6KP3XEI/",
+     "pubDate": "2026-11-30T14:36:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[김교석의 남자의 물건] [47] 묶지 않아도 멋은 풀리지 않는다",
+     "link": "https://www.chosun.com/opinion/specialist_column/2026/11/30/L3V2RSM7VZGVBPD5UNFSGLMDIE/",
+     "pubDate": "2026-11-30T14:34:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[유덕종의 아디스 레터] 봉사는 거창하거나 멀리 있는 게 아닙니다",
+     "link": "https://www.chosun.com/opinion/specialist_column/2026/11/30/GFCDPMK2ZNATZAE7YBZ6DB3B24/",
+     "pubDate": "2026-11-30T14:32:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[기고] 사관학교 통폐합, 매년 4.5조원 날리는 ‘불량 안보 상품’",
+     "link": "https://www.chosun.com/opinion/contribution/2026/11/30/43AFZWGYGVAJ5G4YW3SWJ3WPUE/",
+     "pubDate": "2026-11-30T14:30:00.000Z",
+     "kind": "칼럼"
+    },
+    {
      "title": "[만물상] 유독 쉽게 닳는 민주당 신발",
      "link": "https://www.chosun.com/opinion/manmulsang/2026/11/30/ADSHY6A6NFGWRKJII4XN3IKDUE/",
      "pubDate": "2026-11-30T11:32:37.000Z",
@@ -311,7 +386,7 @@
      "kind": "칼럼"
     },
     {
-     "title": "상어·스카프 아저씨 ‘알현’ 열풍…사람들은 왜 사서 고생하나",
+     "title": "상어·스카프 아저씨 ‘알현’ 열풍…사람들은 왜 사서 고생하나 [문소영의 문화가 암시하는 사회]",
      "link": "https://www.joongang.co.kr/article/25482983",
      "pubDate": null,
      "kind": "칼럼"
@@ -385,6 +460,24 @@
    "home": "https://www.donga.com/news/Opinion",
    "items": [
     {
+     "title": "김정은 첫 국빈 방중… 분수령 맞은 李 북핵 외교",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118697/2",
+     "pubDate": "2026-11-30T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "대법원장 탄핵 반대 입장 표명한 법관대표회의",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118699/2",
+     "pubDate": "2026-11-30T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "5대 산업 절반 불과한 AI 수출 고용창출 효과… ‘소부장’ 키워야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118701/2",
+     "pubDate": "2026-11-30T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
      "title": "李 “기업을 선수로 내세운 국가 경쟁”… 속도전 여건 조성을",
      "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111730/2",
      "pubDate": "2026-11-29T14:30:00.000Z",
@@ -403,6 +496,78 @@
      "kind": "사설"
     },
     {
+     "title": "[이철희 칼럼]‘센터’ 내준 트럼프, 퇴각 나선 미국",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118646/2",
+     "pubDate": "2026-11-30T14:21:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[횡설수설/김준일]최민희",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118644/2",
+     "pubDate": "2026-11-30T14:18:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[오늘과 내일/이상훈]1년 만에 3배 오른 ‘예측불가’ 종부세",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118704/2",
+     "pubDate": "2026-11-30T14:15:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[광화문에서/조권형]특검·탄핵에 밀린 ‘주택 3법’ 무색해져 버린 먹사니즘",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118648/2",
+     "pubDate": "2026-11-30T14:12:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[고양이 눈]만실",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118641/2",
+     "pubDate": "2026-11-30T14:09:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "군대를 두려워한 비극[임용한의 전쟁사]〈444〉",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118694/2",
+     "pubDate": "2026-11-30T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "고기 대신한 두부, 들풀을 나물로 바꾼 된장… K밥상에는 ‘□’ 있었다[강인욱의 세상만사의 기원]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118419/2",
+     "pubDate": "2026-11-30T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "아무도 대신 써 주지 않던 시간의 성취, 교향곡[허명현의 클래식이 뭐라고]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118385/2",
+     "pubDate": "2026-11-30T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "짧은 시간이 긴 기억으로 남는 이유[이기진의 만만한 과학]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118382/2",
+     "pubDate": "2026-11-30T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[신문과 놀자!/이야기로 배우는 쉬운 경제]매달 ‘OOO데이’… 유행보다 ‘가치’를 선물하세요",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118056/2",
+     "pubDate": "2026-11-30T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[신문과 놀자!/피플 in 뉴스]‘반도체 핵심 이론’ 양자역학 연구 이끈 닐스 보어",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118034/2",
+     "pubDate": "2026-11-30T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[신문과 놀자!/미션 나의 문해력]녹초, 녹초(綠草)",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118052/2",
+     "pubDate": "2026-11-30T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
      "title": "[천광암 칼럼]美도, 獨도 한 번도 없었던 대법관 파면",
      "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111939/2",
      "pubDate": "2026-11-29T14:21:00.000Z",
@@ -412,54 +577,6 @@
      "title": "[횡설수설/박희창]‘증시 구원투수’ 증안펀드",
      "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111937/2",
      "pubDate": "2026-11-29T14:18:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[광화문에서/장관석]AI 부정엔 엄격한 잣대, 문제 파는 교사에겐",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111767/2",
-     "pubDate": "2026-11-29T14:15:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[특파원 칼럼/신진우]트럼프는 졌지만, 트럼프 사람들은 남았다",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111737/2",
-     "pubDate": "2026-11-29T14:12:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[고양이 눈]친환경 인테리어",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111761/2",
-     "pubDate": "2026-11-29T14:06:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "알 수 없는 인생을 사랑하는 법[내가 만난 명문장/장성철]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111727/2",
-     "pubDate": "2026-11-29T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "붕어빵 장사의 환상을 버리고 싶지 않은 마음[2030세상/배윤슬]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111700/2",
-     "pubDate": "2026-11-29T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "가난과 품위에 대한 ‘갈라치기’… 남루한 일상도 숭고할 수 있다[김영민의 본다는 것은]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111698/2",
-     "pubDate": "2026-11-29T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "왕의 술에서 명품 선물로, 코냑은 왜 비쌀까[정기범의 본 아페티]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111707/2",
-     "pubDate": "2026-11-29T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "퇴직 후 새로운 사람들과 가까워지지 못하는 이유[정경아의 퇴직생활백서]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111709/2",
-     "pubDate": "2026-11-29T14:00:00.000Z",
      "kind": "칼럼"
     }
    ]
@@ -507,14 +624,14 @@
      "kind": "칼럼"
     },
     {
-     "title": "모든 것은 기세다, 라우럴!",
-     "link": "https://www.hankookilbo.com/news/article/A2026112913470000492",
+     "title": "'내란 극복' 초라하게 만든 집권당의 내분",
+     "link": "https://www.hankookilbo.com/news/article/A2026112812110005228",
      "pubDate": null,
      "kind": "칼럼"
     },
     {
-     "title": "'내란 극복' 초라하게 만든 집권당의 내분",
-     "link": "https://www.hankookilbo.com/news/article/A2026112812110005228",
+     "title": "모든 것은 기세다, 라우럴!",
+     "link": "https://www.hankookilbo.com/news/article/A2026112913470000492",
      "pubDate": null,
      "kind": "칼럼"
     }

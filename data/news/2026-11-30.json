@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generatedAt": "2026-11-30T12:19:09.512Z",
+ "generatedAt": "2026-11-30T14:36:49.987Z",
  "core": [
   {
    "title": "이재근의 첫 선택은…차기 국민은행장에 72년생 서기원 부행장",
@@ -147,9 +147,19 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kNWI3Zk5yZjBLLVhHMWE5UHYxSklacGpvR2VhN2loRm9rRU5oMXhPa2ZxcFhIU3AtNW5pdmlqMTZ2VHJsbU9lZzgwaFdfZHYwT05vQWhn?oc=5"
     },
     {
+     "src": "조선일보",
+     "title": "[마켓뷰] 돌아온 외국인·증안펀드 확대 기대… 코스피, 5220선 회복",
+     "link": "https://www.chosun.com/economy/stock-finance/2026/11/30/GIZDQMLFMU4TEZLDMJSWCMRSGM/"
+    },
+    {
      "src": "동아일보",
-     "title": "증안펀드 증액, 시장안정 기대감에 코스피 5000 회복",
+     "title": "증안펀드 증액, 시장안정 기대감에 코스피 5000선 회복",
      "link": "https://www.donga.com/news/Economy/article/all/20261130/135116153/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "“美 훈풍·증안펀드에 날았다”…코스피, 6%대 급등해 5220선 마감",
+     "link": "https://www.donga.com/news/Economy/article/all/20261130/135116020/1"
     },
     {
      "src": "동아일보",
@@ -167,7 +177,7 @@
      "link": "https://www.yna.co.kr/view/AKR20261130129300008"
     }
    ],
-   "_size": 6
+   "_size": 8
   },
   {
    "title": "1주택 종부세, 공시가 14억까진 안 낸다…넘으면 거주 따라 차등(종합)",
@@ -929,7 +939,7 @@
    ],
    "topsFrom": "page",
    "added": 19,
-   "kept": 49
+   "kept": 48
   },
   {
    "id": "mk",
@@ -937,6 +947,13 @@
    "home": "https://www.mk.co.kr/news/economy/",
    "via": "rss",
    "items": [
+    {
+     "title": "경제성장보다 더 불어나는 정부 지출…2030년 나랏돈 1000조 넘게 쓴다",
+     "link": "https://www.mk.co.kr/news/economy/12222125",
+     "pubDate": "2026-11-30T13:19:11.000Z",
+     "n": 1,
+     "score": 2
+    },
     {
      "title": "'비거주 종부세 공제 12억' 정부 원안 유지",
      "link": "https://www.mk.co.kr/news/economy/12222030",
@@ -1001,13 +1018,6 @@
      "score": 0
     },
     {
-     "title": "\"한정된 재원에 과잉 복지 … 이대로면 佛 전철 밟을판\"",
-     "link": "https://www.mk.co.kr/news/economy/12221940",
-     "pubDate": "2026-11-30T08:36:25.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
      "title": "10월까지 국세 수입 432조 … 작년보다 101조 늘며 '최대'",
      "link": "https://www.mk.co.kr/news/economy/12221941",
      "pubDate": "2026-11-30T08:36:25.000Z",
@@ -1015,11 +1025,18 @@
      "score": 5
     },
     {
+     "title": "\"한정된 재원에 과잉 복지 … 이대로면 佛 전철 밟을판\"",
+     "link": "https://www.mk.co.kr/news/economy/12221940",
+     "pubDate": "2026-11-30T08:36:25.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
      "title": "GDP성장보다 빨리 느는 복지비용…정부 의무지출 80조 더 들어",
      "link": "https://www.mk.co.kr/news/economy/12221939",
      "pubDate": "2026-11-30T08:36:24.000Z",
      "n": 1,
-     "score": 4.5
+     "score": 2.5
     },
     {
      "title": "\"AI가 부품 불량 판별하니 정확도 100%\"",
@@ -1500,11 +1517,11 @@
    ],
    "tops": [
     {
-     "title": "GDP성장보다 빨리 느는 복지비용 … 정부 의무지출 80조 더 들어",
-     "link": "https://www.mk.co.kr/news/economy/12221939",
-     "pubDate": "2026-11-30T08:36:24.000Z",
+     "title": "경제성장보다 더 불어나는 정부 지출 … 2030년 나랏돈 1000조 넘게 쓴다",
+     "link": "https://www.mk.co.kr/news/economy/12222125",
+     "pubDate": "2026-11-30T13:19:11.000Z",
      "n": 1,
-     "score": 4.5
+     "score": 2
     },
     {
      "title": "10월까지 국세 수입 432조 … 작년보다 101조 늘며 '최대'",
@@ -1523,7 +1540,7 @@
    ],
    "topsFrom": "page",
    "added": 46,
-   "kept": 39
+   "kept": 40
   },
   {
    "id": "chosun",
@@ -1531,6 +1548,20 @@
    "home": "https://www.chosun.com/economy/",
    "via": "rss",
    "items": [
+    {
+     "title": "與 “법관대표회의, 국민보다 조희대 대법원장 안위 선택”",
+     "link": "https://www.chosun.com/economy/economy_general/2026/11/30/MRTGKZTFGNSDGYRXMVRWMZLGMQ/",
+     "pubDate": "2026-11-30T13:35:12.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "수능 부정행위시 ’10년 응시 제한’ 법안… 국회 소위 통과",
+     "link": "https://www.chosun.com/economy/economy_general/2026/11/30/MRQTSMZSGUYWCNJXMVSTEMDBGA/",
+     "pubDate": "2026-11-30T12:30:17.000Z",
+     "n": 1,
+     "score": 0
+    },
     {
      "title": "인터넷우체국 유출 73만여 명으로 불어나… 2차 피해 우려",
      "link": "https://www.chosun.com/economy/tech_it/2026/11/30/RHLPYDPBYBFRVDUOISQCULYE7A/",
@@ -1840,13 +1871,6 @@
      "score": 0
     },
     {
-     "title": "[마켓뷰] 돌아온 외국인·증안펀드 확대 기대… 코스피, 5220선 회복",
-     "link": "https://www.chosun.com/economy/stock-finance/2026/11/30/GIZDQMLFMU4TEZLDMJSWCMRSGM/",
-     "pubDate": "2026-11-30T06:53:04.000Z",
-     "n": 2,
-     "score": 4.5
-    },
-    {
      "title": "IPARK현산, 서울 방화2구역·전남광주 산수2구역 재개발 동시 수주",
      "link": "https://www.chosun.com/economy/real_estate/2026/11/30/MI2DOMZSGYZGGY3GGY3TSODCGI/",
      "pubDate": "2026-11-30T06:47:04.000Z",
@@ -1945,11 +1969,11 @@
      "score": 0.8
     },
     {
-     "title": "‘AI 예언자’가 찍은 하이닉스 “새 시대의 엔비디아 될 것”",
+     "title": "“SK하이닉스는 강화학습 시대의 엔비디아”...월가의 이단아가 찍은 이유는",
      "link": "https://www.chosun.com/economy/tech_it/2026/11/30/K4Y2AOMWQZA2HHFZPRUF4LGWYI/",
      "pubDate": "2026-11-30T05:54:37.000Z",
      "n": 1,
-     "score": 0.8
+     "score": 0
     },
     {
      "title": "불교여성개발원 창립 26주년…제14대 남동현 원장 취임",
@@ -2113,13 +2137,6 @@
      "score": 0
     },
     {
-     "title": "내년 5월부터 잠자는 카드 포인트, 지역사랑상품권으로 바꿔 쓴다",
-     "link": "https://www.chosun.com/economy/economy_general/2026/11/30/A5ZHIQVT4NHT5MKEKGTZ666ELE/",
-     "pubDate": "2026-11-30T03:00:00.000Z",
-     "n": 4,
-     "score": 9
-    },
-    {
      "title": "ELS 고위험 경고 강화된다…원금 손실 기준선 10%포인트 이내 접근 땐 사전 경고",
      "link": "https://www.chosun.com/economy/economy_general/2026/11/30/OBUPHZ5V4ZDARGLJQRJVG6WBWE/",
      "pubDate": "2026-11-30T03:00:00.000Z",
@@ -2127,18 +2144,11 @@
      "score": 0
     },
     {
-     "title": "온누리상품권 사용처, 수도권 번화가 쏠림 막는다",
-     "link": "https://www.chosun.com/economy/2026/11/30/P7AGLUFCFBBQDIJUU5Y37FWVSM/",
+     "title": "내년 5월부터 잠자는 카드 포인트, 지역사랑상품권으로 바꿔 쓴다",
+     "link": "https://www.chosun.com/economy/economy_general/2026/11/30/A5ZHIQVT4NHT5MKEKGTZ666ELE/",
      "pubDate": "2026-11-30T03:00:00.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "ELS 낙인 배리어 10%P 내 접근하면 증권사가 먼저 알린다",
-     "link": "https://www.chosun.com/economy/stock-finance/2026/11/30/MRRTSNZZMZTDIYRSHBSTQZLCGU/",
-     "pubDate": "2026-11-30T03:00:00.000Z",
-     "n": 1,
-     "score": 0
+     "n": 4,
+     "score": 9
     }
    ],
    "tops": [
@@ -2174,6 +2184,13 @@
    "home": "https://www.donga.com/news/Economy",
    "via": "rss",
    "items": [
+    {
+     "title": "한국인이 日제약사 대표로 10년…“성공 꿈꾸는가, 3가지를 갖춰라”",
+     "link": "https://www.donga.com/news/Inter/article/all/20261130/135118675/1",
+     "pubDate": "2026-11-30T13:19:00.000Z",
+     "n": 1,
+     "score": 0
+    },
     {
      "title": "우체국 해킹에 73만명 정보유출…주소-전번 등 피싱 피해 우려",
      "link": "https://www.donga.com/news/Economy/article/all/20261130/135118245/1",
@@ -2360,8 +2377,8 @@
      "title": "“美 훈풍·증안펀드에 날았다”…코스피, 6%대 급등해 5220선 마감",
      "link": "https://www.donga.com/news/Economy/article/all/20261130/135116020/1",
      "pubDate": "2026-11-30T06:48:59.000Z",
-     "n": 2,
-     "score": 4.5
+     "n": 4,
+     "score": 12.5
     },
     {
      "title": "경기·인천~서울 잇는 광역버스 6개 노선 신설…내년부터 운행",
@@ -2658,13 +2675,6 @@
      "score": 0
     },
     {
-     "title": "코스피, 美 훈풍·증안펀드 기대감에 2%대 상승 출발…5000선 회복",
-     "link": "https://www.donga.com/news/Economy/article/all/20261130/135113048/1",
-     "pubDate": "2026-11-30T00:37:31.000Z",
-     "n": 4,
-     "score": 12.5
-    },
-    {
      "title": "‘쉬었음’ 청년 10명 중 8명 “일해봤다”…조기퇴사 31% “여건 불만”",
      "link": "https://www.donga.com/news/Economy/article/all/20261130/135112793/1",
      "pubDate": "2026-11-30T00:11:46.000Z",
@@ -2768,13 +2778,6 @@
      "pubDate": "2026-11-29T19:30:00.000Z",
      "n": 1,
      "score": 0
-    },
-    {
-     "title": "상담-바다 요가… 감정노동 직원에 휴식 선물",
-     "link": "https://www.donga.com/news/Economy/article/all/20261128/135105160/2",
-     "pubDate": "2026-11-29T19:30:00.000Z",
-     "n": 1,
-     "score": 0
     }
    ],
    "tops": [
@@ -2801,8 +2804,8 @@
     }
    ],
    "topsFrom": "page",
-   "added": 47,
-   "kept": 43
+   "added": 48,
+   "kept": 42
   },
   {
    "id": "hankyung",
@@ -2962,14 +2965,14 @@
      "link": "https://www.hankyung.com/article/2026112975067",
      "pubDate": "2026-11-29T13:13:26.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "내 노후자금 어쩌나…\"국민연금, 석 달 만에 202조 날아갔다\"",
      "link": "https://www.hankyung.com/article/2026112974877",
      "pubDate": "2026-11-29T12:37:20.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "10조원대 증안펀드 납입 결정…20조원대 확대도 검토",
@@ -3230,13 +3233,6 @@
      "score": 2.8
     },
     {
-     "title": "무협 “수출 1조달러 시대, 교역 다변화·차세대 산업 육성을”",
-     "link": "https://www.sedaily.com/article/20120848",
-     "pubDate": "2026-11-30T08:43:11.000Z",
-     "n": 2,
-     "score": 5.5
-    },
-    {
      "title": "70년대생 은행장 발탁 세대교체 바람 거세다",
      "link": "https://www.sedaily.com/article/20120844",
      "pubDate": "2026-11-30T08:40:52.000Z",
@@ -3270,6 +3266,13 @@
      "pubDate": "2026-11-30T08:46:19.000Z",
      "n": 1,
      "score": 1.5
+    },
+    {
+     "title": "무협 “수출 1조달러 시대, 교역 다변화·차세대 산업 육성을”",
+     "link": "https://www.sedaily.com/article/20120848",
+     "pubDate": "2026-11-30T08:43:11.000Z",
+     "n": 2,
+     "score": 5.5
     },
     {
      "title": "재계가 띄운 韓日 경제연대…양국 국회가 뒷받침",
@@ -3716,8 +3719,8 @@
     }
    ],
    "topsFrom": "page",
-   "added": 28,
-   "kept": 47
+   "added": 27,
+   "kept": 48
   },
   {
    "id": "yna",
