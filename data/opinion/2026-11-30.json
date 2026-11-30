@@ -1,7 +1,102 @@
 {
  "date": "2026-11-30",
- "generatedAt": "2026-11-30T08:57:22.900Z",
+ "generatedAt": "2026-11-30T10:38:19.740Z",
  "debates": [
+  {
+   "topic": [
+    "방중",
+    "임박",
+    "김정"
+   ],
+   "both": true,
+   "papers": 3,
+   "sides": [
+    {
+     "title": "金 방중 임박, ‘韓은 북핵 인질’ 최종 목표 향해 가는 北",
+     "link": "https://www.chosun.com/opinion/editorial/2026/11/30/ZBTDSAWPGBE23FL3W3MYQ3LPAU/",
+     "pubDate": "2026-11-29T15:20:00.000Z",
+     "kind": "사설",
+     "src": "조선일보",
+     "lean": "보수"
+    },
+    {
+     "title": "북미대화 노린 김정은 방중 임박, ‘한국 패싱’ 없도록",
+     "link": "https://www.hankookilbo.com/news/article/A2026112914000001680",
+     "pubDate": null,
+     "kind": "칼럼",
+     "src": "한국일보",
+     "lean": "중도"
+    },
+    {
+     "title": "김정은 국빈 방중, 전략적 가치 키우는 북에 냉철하게 대응해야",
+     "link": "https://www.khan.co.kr/article/202611301810011/",
+     "pubDate": "2026-11-30T09:10:01.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "반도체",
+    "감소",
+    "이라니"
+   ],
+   "both": true,
+   "papers": 3,
+   "sides": [
+    {
+     "title": "반도체 공급 부족도, 車 생산량 감소도 “과잉생산”이라니…",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111732/2",
+     "pubDate": "2026-11-29T14:24:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "6년만의 소비 최대폭 감소, 반도체 낙수효과만 기다릴 때 아니다",
+     "link": "https://www.khan.co.kr/article/202611301810001/",
+     "pubDate": "2026-11-30T09:10:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    },
+    {
+     "title": "가장 안전해야 할 학교에서 ‘스토커 흉기 난동’이라니",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289805.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "증안펀드"
+   ],
+   "both": true,
+   "papers": 2,
+   "sides": [
+    {
+     "title": "폭등장서 국민연금 족쇄, 폭락장선 증안펀드 팔 비틀기",
+     "link": "https://www.chosun.com/opinion/editorial/2026/11/30/YZWZHMQJOZCGXOTNDOW3QDETPI/",
+     "pubDate": "2026-11-29T15:00:00.000Z",
+     "kind": "사설",
+     "src": "조선일보",
+     "lean": "보수"
+    },
+    {
+     "title": "증안펀드 효과는 단기, 증시 체질 개선에 주력해야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289814.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
   {
    "topic": [
     "의원"
@@ -30,11 +125,10 @@
   {
    "topic": [
     "최민희",
-    "중징계",
-    "내전"
+    "중징계"
    ],
    "both": false,
-   "papers": 3,
+   "papers": 2,
    "sides": [
     {
      "title": "최민희 중징계에 내전 치닫는 민주당... 총선 포기하겠단 건가",
@@ -51,40 +145,6 @@
      "kind": "사설",
      "src": "경향신문",
      "lean": "진보"
-    },
-    {
-     "title": "최민희 중징계 결정, ‘당내 내전’으로 이어져선 안돼",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289498.html",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
-     "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "방중",
-    "임박"
-   ],
-   "both": false,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "金 방중 임박, ‘韓은 북핵 인질’ 최종 목표 향해 가는 北",
-     "link": "https://www.chosun.com/opinion/editorial/2026/11/30/ZBTDSAWPGBE23FL3W3MYQ3LPAU/",
-     "pubDate": "2026-11-29T15:20:00.000Z",
-     "kind": "사설",
-     "src": "조선일보",
-     "lean": "보수"
-    },
-    {
-     "title": "북미대화 노린 김정은 방중 임박, ‘한국 패싱’ 없도록",
-     "link": "https://www.hankookilbo.com/news/article/A2026112914000001680",
-     "pubDate": null,
-     "kind": "칼럼",
-     "src": "한국일보",
-     "lean": "중도"
     }
    ]
   }
@@ -307,8 +367,20 @@
      "kind": "칼럼"
     },
     {
+     "title": "그래도 대학은 나와야 할까",
+     "link": "https://www.hankookilbo.com/news/article/A2026113017110004173",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
      "title": "보호주의 진영화와 신뢰가치사슬의 미래",
      "link": "https://www.hankookilbo.com/news/article/A2026112911220001818",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "김주애의 스키복",
+     "link": "https://www.hankookilbo.com/news/article/A2026112910570005681",
      "pubDate": null,
      "kind": "칼럼"
     },
@@ -333,6 +405,24 @@
    "home": "https://www.hani.co.kr/arti/opinion",
    "items": [
     {
+     "title": "당 스스로 못 풀고 결국 법정 가는 국힘 ‘조작 징계’ 논란",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289830.html",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "증안펀드 효과는 단기, 증시 체질 개선에 주력해야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289814.html",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "가장 안전해야 할 학교에서 ‘스토커 흉기 난동’이라니",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289805.html",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
      "title": "정년연장 연내 매듭짓되, 청년·소득공백 대책 빈틈없어야",
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1289638.html",
      "pubDate": null,
@@ -351,22 +441,46 @@
      "kind": "사설"
     },
     {
-     "title": "최민희 중징계 결정, ‘당내 내전’으로 이어져선 안돼",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289498.html",
+     "title": "미래대응기금, 양극화 해소 마중물 삼을 때 [뉴스룸에서]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1289843.html",
      "pubDate": null,
-     "kind": "사설"
+     "kind": "칼럼"
     },
     {
-     "title": "학교 비정규직 총파업, 정부는 책임감 있게 대화 나서야",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289482.html",
+     "title": "시민 목소리, 형식적 반영 넘어 정책이 되는 길 [왜냐면]",
+     "link": "https://www.hani.co.kr/arti/opinion/because/1289842.html",
      "pubDate": null,
-     "kind": "사설"
+     "kind": "칼럼"
     },
     {
-     "title": "‘낙수효과’ 아직인데 금리는 상승, 취약층 보호해야",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289337.html",
+     "title": "S대 콤플렉스 벗고 ‘세상 단 하나인 나’를 만나다 [왜냐면]",
+     "link": "https://www.hani.co.kr/arti/opinion/because/1289841.html",
      "pubDate": null,
-     "kind": "사설"
+     "kind": "칼럼"
+    },
+    {
+     "title": "휠체어석 샀는데 전용공간 대신 의자가 있었다 [왜냐면]",
+     "link": "https://www.hani.co.kr/arti/opinion/because/1289840.html",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "재생에너지로 전환하는 길…석유가 여전히 필요한 까닭 [왜냐면]",
+     "link": "https://www.hani.co.kr/arti/opinion/because/1289839.html",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "양모와 석탄과 유토피아 [똑똑! 한국사회]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1289837.html",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "팡파르와 혁명 [유레카]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1289806.html",
+     "pubDate": null,
+     "kind": "칼럼"
     },
     {
      "title": "‘진짜 같은 가짜’가 넘치는 시대의 언론 [저널리즘책무실]",
@@ -409,48 +523,6 @@
      "link": "https://www.hani.co.kr/arti/opinion/column/1289639.html",
      "pubDate": null,
      "kind": "칼럼"
-    },
-    {
-     "title": "대통령 시계 [유레카]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1289625.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "MIT가 ‘시험 폐지’까지 검토하는 이유 [아침햇발]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1289615.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "소나무 800그루가 주사를 맞았다 [황금비의 수목원 가드닝 다이어리]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1289612.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "우리를 살게 하는 작은 기적 [서울 말고]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1289607.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "비상금의 소중함 [뉴노멀-2030 빅데이터]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1289601.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "우리는 ‘디거’의 결말을 피할 수 있을까 [제정임의 탐조등]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1289367.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "존엄하게 죽을 권리 위한 아우성 커지길",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1289366.html",
-     "pubDate": null,
-     "kind": "칼럼"
     }
    ]
   },
@@ -460,6 +532,18 @@
    "lean": "진보",
    "home": "https://www.khan.co.kr/opinion",
    "items": [
+    {
+     "title": "김정은 국빈 방중, 전략적 가치 키우는 북에 냉철하게 대응해야",
+     "link": "https://www.khan.co.kr/article/202611301810011/",
+     "pubDate": "2026-11-30T09:10:01.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "6년만의 소비 최대폭 감소, 반도체 낙수효과만 기다릴 때 아니다",
+     "link": "https://www.khan.co.kr/article/202611301810001/",
+     "pubDate": "2026-11-30T09:10:00.000Z",
+     "kind": "사설"
+    },
     {
      "title": "서울 아파트값 하락 추세, 전월세 안정에도 만전 기해야",
      "link": "https://www.khan.co.kr/article/202611291905001/",
@@ -477,6 +561,12 @@
      "link": "https://www.khan.co.kr/article/202611291815011/",
      "pubDate": "2026-11-29T09:15:01.000Z",
      "kind": "사설"
+    },
+    {
+     "title": "[여적]사라지는 ‘혼외 출생자’",
+     "link": "https://www.khan.co.kr/article/202611301830001/",
+     "pubDate": "2026-11-30T09:30:00.000Z",
+     "kind": "칼럼"
     },
     {
      "title": "[김민아 칼럼]‘국정원장 강금실’ 문제 삼는 이들에게",
