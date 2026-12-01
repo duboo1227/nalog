@@ -1,15 +1,15 @@
 {
  "date": "2026-12-02",
- "generatedAt": "2026-12-01T15:28:37.424Z",
+ "generatedAt": "2026-12-01T22:54:29.031Z",
  "debates": [
   {
    "topic": [
     "탄핵",
-    "대법원장",
-    "법관대표회"
+    "반대",
+    "대법원장"
    ],
    "both": true,
-   "papers": 6,
+   "papers": 5,
    "sides": [
     {
      "title": "대법원장 탄핵 반대 입장 표명한 법관대표회의",
@@ -28,25 +28,17 @@
      "lean": "보수"
     },
     {
-     "title": "반도체 세수로 국민에게 보너스 나줘주자는 여당 대표",
-     "link": "https://www.joongang.co.kr/article/25483389",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
-     "title": "대법원장 탄핵 반대, 법관 절대다수 의견 무겁게 받아들여야",
-     "link": "https://www.joongang.co.kr/article/25483394",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
      "title": "법관대표들 “부당한 탄핵 시도 반대”, 반민주 폭거 멈추란 경고",
      "link": "https://www.chosun.com/opinion/editorial/2026/12/01/ADNFTMIWLNGZVHBQJ4EWLEKKZQ/",
      "pubDate": "2026-11-30T15:20:00.000Z",
+     "kind": "사설",
+     "src": "조선일보",
+     "lean": "보수"
+    },
+    {
+     "title": "정권 바뀌면 감사도 반대로 뒤집혀, 감사원 문 닫아야",
+     "link": "https://www.chosun.com/opinion/editorial/2026/12/02/XOACOLGO55G6LNVFMZJUPZZS2M/",
+     "pubDate": "2026-12-01T15:00:00.000Z",
      "kind": "사설",
      "src": "조선일보",
      "lean": "보수"
@@ -68,59 +60,16 @@
      "lean": "중도"
     },
     {
-     "title": "6년만의 소비 최대폭 감소, 반도체 낙수효과만 기다릴 때 아니다",
-     "link": "https://www.khan.co.kr/article/202611301810001/",
-     "pubDate": "2026-11-30T09:10:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "국빈",
-    "김정",
-    "방중"
-   ],
-   "both": true,
-   "papers": 5,
-   "sides": [
-    {
-     "title": "김정은 첫 국빈 방중… 분수령 맞은 李 북핵 외교",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118697/2",
-     "pubDate": "2026-11-30T14:30:00.000Z",
-     "kind": "사설",
-     "src": "동아일보",
-     "lean": "보수"
-    },
-    {
-     "title": "‘국빈’ 격상된 김정은, 핵보유국 격상은 있을 수 없다",
-     "link": "https://www.joongang.co.kr/article/25483751",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
-     "title": "김정은 첫 국빈 방중… 시진핑, 비핵화 책임 다해야",
-     "link": "https://www.hankookilbo.com/news/article/A2026113016010000418",
-     "pubDate": null,
-     "kind": "칼럼",
-     "src": "한국일보",
-     "lean": "중도"
-    },
-    {
-     "title": "김정은 국빈 방중, 전략적 가치 키우는 북에 냉철하게 대응해야",
-     "link": "https://www.khan.co.kr/article/202611301810011/",
-     "pubDate": "2026-11-30T09:10:01.000Z",
+     "title": "대법원장 탄핵 비판한 법관대표들, 사법불신 자성해야 공감 얻을 것",
+     "link": "https://www.khan.co.kr/article/202611302039001/",
+     "pubDate": "2026-11-30T11:39:00.000Z",
      "kind": "사설",
      "src": "경향신문",
      "lean": "진보"
     },
     {
-     "title": "첫 ‘국빈 방중’ 김정은, 북-중 밀착 주시해야",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1290025.html",
+     "title": "사법부 자성 빠진 법관대표회의, 실망스럽다",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289851.html",
      "pubDate": null,
      "kind": "사설",
      "src": "한겨레",
@@ -164,6 +113,49 @@
     {
      "title": "당 스스로 못 풀고 결국 법정 가는 국힘 ‘조작 징계’ 논란",
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1289830.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "김정",
+    "국빈",
+    "방중"
+   ],
+   "both": true,
+   "papers": 4,
+   "sides": [
+    {
+     "title": "김정은 첫 국빈 방중… 분수령 맞은 李 북핵 외교",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118697/2",
+     "pubDate": "2026-11-30T14:30:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "김정은 첫 국빈 방중… 시진핑, 비핵화 책임 다해야",
+     "link": "https://www.hankookilbo.com/news/article/A2026113016010000418",
+     "pubDate": null,
+     "kind": "칼럼",
+     "src": "한국일보",
+     "lean": "중도"
+    },
+    {
+     "title": "김정은 국빈 방중, 전략적 가치 키우는 북에 냉철하게 대응해야",
+     "link": "https://www.khan.co.kr/article/202611301810011/",
+     "pubDate": "2026-11-30T09:10:01.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    },
+    {
+     "title": "첫 ‘국빈 방중’ 김정은, 북-중 밀착 주시해야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1290025.html",
      "pubDate": null,
      "kind": "사설",
      "src": "한겨레",
@@ -331,128 +323,8 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [
-    {
-     "title": "‘국빈’ 격상된 김정은, 핵보유국 격상은 있을 수 없다",
-     "link": "https://www.joongang.co.kr/article/25483751",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "예산 시한 전날까지 심의 내팽개치고 정쟁 몰두한 여야",
-     "link": "https://www.joongang.co.kr/article/25483750",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "공소취소 라인업 의심스러운 특검·법무장관·검찰총장 인선",
-     "link": "https://www.joongang.co.kr/article/25483749",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "대법원장 탄핵 반대, 법관 절대다수 의견 무겁게 받아들여야",
-     "link": "https://www.joongang.co.kr/article/25483394",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "끝내 장기 실거주에도 세금 폭탄, 국민 피해 안중에 없나",
-     "link": "https://www.joongang.co.kr/article/25483392",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "반도체 세수로 국민에게 보너스 나줘주자는 여당 대표",
-     "link": "https://www.joongang.co.kr/article/25483389",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "[한 컷] 각자의 계절",
-     "link": "https://www.joongang.co.kr/article/25483695",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "수능 대혼란에서 드러난 ‘정부의 실패’",
-     "link": "https://www.joongang.co.kr/article/25483387",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "시장경제 원칙에 어긋나는 금융위 정책들",
-     "link": "https://www.joongang.co.kr/article/25483380",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "북한 AI, 핵 억지 판을 바꾼다",
-     "link": "https://www.joongang.co.kr/article/25483379",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "공정한 시험을 파괴한 건 AI인가 인간인가",
-     "link": "https://www.joongang.co.kr/article/25483374",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "이완용 필적한 친일 형제 땅, 외국인 찾는 관광명소로",
-     "link": "https://www.joongang.co.kr/article/25483370",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "첫눈의 육각형 결정과 ‘완성형 인간’",
-     "link": "https://www.joongang.co.kr/article/25483367",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "[삶의 향기] 독서하는 예술",
-     "link": "https://www.joongang.co.kr/article/25483366",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "디지털자산의 안전 보장",
-     "link": "https://www.joongang.co.kr/article/25483364",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "선글라스를 끼고 나타난 그녀",
-     "link": "https://www.joongang.co.kr/article/25483348",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
-     "link": "https://www.joongang.co.kr/article/25400758",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
-     "link": "https://www.joongang.co.kr/article/25394046",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "역할 애매한 중수청…이대로는 사건 피해자 부담만 증가한다",
-     "link": "https://www.joongang.co.kr/article/25387011",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "순기능보다 역기능 커진 전세, 질서 있는 퇴장 정책 펴야",
-     "link": "https://www.joongang.co.kr/article/25379591",
-     "pubDate": null,
-     "kind": "칼럼"
-    }
-   ]
+   "items": [],
+   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
   },
   {
    "id": "donga",
@@ -589,36 +461,6 @@
    "home": "https://www.hankookilbo.com/News/Opinion",
    "items": [
     {
-     "title": "역사의 냉엄한 평가받게 될 이임성 '조작기소' 특검 임명",
-     "link": "https://www.hankookilbo.com/news/article/A2026113019130001903",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "김정은 첫 국빈 방중… 시진핑, 비핵화 책임 다해야",
-     "link": "https://www.hankookilbo.com/news/article/A2026113016010000418",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "\"대법원장 탄핵은 부당한 정치적 시도\" 규정한 법관대표회의",
-     "link": "https://www.hankookilbo.com/news/article/A2026113015290003474",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "진짜 데이터센터를 구하라",
-     "link": "https://www.hankookilbo.com/news/article/A2026113016300002565",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "그래도 대학은 나와야 할까",
-     "link": "https://www.hankookilbo.com/news/article/A2026113017110004173",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
      "title": "초과세수는 보너스 아니다... 미래대응기금 논란부터 해소를",
      "link": "https://www.hankookilbo.com/news/article/A2026120115570003170",
      "pubDate": null,
@@ -637,6 +479,36 @@
      "kind": "칼럼"
     },
     {
+     "title": "진짜 데이터센터를 구하라",
+     "link": "https://www.hankookilbo.com/news/article/A2026113016300002565",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "그래도 대학은 나와야 할까",
+     "link": "https://www.hankookilbo.com/news/article/A2026113017110004173",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "말레이시아 시민들, 한국 유튜브에 화난 이유",
+     "link": "https://www.hankookilbo.com/news/article/A2026120113000005340",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "한국군의 30년, 차세대 기동헬기에 달렸다",
+     "link": "https://www.hankookilbo.com/news/article/A2026120110180001534",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "떠나고 싶지만, 곁에 있으려는 마음의 충돌…두 마음의 조력사망",
+     "link": "https://www.hankookilbo.com/news/article/A2026120110130003971",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
      "title": "막내 없는 채용 시장의 비명",
      "link": "https://www.hankookilbo.com/news/article/A2026120109560000420",
      "pubDate": null,
@@ -645,6 +517,36 @@
     {
      "title": "서울의 1층은 누구의 것인가",
      "link": "https://www.hankookilbo.com/news/article/A2026120109340003943",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "역사의 냉엄한 평가받게 될 이임성 '조작기소' 특검 임명",
+     "link": "https://www.hankookilbo.com/news/article/A2026113019130001903",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "\"대법원장 탄핵은 부당한 정치적 시도\" 규정한 법관대표회의",
+     "link": "https://www.hankookilbo.com/news/article/A2026113015290003474",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "김정은 첫 국빈 방중… 시진핑, 비핵화 책임 다해야",
+     "link": "https://www.hankookilbo.com/news/article/A2026113016010000418",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "윤호중 행정안전부 장관",
+     "link": "https://www.hankookilbo.com/news/article/A2026120110130000288",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "'제정신이라는 착각'에서 벗어나는 길",
+     "link": "https://www.hankookilbo.com/news/article/A2026113012340004798",
      "pubDate": null,
      "kind": "칼럼"
     },
