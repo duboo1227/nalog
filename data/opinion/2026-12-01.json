@@ -1,22 +1,22 @@
 {
  "date": "2026-12-01",
- "generatedAt": "2026-12-01T03:21:49.800Z",
+ "generatedAt": "2026-12-01T07:30:49.652Z",
  "debates": [
   {
    "topic": [
     "탄핵",
     "대법원장",
-    "법관대표들"
+    "법관대표회"
    ],
    "both": true,
    "papers": 5,
    "sides": [
     {
-     "title": "대법원장 탄핵 반대, 법관 절대다수 의견 무겁게 받아들여야",
-     "link": "https://www.joongang.co.kr/article/25483394",
-     "pubDate": null,
+     "title": "대법원장 탄핵 반대 입장 표명한 법관대표회의",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118699/2",
+     "pubDate": "2026-11-30T14:27:00.000Z",
      "kind": "사설",
-     "src": "중앙일보",
+     "src": "동아일보",
      "lean": "보수"
     },
     {
@@ -55,18 +55,19 @@
   },
   {
    "topic": [
-    "북핵",
-    "이라니"
+    "방중",
+    "국빈",
+    "김정"
    ],
    "both": true,
-   "papers": 3,
+   "papers": 4,
    "sides": [
     {
-     "title": "김정은 핵보유국 지위 노리는데 ‘북핵은 방어용’이라니",
-     "link": "https://www.joongang.co.kr/article/25482996",
-     "pubDate": null,
+     "title": "김정은 첫 국빈 방중… 분수령 맞은 李 북핵 외교",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118697/2",
+     "pubDate": "2026-11-30T14:30:00.000Z",
      "kind": "사설",
-     "src": "중앙일보",
+     "src": "동아일보",
      "lean": "보수"
     },
     {
@@ -76,6 +77,49 @@
      "kind": "사설",
      "src": "조선일보",
      "lean": "보수"
+    },
+    {
+     "title": "김정은 첫 국빈 방중… 시진핑, 비핵화 책임 다해야",
+     "link": "https://www.hankookilbo.com/news/article/A2026113016010000418",
+     "pubDate": null,
+     "kind": "칼럼",
+     "src": "한국일보",
+     "lean": "중도"
+    },
+    {
+     "title": "김정은 국빈 방중, 전략적 가치 키우는 북에 냉철하게 대응해야",
+     "link": "https://www.khan.co.kr/article/202611301810011/",
+     "pubDate": "2026-11-30T09:10:01.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "감소",
+    "이라니",
+    "반도체"
+   ],
+   "both": true,
+   "papers": 3,
+   "sides": [
+    {
+     "title": "반도체 공급 부족도, 車 생산량 감소도 “과잉생산”이라니…",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111732/2",
+     "pubDate": "2026-11-29T14:24:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "6년만의 소비 최대폭 감소, 반도체 낙수효과만 기다릴 때 아니다",
+     "link": "https://www.khan.co.kr/article/202611301810001/",
+     "pubDate": "2026-11-30T09:10:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
     },
     {
      "title": "가장 안전해야 할 학교에서 ‘스토커 흉기 난동’이라니",
@@ -114,75 +158,24 @@
   },
   {
    "topic": [
-    "반도체"
-   ],
-   "both": true,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "반도체 세수로 국민에게 보너스 나줘주자는 여당 대표",
-     "link": "https://www.joongang.co.kr/article/25483389",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
-     "title": "6년만의 소비 최대폭 감소, 반도체 낙수효과만 기다릴 때 아니다",
-     "link": "https://www.khan.co.kr/article/202611301810001/",
-     "pubDate": "2026-11-30T09:10:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "내분"
-   ],
-   "both": true,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "‘조작징계’ 내분 점입가경…진짜 야당 역할 언제 할 건가",
-     "link": "https://www.joongang.co.kr/article/25482993",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
-     "title": "최민희 당원 자격 정지 중징계, 여당 내분 수습하는 정치력 발휘하길",
-     "link": "https://www.khan.co.kr/article/202611291835001/",
-     "pubDate": "2026-11-29T09:35:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "국빈",
-    "방중",
-    "김정"
+    "중징계",
+    "최민희"
    ],
    "both": false,
    "papers": 2,
    "sides": [
     {
-     "title": "김정은 첫 국빈 방중… 시진핑, 비핵화 책임 다해야",
-     "link": "https://www.hankookilbo.com/news/article/A2026113016010000418",
+     "title": "최민희 중징계에 내전 치닫는 민주당... 총선 포기하겠단 건가",
+     "link": "https://www.hankookilbo.com/news/article/A2026112915560004451",
      "pubDate": null,
      "kind": "칼럼",
      "src": "한국일보",
      "lean": "중도"
     },
     {
-     "title": "김정은 국빈 방중, 전략적 가치 키우는 북에 냉철하게 대응해야",
-     "link": "https://www.khan.co.kr/article/202611301810011/",
-     "pubDate": "2026-11-30T09:10:01.000Z",
+     "title": "최민희 당원 자격 정지 중징계, 여당 내분 수습하는 정치력 발휘하길",
+     "link": "https://www.khan.co.kr/article/202611291835001/",
+     "pubDate": "2026-11-29T09:35:00.000Z",
      "kind": "사설",
      "src": "경향신문",
      "lean": "진보"
@@ -324,136 +317,136 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [
-    {
-     "title": "대법원장 탄핵 반대, 법관 절대다수 의견 무겁게 받아들여야",
-     "link": "https://www.joongang.co.kr/article/25483394",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "끝내 장기 실거주에도 세금 폭탄, 국민 피해 안중에 없나",
-     "link": "https://www.joongang.co.kr/article/25483392",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "반도체 세수로 국민에게 보너스 나줘주자는 여당 대표",
-     "link": "https://www.joongang.co.kr/article/25483389",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "김정은 핵보유국 지위 노리는데 ‘북핵은 방어용’이라니",
-     "link": "https://www.joongang.co.kr/article/25482996",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "‘조작징계’ 내분 점입가경…진짜 야당 역할 언제 할 건가",
-     "link": "https://www.joongang.co.kr/article/25482993",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "청와대, 미래기금 정당하다면 학계 제안 토론회서 입증하라",
-     "link": "https://www.joongang.co.kr/article/25482990",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "[한 컷] 바다를 나온 잠수함",
-     "link": "https://www.joongang.co.kr/article/25482944",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "수능 대혼란에서 드러난 ‘정부의 실패’",
-     "link": "https://www.joongang.co.kr/article/25483387",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "시장경제 원칙에 어긋나는 금융위 정책들",
-     "link": "https://www.joongang.co.kr/article/25483380",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "북한 AI, 핵 억지 판을 바꾼다",
-     "link": "https://www.joongang.co.kr/article/25483379",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "공정한 시험을 파괴한 건 AI인가 인간인가",
-     "link": "https://www.joongang.co.kr/article/25483374",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "이완용 필적한 친일 형제 땅, 외국인 찾는 관광명소로",
-     "link": "https://www.joongang.co.kr/article/25483370",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "첫눈의 육각형 결정과 ‘완성형 인간’",
-     "link": "https://www.joongang.co.kr/article/25483367",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "[삶의 향기] 독서하는 예술",
-     "link": "https://www.joongang.co.kr/article/25483366",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "디지털자산의 안전 보장",
-     "link": "https://www.joongang.co.kr/article/25483364",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "선글라스를 끼고 나타난 그녀",
-     "link": "https://www.joongang.co.kr/article/25483348",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
-     "link": "https://www.joongang.co.kr/article/25400758",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
-     "link": "https://www.joongang.co.kr/article/25394046",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "역할 애매한 중수청…이대로는 사건 피해자 부담만 증가한다",
-     "link": "https://www.joongang.co.kr/article/25387011",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "순기능보다 역기능 커진 전세, 질서 있는 퇴장 정책 펴야",
-     "link": "https://www.joongang.co.kr/article/25379591",
-     "pubDate": null,
-     "kind": "칼럼"
-    }
-   ]
+   "items": [],
+   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
   },
   {
    "id": "donga",
    "name": "동아일보",
    "lean": "보수",
    "home": "https://www.donga.com/news/Opinion",
-   "items": [],
-   "error": "https://rss.donga.com/editorials.xml… fetch failed"
+   "items": [
+    {
+     "title": "김정은 첫 국빈 방중… 분수령 맞은 李 북핵 외교",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118697/2",
+     "pubDate": "2026-11-30T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "대법원장 탄핵 반대 입장 표명한 법관대표회의",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118699/2",
+     "pubDate": "2026-11-30T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "5대 산업 절반 불과한 AI 수출 고용창출 효과… ‘소부장’ 키워야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118701/2",
+     "pubDate": "2026-11-30T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "李 “기업을 선수로 내세운 국가 경쟁”… 속도전 여건 조성을",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111730/2",
+     "pubDate": "2026-11-29T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "법사위서 지역구 예산 물은 與 의원, 그걸 역성든 野 의원",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111734/2",
+     "pubDate": "2026-11-29T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "반도체 공급 부족도, 車 생산량 감소도 “과잉생산”이라니…",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111732/2",
+     "pubDate": "2026-11-29T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "[이철희 칼럼]‘센터’ 내준 트럼프, 퇴각 나선 미국",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118646/2",
+     "pubDate": "2026-11-30T14:21:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[횡설수설/김준일]최민희",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118644/2",
+     "pubDate": "2026-11-30T14:18:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[오늘과 내일/이상훈]1년 만에 3배 오른 ‘예측불가’ 종부세",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118704/2",
+     "pubDate": "2026-11-30T14:15:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[광화문에서/조권형]특검·탄핵에 밀린 ‘주택 3법’, 무색해져 버린 먹사니즘",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118648/2",
+     "pubDate": "2026-11-30T14:12:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[고양이 눈]만실",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118641/2",
+     "pubDate": "2026-11-30T14:09:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "군대를 두려워한 비극[임용한의 전쟁사]〈444〉",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118694/2",
+     "pubDate": "2026-11-30T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "고기 대신한 두부, 들풀을 나물로 바꾼 된장… K밥상에는 ‘□’ 있었다[강인욱의 세상만사의 기원]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118419/2",
+     "pubDate": "2026-11-30T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "아무도 대신 써 주지 않던 시간의 성취, 교향곡[허명현의 클래식이 뭐라고]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118385/2",
+     "pubDate": "2026-11-30T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "짧은 시간이 긴 기억으로 남는 이유[이기진의 만만한 과학]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118382/2",
+     "pubDate": "2026-11-30T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[신문과 놀자!/이야기로 배우는 쉬운 경제]매달 ‘OOO데이’… 유행보다 ‘가치’를 선물하세요",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118056/2",
+     "pubDate": "2026-11-30T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[신문과 놀자!/피플 in 뉴스]‘반도체 핵심 이론’ 양자역학 연구 이끈 닐스 보어",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118034/2",
+     "pubDate": "2026-11-30T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[신문과 놀자!/미션 나의 문해력]녹초, 녹초(綠草)",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118052/2",
+     "pubDate": "2026-11-30T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[천광암 칼럼]美도, 獨도 한 번도 없었던 대법관 파면",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111939/2",
+     "pubDate": "2026-11-29T14:21:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[횡설수설/박희창]‘증시 구원투수’ 증안펀드",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261129/135111937/2",
+     "pubDate": "2026-11-29T14:18:00.000Z",
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "hankook",
@@ -532,12 +525,6 @@
      "link": "https://www.hankookilbo.com/news/article/A2026112914000001680",
      "pubDate": null,
      "kind": "칼럼"
-    },
-    {
-     "title": "모든 것은 기세다, 라우럴!",
-     "link": "https://www.hankookilbo.com/news/article/A2026112913470000492",
-     "pubDate": null,
-     "kind": "칼럼"
     }
    ]
   },
@@ -582,6 +569,12 @@
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1289634.html",
      "pubDate": null,
      "kind": "사설"
+    },
+    {
+     "title": "무쓰 무네미쓰와 전작권 환수 [유레카]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1289937.html",
+     "pubDate": null,
+     "kind": "칼럼"
     },
     {
      "title": "전작권 환수, 내년 초 SCM에서 목표 연도 정하자 [기고]",
@@ -658,12 +651,6 @@
     {
      "title": "‘스카프 아저씨’가 던진 과제 [한겨레 프리즘]",
      "link": "https://www.hani.co.kr/arti/opinion/column/1289641.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "‘동맹 저주론’의 진실과 허구 [문정인 칼럼]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1289640.html",
      "pubDate": null,
      "kind": "칼럼"
     }
