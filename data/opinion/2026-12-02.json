@@ -1,15 +1,15 @@
 {
  "date": "2026-12-02",
- "generatedAt": "2026-12-01T22:54:29.031Z",
+ "generatedAt": "2026-12-02T00:50:38.182Z",
  "debates": [
   {
    "topic": [
     "탄핵",
-    "반대",
-    "대법원장"
+    "대법원장",
+    "법관대표회"
    ],
    "both": true,
-   "papers": 5,
+   "papers": 6,
    "sides": [
     {
      "title": "대법원장 탄핵 반대 입장 표명한 법관대표회의",
@@ -28,17 +28,25 @@
      "lean": "보수"
     },
     {
-     "title": "법관대표들 “부당한 탄핵 시도 반대”, 반민주 폭거 멈추란 경고",
-     "link": "https://www.chosun.com/opinion/editorial/2026/12/01/ADNFTMIWLNGZVHBQJ4EWLEKKZQ/",
-     "pubDate": "2026-11-30T15:20:00.000Z",
+     "title": "반도체 세수로 국민에게 보너스 나줘주자는 여당 대표",
+     "link": "https://www.joongang.co.kr/article/25483389",
+     "pubDate": null,
      "kind": "사설",
-     "src": "조선일보",
+     "src": "중앙일보",
      "lean": "보수"
     },
     {
-     "title": "정권 바뀌면 감사도 반대로 뒤집혀, 감사원 문 닫아야",
-     "link": "https://www.chosun.com/opinion/editorial/2026/12/02/XOACOLGO55G6LNVFMZJUPZZS2M/",
-     "pubDate": "2026-12-01T15:00:00.000Z",
+     "title": "대법원장 탄핵 반대, 법관 절대다수 의견 무겁게 받아들여야",
+     "link": "https://www.joongang.co.kr/article/25483394",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
+     "title": "법관대표들 “부당한 탄핵 시도 반대”, 반민주 폭거 멈추란 경고",
+     "link": "https://www.chosun.com/opinion/editorial/2026/12/01/ADNFTMIWLNGZVHBQJ4EWLEKKZQ/",
+     "pubDate": "2026-11-30T15:20:00.000Z",
      "kind": "사설",
      "src": "조선일보",
      "lean": "보수"
@@ -60,16 +68,59 @@
      "lean": "중도"
     },
     {
-     "title": "대법원장 탄핵 비판한 법관대표들, 사법불신 자성해야 공감 얻을 것",
-     "link": "https://www.khan.co.kr/article/202611302039001/",
-     "pubDate": "2026-11-30T11:39:00.000Z",
+     "title": "6년만의 소비 최대폭 감소, 반도체 낙수효과만 기다릴 때 아니다",
+     "link": "https://www.khan.co.kr/article/202611301810001/",
+     "pubDate": "2026-11-30T09:10:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "국빈",
+    "김정",
+    "방중"
+   ],
+   "both": true,
+   "papers": 5,
+   "sides": [
+    {
+     "title": "김정은 첫 국빈 방중… 분수령 맞은 李 북핵 외교",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118697/2",
+     "pubDate": "2026-11-30T14:30:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "‘국빈’ 격상된 김정은, 핵보유국 격상은 있을 수 없다",
+     "link": "https://www.joongang.co.kr/article/25483751",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
+     "title": "김정은 첫 국빈 방중… 시진핑, 비핵화 책임 다해야",
+     "link": "https://www.hankookilbo.com/news/article/A2026113016010000418",
+     "pubDate": null,
+     "kind": "칼럼",
+     "src": "한국일보",
+     "lean": "중도"
+    },
+    {
+     "title": "김정은 국빈 방중, 전략적 가치 키우는 북에 냉철하게 대응해야",
+     "link": "https://www.khan.co.kr/article/202611301810011/",
+     "pubDate": "2026-11-30T09:10:01.000Z",
      "kind": "사설",
      "src": "경향신문",
      "lean": "진보"
     },
     {
-     "title": "사법부 자성 빠진 법관대표회의, 실망스럽다",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1289851.html",
+     "title": "첫 ‘국빈 방중’ 김정은, 북-중 밀착 주시해야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1290025.html",
      "pubDate": null,
      "kind": "사설",
      "src": "한겨레",
@@ -113,49 +164,6 @@
     {
      "title": "당 스스로 못 풀고 결국 법정 가는 국힘 ‘조작 징계’ 논란",
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1289830.html",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
-     "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "김정",
-    "국빈",
-    "방중"
-   ],
-   "both": true,
-   "papers": 4,
-   "sides": [
-    {
-     "title": "김정은 첫 국빈 방중… 분수령 맞은 李 북핵 외교",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118697/2",
-     "pubDate": "2026-11-30T14:30:00.000Z",
-     "kind": "사설",
-     "src": "동아일보",
-     "lean": "보수"
-    },
-    {
-     "title": "김정은 첫 국빈 방중… 시진핑, 비핵화 책임 다해야",
-     "link": "https://www.hankookilbo.com/news/article/A2026113016010000418",
-     "pubDate": null,
-     "kind": "칼럼",
-     "src": "한국일보",
-     "lean": "중도"
-    },
-    {
-     "title": "김정은 국빈 방중, 전략적 가치 키우는 북에 냉철하게 대응해야",
-     "link": "https://www.khan.co.kr/article/202611301810011/",
-     "pubDate": "2026-11-30T09:10:01.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    },
-    {
-     "title": "첫 ‘국빈 방중’ 김정은, 북-중 밀착 주시해야",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1290025.html",
      "pubDate": null,
      "kind": "사설",
      "src": "한겨레",
@@ -323,8 +331,128 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [],
-   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
+   "items": [
+    {
+     "title": "‘국빈’ 격상된 김정은, 핵보유국 격상은 있을 수 없다",
+     "link": "https://www.joongang.co.kr/article/25483751",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "예산 시한 전날까지 심의 내팽개치고 정쟁 몰두한 여야",
+     "link": "https://www.joongang.co.kr/article/25483750",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "공소취소 라인업 의심스러운 특검·법무장관·검찰총장 인선",
+     "link": "https://www.joongang.co.kr/article/25483749",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "대법원장 탄핵 반대, 법관 절대다수 의견 무겁게 받아들여야",
+     "link": "https://www.joongang.co.kr/article/25483394",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "끝내 장기 실거주에도 세금 폭탄, 국민 피해 안중에 없나",
+     "link": "https://www.joongang.co.kr/article/25483392",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "반도체 세수로 국민에게 보너스 나줘주자는 여당 대표",
+     "link": "https://www.joongang.co.kr/article/25483389",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "[한 컷] 각자의 계절",
+     "link": "https://www.joongang.co.kr/article/25483695",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "중국은 왜 지금 북한과 밀착하려 하나",
+     "link": "https://www.joongang.co.kr/article/25483748",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "한동훈, 지고도 이기는 길 아나",
+     "link": "https://www.joongang.co.kr/article/25483746",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "민주당의 인지 부조화",
+     "link": "https://www.joongang.co.kr/article/25483744",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "“적성·역량 심층면접해 ‘AI가 흉내 못 낼 인재’ 뽑아야”",
+     "link": "https://www.joongang.co.kr/article/25483739",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "“의사 면허 따고 교만해져”…남미 ‘노숙인 천사’ 된 한국인들 정체",
+     "link": "https://www.joongang.co.kr/article/25483737",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "꿈꾸던 창작자가 되었나요",
+     "link": "https://www.joongang.co.kr/article/25483736",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "AI와 신춘문예",
+     "link": "https://www.joongang.co.kr/article/25483734",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "[각전 스님의 마음 읽기] 생존",
+     "link": "https://www.joongang.co.kr/article/25483732",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "‘발주형 소프트웨어’가 AX의 발목을 잡는다",
+     "link": "https://www.joongang.co.kr/article/25483728",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "생중계된 대기업 회장의 ‘갑질’",
+     "link": "https://www.joongang.co.kr/article/25483714",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
+     "link": "https://www.joongang.co.kr/article/25400758",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
+     "link": "https://www.joongang.co.kr/article/25394046",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "역할 애매한 중수청…이대로는 사건 피해자 부담만 증가한다",
+     "link": "https://www.joongang.co.kr/article/25387011",
+     "pubDate": null,
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "donga",
@@ -375,7 +503,7 @@
      "kind": "칼럼"
     },
     {
-     "title": "[오늘과 내일/윤완준]국힘, 내란 부정은 왜 징계하지 않나",
+     "title": "국힘, 내란 부정은 왜 징계하지 않나[오늘과 내일/윤완준]",
      "link": "https://www.donga.com/news/Opinion/article/all/20261201/135125842/2",
      "pubDate": "2026-12-01T14:15:00.000Z",
      "kind": "칼럼"
