@@ -1,24 +1,15 @@
 {
  "date": "2026-12-03",
- "generatedAt": "2026-12-03T03:47:46.940Z",
+ "generatedAt": "2026-12-03T07:36:55.547Z",
  "debates": [
   {
    "topic": [
     "계엄",
-    "2년",
-    "아직"
+    "2년"
    ],
    "both": true,
-   "papers": 4,
+   "papers": 3,
    "sides": [
-    {
-     "title": "‘12·3’ 2년… 아직 못 건넌 계엄의 늪",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133737/2",
-     "pubDate": "2026-12-02T14:30:00.000Z",
-     "kind": "사설",
-     "src": "동아일보",
-     "lean": "보수"
-    },
     {
      "title": "계엄 그 후 2년…헌법 질서 회복되고 있는지 돌아봐야",
      "link": "https://www.joongang.co.kr/article/25484135",
@@ -36,10 +27,10 @@
      "lean": "중도"
     },
     {
-     "title": "아직도 ‘오너 갑질’이라니, 노동부 철저히 책임 묻길",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1290017.html",
+     "title": "계엄 후 2년…‘87년 합의’의 해체 [신진욱의 시선]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1290036.html",
      "pubDate": null,
-     "kind": "사설",
+     "kind": "칼럼",
      "src": "한겨레",
      "lean": "진보"
     }
@@ -47,21 +38,13 @@
   },
   {
    "topic": [
-    "북중",
     "국빈",
-    "밀착"
+    "북중",
+    "김정"
    ],
    "both": true,
-   "papers": 4,
+   "papers": 3,
    "sides": [
-    {
-     "title": "북-중 밀착 속 ‘핵’ 침묵… 그 ‘不同의 틈새’ 파고들어야",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133741/2",
-     "pubDate": "2026-12-02T14:27:00.000Z",
-     "kind": "사설",
-     "src": "동아일보",
-     "lean": "보수"
-    },
     {
      "title": "‘국빈’ 격상된 김정은, 핵보유국 격상은 있을 수 없다",
      "link": "https://www.joongang.co.kr/article/25483751",
@@ -112,57 +95,6 @@
      "lean": "진보"
     }
    ]
-  },
-  {
-   "topic": [
-    "특검"
-   ],
-   "both": true,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "말 많은 ‘조작 기소’ 특검… 수사 과정에 일말의 논란도 없어야",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261201/135125830/2",
-     "pubDate": "2026-12-01T14:30:00.000Z",
-     "kind": "사설",
-     "src": "동아일보",
-     "lean": "보수"
-    },
-    {
-     "title": "이임성 조작기소 특검, 정치적 중립으로 진실 규명에 진력하길",
-     "link": "https://www.khan.co.kr/article/202612011807001/",
-     "pubDate": "2026-12-01T09:07:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "안전",
-    "학교"
-   ],
-   "both": false,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "수업 중 교실 문 잠그고 불안에 떤 학생들… 학교 안전의 민낯",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261201/135125839/2",
-     "pubDate": "2026-12-01T14:27:00.000Z",
-     "kind": "사설",
-     "src": "동아일보",
-     "lean": "보수"
-    },
-    {
-     "title": "또 구멍 뚫린 학교 안전, 그동안 뭐했나",
-     "link": "https://www.hankookilbo.com/news/article/A2026120112590004853",
-     "pubDate": null,
-     "kind": "칼럼",
-     "src": "한국일보",
-     "lean": "중도"
-    }
-   ]
   }
  ],
  "outlets": [
@@ -209,6 +141,18 @@
      "kind": "사설"
     },
     {
+     "title": "[만물상]‘배울 게 많다’는 멕시코 대통령",
+     "link": "https://www.chosun.com/opinion/manmulsang/2026/12/02/FASXJV6LXVFLDHHHBCIWSLYHSY/",
+     "pubDate": "2026-12-02T11:18:49.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[기자의 시각] ’40대 캥거루족' 될까 두렵다",
+     "link": "https://www.chosun.com/opinion/journalist_view/2026/12/02/HIV2OCUTY5CWTFDC26BPCYFBT4/",
+     "pubDate": "2026-12-02T14:48:00.000Z",
+     "kind": "칼럼"
+    },
+    {
      "title": "[윤희영의 News English] 30년 만에 주인 찾은 검정 코트",
      "link": "https://www.chosun.com/opinion/specialist_column/2026/12/02/RWS2FLJHBRC2LFTVRJLPIVEAQA/",
      "pubDate": "2026-12-02T14:42:00.000Z",
@@ -224,12 +168,6 @@
      "title": "[에스프레소] 생활비 위기, 美·유럽처럼 정치 지형 흔든다",
      "link": "https://www.chosun.com/opinion/espresso/2026/12/02/OTC6AQWHQZF4NFPWRBRUOI2B2A/",
      "pubDate": "2026-12-02T14:50:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[기자의 시각] ’40대 캥거루족' 될까 두렵다",
-     "link": "https://www.chosun.com/opinion/journalist_view/2026/12/02/HIV2OCUTY5CWTFDC26BPCYFBT4/",
-     "pubDate": "2026-12-02T14:48:00.000Z",
      "kind": "칼럼"
     },
     {
@@ -260,12 +198,6 @@
      "title": "[기고] 법관 탄핵과 ‘건국전쟁2’ 심의 공통점… 정의 빙자한 폭력",
      "link": "https://www.chosun.com/opinion/contribution/2026/12/02/M36PL6AXPBECVD62UX3A6BKLHA/",
      "pubDate": "2026-12-02T14:34:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[만물상]‘배울 게 많다’는 멕시코 대통령",
-     "link": "https://www.chosun.com/opinion/manmulsang/2026/12/02/FASXJV6LXVFLDHHHBCIWSLYHSY/",
-     "pubDate": "2026-12-02T11:18:49.000Z",
      "kind": "칼럼"
     },
     {
@@ -427,128 +359,8 @@
    "name": "동아일보",
    "lean": "보수",
    "home": "https://www.donga.com/news/Opinion",
-   "items": [
-    {
-     "title": "‘12·3’ 2년… 아직 못 건넌 계엄의 늪",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133737/2",
-     "pubDate": "2026-12-02T14:30:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "북-중 밀착 속 ‘핵’ 침묵… 그 ‘不同의 틈새’ 파고들어야",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133741/2",
-     "pubDate": "2026-12-02T14:27:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "미래기금 당겨 내년 예산 늘린 국회… 선심 짬짜미는 ‘찰떡’",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133739/2",
-     "pubDate": "2026-12-02T14:24:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "말 많은 ‘조작 기소’ 특검… 수사 과정에 일말의 논란도 없어야",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261201/135125830/2",
-     "pubDate": "2026-12-01T14:30:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "수업 중 교실 문 잠그고 불안에 떤 학생들… 학교 안전의 민낯",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261201/135125839/2",
-     "pubDate": "2026-12-01T14:27:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "“초과 세수 국민 배당” 운 띄운 김민석… 물가는 포기할 셈인가",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261201/135125834/2",
-     "pubDate": "2026-12-01T14:24:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "[횡설수설/장원재]올해의 단어 ‘슬로파간다’",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133631/2",
-     "pubDate": "2026-12-02T14:18:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[동아광장/이은주]모로 가면 서울에 못 간다",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133635/2",
-     "pubDate": "2026-12-02T14:15:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[오늘과 내일/홍수영]우리가 그들을 ‘거장’이라 부르는 이유",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133744/2",
-     "pubDate": "2026-12-02T14:12:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[광화문에서/이새샘]인력난 겪는 반도체 속도전… ‘젊은 건설업’에 해답 있다",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133637/2",
-     "pubDate": "2026-12-02T14:09:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[고양이 눈]“이것이 예술이다”",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133628/2",
-     "pubDate": "2026-12-02T14:03:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "억지로 애쓰지 않았는데 아름답다… 500년을 건너 조우한 두 예술[김대균의 건축의 미래]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133589/2",
-     "pubDate": "2026-12-02T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "편견을 뒤집은 초상[이은화의 미술시간]〈451〉",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133734/2",
-     "pubDate": "2026-12-02T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "천생연분은 ‘찾는 것’ 아닌 ‘만드는 것’[고영건의 행복 견문록]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133587/2",
-     "pubDate": "2026-12-02T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "태권도, 남북이 ‘함께 지킬 유산’이다[기고/조성균]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133578/2",
-     "pubDate": "2026-12-02T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[횡설수설/김준일]“헌재 구성 미룬 것 유죄”",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261201/135125819/2",
-     "pubDate": "2026-12-01T14:18:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[오늘과 내일/윤완준]국힘, 내란 부정은 왜 징계하지 않나",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261201/135125842/2",
-     "pubDate": "2026-12-01T14:15:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[박상준 칼럼]단 열 명의 의인 없어서 퇴락하는 민주당",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261201/135125823/2",
-     "pubDate": "2026-12-01T14:12:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[광화문에서/박재명]지금 독일車 위기를 분석해야 할 이유",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261201/135125825/2",
-     "pubDate": "2026-12-01T14:09:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[글로벌 현장을 가다/신진우]‘선물’ 대신 ‘생필품’… 美 최대 쇼핑 대목도 바꾼 고물가",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261201/135125631/2",
-     "pubDate": "2026-12-01T14:06:00.000Z",
-     "kind": "칼럼"
-    }
-   ]
+   "items": [],
+   "error": "https://rss.donga.com/editorials.xml… fetch failed"
   },
   {
    "id": "hankook",
@@ -605,8 +417,8 @@
      "kind": "칼럼"
     },
     {
-     "title": "다카이치와 단차",
-     "link": "https://www.hankookilbo.com/news/article/A2026120214210003016",
+     "title": "김재중이 던진 묵직한 질문",
+     "link": "https://www.hankookilbo.com/news/article/A2026120216590003307",
      "pubDate": null,
      "kind": "칼럼"
     },
@@ -619,12 +431,6 @@
     {
      "title": "초과세수는 보너스 아니다... 미래대응기금 논란부터 해소를",
      "link": "https://www.hankookilbo.com/news/article/A2026120115570003170",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "떠나고 싶지만, 곁에 있으려는 마음의 충돌…두 마음의 조력사망",
-     "link": "https://www.hankookilbo.com/news/article/A2026120110130003971",
      "pubDate": null,
      "kind": "칼럼"
     },
@@ -647,14 +453,20 @@
      "kind": "칼럼"
     },
     {
-     "title": "윤호중 행정안전부 장관",
-     "link": "https://www.hankookilbo.com/news/article/A2026120110130000288",
+     "title": "다카이치와 단차",
+     "link": "https://www.hankookilbo.com/news/article/A2026120214210003016",
      "pubDate": null,
      "kind": "칼럼"
     },
     {
-     "title": "또 구멍 뚫린 학교 안전, 그동안 뭐했나",
-     "link": "https://www.hankookilbo.com/news/article/A2026120112590004853",
+     "title": "떠나고 싶지만, 곁에 있으려는 마음의 충돌…두 마음의 조력사망",
+     "link": "https://www.hankookilbo.com/news/article/A2026120110130003971",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "윤호중 행정안전부 장관",
+     "link": "https://www.hankookilbo.com/news/article/A2026120110130000288",
      "pubDate": null,
      "kind": "칼럼"
     }
