@@ -1,50 +1,7 @@
 {
  "date": "2026-12-04",
- "generatedAt": "2026-12-04T04:30:55.472Z",
+ "generatedAt": "2026-12-04T06:14:41.732Z",
  "debates": [
-  {
-   "topic": [
-    "예산",
-    "신속",
-    "집행"
-   ],
-   "both": true,
-   "papers": 4,
-   "sides": [
-    {
-     "title": "수퍼 예산 더 늘린 여야의 무책임한 포퓰리즘 담합",
-     "link": "https://www.joongang.co.kr/article/25484138",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
-     "title": "사상 최대 정부안 삭감은커녕 4조 더 늘린 여야 예산 짬짜미",
-     "link": "https://www.chosun.com/opinion/editorial/2026/12/03/P3UEHN5D3FC6FEKUIWPE6AZ7JI/",
-     "pubDate": "2026-12-02T15:20:00.000Z",
-     "kind": "사설",
-     "src": "조선일보",
-     "lean": "보수"
-    },
-    {
-     "title": "여야 예산 합의 처리, 신속 집행으로 민생 회복 디딤돌 되길",
-     "link": "https://www.khan.co.kr/article/202612021848001/",
-     "pubDate": "2026-12-02T09:48:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    },
-    {
-     "title": "여야 예산안 합의 처리, 신속 집행으로 민생 보듬길",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1290281.html",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
-     "lean": "진보"
-    }
-   ]
-  },
   {
    "topic": [
     "전환",
@@ -82,6 +39,41 @@
   },
   {
    "topic": [
+    "매관매직",
+    "김건희",
+    "유죄"
+   ],
+   "both": true,
+   "papers": 3,
+   "sides": [
+    {
+     "title": "[횡설수설/이진영]헌정사 첫 영부인 매관매직 유죄",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140680/2",
+     "pubDate": "2026-12-03T14:18:00.000Z",
+     "kind": "칼럼",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "'매관매직' 확정 김건희...영부인 권력사유화 다신 없도록",
+     "link": "https://www.hankookilbo.com/news/article/A2026120315280002186",
+     "pubDate": null,
+     "kind": "칼럼",
+     "src": "한국일보",
+     "lean": "중도"
+    },
+    {
+     "title": "김건희 ‘매관매직’ 유죄 확정, 이런 국정농단 다신 없어야",
+     "link": "https://www.khan.co.kr/article/202612031810011/",
+     "pubDate": "2026-12-03T09:10:01.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
     "북핵"
    ],
    "both": true,
@@ -107,15 +99,57 @@
   },
   {
    "topic": [
-    "계엄",
-    "2년"
+    "북중"
    ],
-   "both": false,
+   "both": true,
    "papers": 2,
    "sides": [
     {
+     "title": "북-중 밀착 속 ‘핵’ 침묵… 그 ‘不同의 틈새’ 파고들어야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133741/2",
+     "pubDate": "2026-12-02T14:27:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "전략적 신밀월 띄우고 주권·안보 공동수호 다짐한 북·중",
+     "link": "https://www.khan.co.kr/article/202612021840001/",
+     "pubDate": "2026-12-02T09:40:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "계엄",
+    "2년",
+    "아직"
+   ],
+   "both": false,
+   "papers": 3,
+   "sides": [
+    {
+     "title": "‘12·3’ 2년… 아직 못 건넌 계엄의 늪",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133737/2",
+     "pubDate": "2026-12-02T14:30:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
      "title": "계엄 그 후 2년…헌법 질서 회복되고 있는지 돌아봐야",
      "link": "https://www.joongang.co.kr/article/25484135",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
+     "title": "계엄의 강 아직도 건너지 못한 국민의힘",
+     "link": "https://www.joongang.co.kr/article/25484520",
      "pubDate": null,
      "kind": "사설",
      "src": "중앙일보",
@@ -130,33 +164,6 @@
      "lean": "중도"
     }
    ]
-  },
-  {
-   "topic": [
-    "김건희",
-    "매관매직",
-    "확정"
-   ],
-   "both": false,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "'매관매직' 확정 김건희...영부인 권력사유화 다신 없도록",
-     "link": "https://www.hankookilbo.com/news/article/A2026120315280002186",
-     "pubDate": null,
-     "kind": "칼럼",
-     "src": "한국일보",
-     "lean": "중도"
-    },
-    {
-     "title": "김건희 ‘매관매직’ 유죄 확정, 이런 국정농단 다신 없어야",
-     "link": "https://www.khan.co.kr/article/202612031810011/",
-     "pubDate": "2026-12-03T09:10:01.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    }
-   ]
   }
  ],
  "outlets": [
@@ -167,15 +174,15 @@
    "home": "https://www.chosun.com/opinion/",
    "items": [
     {
-     "title": "정권이 밀어붙이는 전작권 전환, 결론은 韓美 연합사 해체",
-     "link": "https://www.chosun.com/opinion/editorial/2026/12/04/FXOOZJDW7ZAHDJHPABWKUV3CAY/",
-     "pubDate": "2026-12-03T15:20:00.000Z",
-     "kind": "사설"
-    },
-    {
      "title": "탄핵 사유 얼마나 자신 없으면 260쪽이나 늘어놨을까",
      "link": "https://www.chosun.com/opinion/editorial/2026/12/04/666Y7SAELFCVZCKDY66CT5EGVM/",
      "pubDate": "2026-12-03T15:10:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "정권이 밀어붙이는 전작권 전환, 결론은 韓美 연합사 해체",
+     "link": "https://www.chosun.com/opinion/editorial/2026/12/04/FXOOZJDW7ZAHDJHPABWKUV3CAY/",
+     "pubDate": "2026-12-03T15:20:00.000Z",
      "kind": "사설"
     },
     {
@@ -421,8 +428,128 @@
    "name": "동아일보",
    "lean": "보수",
    "home": "https://www.donga.com/news/Opinion",
-   "items": [],
-   "error": "https://rss.donga.com/editorials.xml… The operation was aborted due to timeout"
+   "items": [
+    {
+     "title": "30년 만에 현대차 국내공장… 제조기지가 한국 경제 미래",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140758/2",
+     "pubDate": "2026-12-03T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "“뒤주에 숨어든 쥐XX” “재명아”… 딱하고 창피한 장동혁의 입",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140762/2",
+     "pubDate": "2026-12-03T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "‘반도체 기술탈취’ 대형 로펌 대표 구속… 더 무겁게 처벌해야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140760/2",
+     "pubDate": "2026-12-03T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "‘12·3’ 2년… 아직 못 건넌 계엄의 늪",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133737/2",
+     "pubDate": "2026-12-02T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "북-중 밀착 속 ‘핵’ 침묵… 그 ‘不同의 틈새’ 파고들어야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133741/2",
+     "pubDate": "2026-12-02T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "미래기금 당겨 내년 예산 늘린 국회… 선심 짬짜미는 ‘찰떡’",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133739/2",
+     "pubDate": "2026-12-02T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "[횡설수설/이진영]헌정사 첫 영부인 매관매직 유죄",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140680/2",
+     "pubDate": "2026-12-03T14:18:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[동아광장/박용]양보 없는 정년 연장은 ‘사다리 걷어차기’",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140682/2",
+     "pubDate": "2026-12-03T14:15:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[오늘과 내일/한상준]현실화된 중수청-경찰 간 ‘사건 갈등’",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140765/2",
+     "pubDate": "2026-12-03T14:12:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[광화문에서/지민구]끝나지 않은 기준금리 인상… 年8%대 시대까지 대비해야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140685/2",
+     "pubDate": "2026-12-03T14:09:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[고양이 눈]시민의식",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140677/2",
+     "pubDate": "2026-12-03T14:06:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "승무원 하다 ‘런약사’로…“100일만 달리면 세상이 달라져요”[양종구의 100세 시대 건강법]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140576/2",
+     "pubDate": "2026-12-03T14:03:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "딸을 보내는 밤[이준식의 한시 한 수]〈396〉",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140755/2",
+     "pubDate": "2026-12-03T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "노릇한 목살 한 점에 온기까지… 연탄불에 고기를 굽는다는 것[김도언의 너희가 노포를 아느냐]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135139522/2",
+     "pubDate": "2026-12-03T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "모두를 위한 정년연장, 세대공감이 답이다[기고/권혁]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140589/2",
+     "pubDate": "2026-12-03T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[HBR 인사이트]모방 제품이 알려주는 정품의 가치",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140591/2",
+     "pubDate": "2026-12-03T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "마음속에 품고 다니는 문장 하나[고수리의 관계의 재발견]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140581/2",
+     "pubDate": "2026-12-03T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[횡설수설/장원재]올해의 단어 ‘슬로파간다’",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133631/2",
+     "pubDate": "2026-12-02T14:18:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[동아광장/이은주]모로 가면 서울에 못 간다",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133635/2",
+     "pubDate": "2026-12-02T14:15:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[오늘과 내일/홍수영]우리가 그들을 ‘거장’이라 부르는 이유",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261202/135133744/2",
+     "pubDate": "2026-12-02T14:12:00.000Z",
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "hankook",
