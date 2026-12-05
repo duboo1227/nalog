@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generatedAt": "2026-12-05T12:02:15.610Z",
+ "generatedAt": "2026-12-05T14:19:19.915Z",
  "core": [
   {
    "title": "\"내년 韓 경제성장률 3.1%\"… OECD,전망치 0.5%P 상향",
@@ -118,6 +118,45 @@
    "_size": 8
   },
   {
+   "title": "[속보] 코스닥 이어 코스피도 매도 사이드카…4%대 급락",
+   "link": "https://www.joongang.co.kr/article/25484674",
+   "src": "중앙일보",
+   "pubDate": "2026-12-04T05:47:56.000Z",
+   "papers": [
+    "중앙일보",
+    "조선일보",
+    "동아일보",
+    "한국경제"
+   ],
+   "n": 4,
+   "top": true,
+   "excl": false,
+   "score": 12.5,
+   "why": [
+    "4개 신문",
+    "메인 1",
+    "시장·정책"
+   ],
+   "more": [
+    {
+     "src": "조선일보",
+     "title": "[마켓뷰] ‘오픈AI 쇼크‘에 사이드카 발동… 코스피, 5200선에 털썩",
+     "link": "https://www.chosun.com/economy/stock-finance/2026/12/04/GFQTEN3FGY2WEM3DMU3DCNRTMM/"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘오픈AI 충격’ 韓증시 덮쳤다… 코스피-코스닥 매도 사이드카",
+     "link": "https://www.donga.com/news/Economy/article/all/20261204/135147183/2"
+    },
+    {
+     "src": "한국경제",
+     "title": "코스피도 매도 사이드카 발동…장중 고점 대비 7.61% 급락",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tUV8ySDZqaG12WktRYzQtUVJCZnZsRXlUcWJJSVc2Y2c1bEd4aFVJb3dNSXlsLTFxbTJza0xjcTNNNG5VMHlJSG5lZWlZSzV4cjRXWnVwM1pjUQ?oc=5"
+    }
+   ],
+   "_size": 4
+  },
+  {
    "title": "“SK하이닉스 솔리다임, 59조원 美낸드 공장 건설 계획 철회”",
    "link": "https://www.donga.com/news/Inter/article/all/20261205/135147512/1",
    "src": "동아일보",
@@ -159,44 +198,6 @@
     }
    ],
    "_size": 5
-  },
-  {
-   "title": "‘오픈AI 충격’ 韓증시 덮쳤다… 코스피-코스닥 매도 사이드카",
-   "link": "https://www.donga.com/news/Economy/article/all/20261204/135147183/2",
-   "src": "동아일보",
-   "pubDate": "2026-12-04T16:40:00.000Z",
-   "papers": [
-    "중앙일보",
-    "조선일보",
-    "동아일보",
-    "한국경제"
-   ],
-   "n": 4,
-   "top": false,
-   "excl": false,
-   "score": 10.5,
-   "why": [
-    "4개 신문",
-    "시장·정책"
-   ],
-   "more": [
-    {
-     "src": "중앙일보",
-     "title": "[속보] 코스닥 이어 코스피도 매도 사이드카…4%대 급락",
-     "link": "https://www.joongang.co.kr/article/25484674"
-    },
-    {
-     "src": "조선일보",
-     "title": "[마켓뷰] ‘오픈AI 쇼크‘에 사이드카 발동… 코스피, 5200선에 털썩",
-     "link": "https://www.chosun.com/economy/stock-finance/2026/12/04/GFQTEN3FGY2WEM3DMU3DCNRTMM/"
-    },
-    {
-     "src": "한국경제",
-     "title": "코스피도 매도 사이드카 발동…장중 고점 대비 7.61% 급락",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tUV8ySDZqaG12WktRYzQtUVJCZnZsRXlUcWJJSVc2Y2c1bEd4aFVJb3dNSXlsLTFxbTJza0xjcTNNNG5VMHlJSG5lZWlZSzV4cjRXWnVwM1pjUQ?oc=5"
-    }
-   ],
-   "_size": 4
   },
   {
    "title": "비트코인, AI 암호 위협에… 2년여 만에 5만 달러 선 붕괴",
@@ -444,7 +445,7 @@
      "link": "https://www.joongang.co.kr/article/25484767",
      "pubDate": "2026-12-04T14:01:12.000Z",
      "n": 1,
-     "score": 2.5
+     "score": 1
     },
     {
      "title": "쿠팡이츠, 한집배달비 할인 종료…1000원→지역별 최대 1490원",
@@ -528,7 +529,7 @@
      "link": "https://www.joongang.co.kr/article/25484674",
      "pubDate": "2026-12-04T05:47:56.000Z",
      "n": 4,
-     "score": 10.5
+     "score": 12.5
     },
     {
      "title": "中 칩 밀반입 인정한 젠슨황…판매한 칩도 추적, 조직도 개편",
@@ -542,7 +543,7 @@
      "link": "https://www.joongang.co.kr/article/25484551",
      "pubDate": "2026-12-03T20:00:00.000Z",
      "n": 1,
-     "score": 2
+     "score": 0
     }
    ],
    "tops": [
@@ -554,11 +555,11 @@
      "score": -2.5
     },
     {
-     "title": "“1층 도착 때까지 보고해” 李가 증시 맡긴 김용범 스타일",
-     "link": "https://www.joongang.co.kr/article/25484551",
-     "pubDate": "2026-12-03T20:00:00.000Z",
-     "n": 1,
-     "score": 2
+     "title": "[속보] 코스닥 이어 코스피도 매도 사이드카…4%대 급락",
+     "link": "https://www.joongang.co.kr/article/25484674",
+     "pubDate": "2026-12-04T05:47:56.000Z",
+     "n": 4,
+     "score": 12.5
     },
     {
      "title": "고추패치 붙이고 전기충격…스스로 고문 택한 CEO, 왜",
@@ -907,6 +908,20 @@
    "via": "rss",
    "items": [
     {
+     "title": "김영진, 李 대통령 비판한 유시민에 “이제 절제하고 그만할 때”",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/05/G5RGINBYHA4WGMTCGIYGENZUGQ/",
+     "pubDate": "2026-12-05T13:01:36.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "국힘, 경북 영주서 규탄대회… “조희대 탄핵은 개가 주인 무는 짓”",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/05/GQ4GEMJWHFSDQN3FMMYGEYRWGM/",
+     "pubDate": "2026-12-05T12:18:29.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
      "title": "11번가, 7485명 개인정보 유출… 이름·전화번호·메일 빠져나가",
      "link": "https://www.chosun.com/economy/industry-company/2026/12/05/GM3DKMJZMM2TSMBXGFTDOYLFGU/",
      "pubDate": "2026-12-05T10:22:41.000Z",
@@ -1040,20 +1055,6 @@
      "score": 0
     },
     {
-     "title": "[Why] 자연산 방어 도매가격 내렸는데… 마트에서는 참치 뱃살보다 비싼 이유",
-     "link": "https://www.chosun.com/economy/market_trend/2026/12/05/HA2TSMRRHA2DCMZTGI3TMNRWMY/",
-     "pubDate": "2026-12-04T21:00:00.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "[시승기] 흔들리지 않는 편안함… 전기차로 돌아온 ‘디 올 뉴 일렉트릭 GLC’",
-     "link": "https://www.chosun.com/economy/industry-company/2026/12/05/MU3DMMRQHE2GKNLFMIYGCMRRMU/",
-     "pubDate": "2026-12-04T21:00:00.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
      "title": "[스타트UP] ‘다리 76개’ 미드솔로 글로벌 시장 공략… K-스니커즈 세븐에잇언더",
      "link": "https://www.chosun.com/economy/smb-venture/2026/12/05/MNRWCMRTMQ2TMYJYGMYWKOBTMQ/",
      "pubDate": "2026-12-04T21:00:00.000Z",
@@ -1087,6 +1088,20 @@
      "pubDate": "2026-12-04T21:00:00.000Z",
      "n": 1,
      "score": 1.5
+    },
+    {
+     "title": "[Why] 자연산 방어 도매가격 내렸는데… 마트에서는 참치 뱃살보다 비싼 이유",
+     "link": "https://www.chosun.com/economy/market_trend/2026/12/05/HA2TSMRRHA2DCMZTGI3TMNRWMY/",
+     "pubDate": "2026-12-04T21:00:00.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "[시승기] 흔들리지 않는 편안함… 전기차로 돌아온 ‘디 올 뉴 일렉트릭 GLC’",
+     "link": "https://www.chosun.com/economy/industry-company/2026/12/05/MU3DMMRQHE2GKNLFMIYGCMRRMU/",
+     "pubDate": "2026-12-04T21:00:00.000Z",
+     "n": 1,
+     "score": 0.8
     },
     {
      "title": "부모 집 공짜로 살면 세금폭탄 맞는다…증여세 피하는 방법은",
@@ -1163,14 +1178,14 @@
      "link": "https://www.chosun.com/economy/int_economy/2026/12/04/HL3QW3LVRBB3FJRCBATDPQOHQY/",
      "pubDate": "2026-12-04T13:36:44.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "[기자수첩] 무심한 행정에 멈춰 선 부모급여",
      "link": "https://www.chosun.com/economy/economy_general/2026/12/04/MVQTGNBVGZRDOOLGGVSTCNJWGM/",
      "pubDate": "2026-12-04T12:31:47.000Z",
      "n": 1,
-     "score": -1.5
+     "score": -3
     },
     {
      "title": "강금실 “한미 정보동맹 강화…한반도 긴장 완화에 中 역할 견인”",
@@ -1373,7 +1388,7 @@
      "link": "https://www.chosun.com/economy/stock-finance/2026/12/04/GFQTEN3FGY2WEM3DMU3DCNRTMM/",
      "pubDate": "2026-12-04T07:12:27.000Z",
      "n": 4,
-     "score": 10.5
+     "score": 12.5
     },
     {
      "title": "삼양식품, 불닭 앞세워 식품업계 첫 ‘10억달러 수출의 탑’",
@@ -1450,7 +1465,7 @@
    ],
    "topsFrom": "page",
    "added": 48,
-   "kept": 30
+   "kept": 32
   },
   {
    "id": "donga",
@@ -1638,7 +1653,7 @@
      "link": "https://www.donga.com/news/Economy/article/all/20261204/135147183/2",
      "pubDate": "2026-12-04T16:40:00.000Z",
      "n": 4,
-     "score": 10.5
+     "score": 12.5
     },
     {
      "title": "‘양자컴’ 아이온큐 20% 급등, 가상자산주는 추락",
@@ -1708,7 +1723,7 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE10alU1UndIaDBIaDZ1VmkzQ0Fwd1JGdVVweDNEYnYwWk9QblJNanpEd3pfLWM2dlA2S2dyZnBvZ0lTenRKczV3VExaY1BmaFN6czV6QUN5UTZBOWE1Y1IzMXZTbUkxc0RUbjNnaWVxendoZw?oc=5",
      "pubDate": "2026-12-04T12:28:21.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "반도체 호황에… 소부장 구직 지원자 2배로 껑충｜퍼가기",
@@ -2211,14 +2226,14 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80T0lsQlF4alZ2aDNaSzdNMDBYc1FLcVR1OEFsTmg3VHlXeENPQ3NlM05wdnRnd0tEOUhVUGdORWFhU3psdUJHZXJhRGFERWtoc0RDS3E3LXJ0QQ?oc=5",
      "pubDate": "2026-12-04T13:35:58.000Z",
      "n": 1,
-     "score": 2.5
+     "score": 1
     },
     {
      "title": "한남대, 우수 창업기업 투자유치 위한 ‘HIPS 2.0 FINAL IR AWARDS 2026’ 개최 - 한경매거진",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qNDdfV1FaZlhmVHYxcHRYR2lidGlTMFh2YUV5NUg0LWRtY1dKWGhreVdRb3VYazItakpOY1k0UWxTVHNVRWg5Z25qUzdvOWtGQ1ZQN0pkb3RReUxic1hmcDRTQ3lQSU9Za3Jz?oc=5",
      "pubDate": "2026-12-04T13:13:00.000Z",
      "n": 1,
-     "score": -3
+     "score": -4.5
     },
     {
      "title": "\"중국이 제일 무서워요\"…잘나가던 K반도체에 켜진 경고등 [분석+]",
@@ -2414,7 +2429,7 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tUV8ySDZqaG12WktRYzQtUVJCZnZsRXlUcWJJSVc2Y2c1bEd4aFVJb3dNSXlsLTFxbTJza0xjcTNNNG5VMHlJSG5lZWlZSzV4cjRXWnVwM1pjUQ?oc=5",
      "pubDate": "2026-12-04T05:55:37.000Z",
      "n": 4,
-     "score": 10.5
+     "score": 12.5
     },
     {
      "title": "WSJ \"오픈AI 매출 두 달째 제자리…4분기 내부 목표 20% 미달\"",
