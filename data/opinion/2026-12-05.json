@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generatedAt": "2026-12-05T04:19:28.554Z",
+ "generatedAt": "2026-12-05T06:12:16.594Z",
  "debates": [
   {
    "topic": [
@@ -58,6 +58,31 @@
      "pubDate": "2026-12-03T09:10:00.000Z",
      "kind": "사설",
      "src": "경향신문",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "장동혁"
+   ],
+   "both": true,
+   "papers": 2,
+   "sides": [
+    {
+     "title": "“뒤주에 숨어든 쥐XX” “재명아”… 딱하고 창피한 장동혁의 입",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140762/2",
+     "pubDate": "2026-12-03T14:27:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "내란 사과·조작징계 의혹 해소 없이 밖으로 도는 장동혁",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1290611.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
      "lean": "진보"
     }
    ]
@@ -387,8 +412,128 @@
    "name": "동아일보",
    "lean": "보수",
    "home": "https://www.donga.com/news/Opinion",
-   "items": [],
-   "error": "https://rss.donga.com/editorials.xml… The operation was aborted due to timeout"
+   "items": [
+    {
+     "title": "슈퍼예산 하루 뒤 “추경”… 이러니 ‘재정중독’ 말 듣는 것",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261204/135146867/2",
+     "pubDate": "2026-12-04T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "‘평양 무인기’ 尹 2심도 중형… 거듭 확인된 ‘내란 목적 도발 유도’",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261204/135146871/2",
+     "pubDate": "2026-12-04T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "한준호 후보자의 학력-성공신화 둘러싼 거짓말 논란",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261204/135146869/2",
+     "pubDate": "2026-12-04T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "30년 만에 현대차 국내공장… 제조기지가 한국 경제 미래",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140758/2",
+     "pubDate": "2026-12-03T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "“뒤주에 숨어든 쥐XX” “재명아”… 딱하고 창피한 장동혁의 입",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140762/2",
+     "pubDate": "2026-12-03T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "‘반도체 기술탈취’ 대형 로펌 대표 구속… 더 무겁게 처벌해야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140760/2",
+     "pubDate": "2026-12-03T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "‘AI 평준화’ 시대[횡설수설/김창덕]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261204/135146845/2",
+     "pubDate": "2026-12-04T14:18:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[동아시론/이현출]국회 예산 심사 ‘소소위’ 관행 끝낼 입법 나서라",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261204/135146847/2",
+     "pubDate": "2026-12-04T14:15:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[오늘과 내일/전승훈]독보적 장르, 세계를 사로잡은 K등산",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261204/135146874/2",
+     "pubDate": "2026-12-04T14:12:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[광화문에서/유성열]與野가 들어야 할 격언… “이의 있으면 항소하시오”",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261204/135146849/2",
+     "pubDate": "2026-12-04T14:09:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[고양이 눈]마케팅의 씨앗",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261204/135146842/2",
+     "pubDate": "2026-12-04T14:06:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "슬픈 여자[박연준의 토요일은 시가 좋아]〈70〉",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261204/135146864/2",
+     "pubDate": "2026-12-04T14:03:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[횡설수설/이진영]헌정사 첫 영부인 매관매직 유죄",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140680/2",
+     "pubDate": "2026-12-03T14:18:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[동아광장/박용]양보 없는 정년 연장은 ‘사다리 걷어차기’",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140682/2",
+     "pubDate": "2026-12-03T14:15:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[오늘과 내일/한상준]현실화된 중수청-경찰 간 ‘사건 갈등’",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140765/2",
+     "pubDate": "2026-12-03T14:12:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[광화문에서/지민구]끝나지 않은 기준금리 인상… 年8%대 시대까지 대비해야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140685/2",
+     "pubDate": "2026-12-03T14:09:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[고양이 눈]시민의식",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140677/2",
+     "pubDate": "2026-12-03T14:06:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "승무원 하다 ‘런약사’로…“100일만 달리면 세상이 달라져요”[양종구의 100세 시대 건강법]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140576/2",
+     "pubDate": "2026-12-03T14:03:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "딸을 보내는 밤[이준식의 한시 한 수]〈396〉",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135140755/2",
+     "pubDate": "2026-12-03T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "노릇한 목살 한 점에 온기까지… 연탄불에 고기를 굽는다는 것[김도언의 너희가 노포를 아느냐]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261203/135139522/2",
+     "pubDate": "2026-12-03T14:00:00.000Z",
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "hankook",
