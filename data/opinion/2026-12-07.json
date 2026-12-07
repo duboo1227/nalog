@@ -1,50 +1,7 @@
 {
  "date": "2026-12-07",
- "generatedAt": "2026-12-06T23:57:17.274Z",
+ "generatedAt": "2026-12-07T02:27:35.689Z",
  "debates": [
-  {
-   "topic": [
-    "한준호",
-    "후보자",
-    "의혹"
-   ],
-   "both": true,
-   "papers": 4,
-   "sides": [
-    {
-     "title": "끝없는 한준호 후보자 거짓말 의혹…공직자 자격에 의문",
-     "link": "https://www.joongang.co.kr/article/25485116",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
-     "title": "외신까지 번진 한준호 후보자의 ‘인종 비하’ 논란",
-     "link": "https://www.hankookilbo.com/news/article/A2026120614080005597",
-     "pubDate": null,
-     "kind": "칼럼",
-     "src": "한국일보",
-     "lean": "중도"
-    },
-    {
-     "title": "학력·인종차별 논란 한준호 후보자, 진솔하게 소명하고 사과하길",
-     "link": "https://www.khan.co.kr/article/202612061856001/",
-     "pubDate": "2026-12-06T09:56:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    },
-    {
-     "title": "내란 사과·조작징계 의혹 해소 없이 밖으로 도는 장동혁",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1290611.html",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
-     "lean": "진보"
-    }
-   ]
-  },
   {
    "topic": [
     "AI발"
@@ -64,6 +21,32 @@
      "title": "AI발 암호 해독 위협 현실화, 디지털 보안체계 개편 서둘러야",
      "link": "https://www.khan.co.kr/article/202612061810011/",
      "pubDate": "2026-12-06T09:10:01.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "한준호",
+    "후보자"
+   ],
+   "both": false,
+   "papers": 2,
+   "sides": [
+    {
+     "title": "외신까지 번진 한준호 후보자의 ‘인종 비하’ 논란",
+     "link": "https://www.hankookilbo.com/news/article/A2026120614080005597",
+     "pubDate": null,
+     "kind": "칼럼",
+     "src": "한국일보",
+     "lean": "중도"
+    },
+    {
+     "title": "학력·인종차별 논란 한준호 후보자, 진솔하게 소명하고 사과하길",
+     "link": "https://www.khan.co.kr/article/202612061856001/",
+     "pubDate": "2026-12-06T09:56:00.000Z",
      "kind": "사설",
      "src": "경향신문",
      "lean": "진보"
@@ -115,9 +98,9 @@
      "kind": "사설"
     },
     {
-     "title": "[데스크에서] ‘스토킹 법정형’부터 높여라",
-     "link": "https://www.chosun.com/opinion/desk/2026/12/07/M4ME4IPXANEXJMVUWKEX7K3BZU/",
-     "pubDate": "2026-12-06T14:35:00.000Z",
+     "title": "[경제포커스] “삼전닉스 이익 늘어난다... 조금만 더 참고 버티시길”",
+     "link": "https://www.chosun.com/opinion/economic_focus/2026/12/06/3JW5PMTCBBDL3DHOL3XJREIF5U/",
+     "pubDate": "2026-12-06T09:06:56.000Z",
      "kind": "칼럼"
     },
     {
@@ -130,6 +113,12 @@
      "title": "[알립니다] 조선일보 독자들에게 ‘박정희 사진집’ 드립니다",
      "link": "https://www.chosun.com/opinion/2026/12/07/WR6DSBZODZHUPESLVVL4CH4JXE/",
      "pubDate": "2026-12-06T15:52:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[데스크에서] ‘스토킹 법정형’부터 높여라",
+     "link": "https://www.chosun.com/opinion/desk/2026/12/07/M4ME4IPXANEXJMVUWKEX7K3BZU/",
+     "pubDate": "2026-12-06T14:35:00.000Z",
      "kind": "칼럼"
     },
     {
@@ -163,12 +152,6 @@
      "kind": "칼럼"
     },
     {
-     "title": "“삼전닉스 이익 늘어난다... 조금만 더 참고 버티시길”",
-     "link": "https://www.chosun.com/opinion/economic_focus/2026/12/06/3JW5PMTCBBDL3DHOL3XJREIF5U/",
-     "pubDate": "2026-12-06T09:06:56.000Z",
-     "kind": "칼럼"
-    },
-    {
      "title": "[만물상] 진짜 돼지는 누구인가",
      "link": "https://www.chosun.com/opinion/manmulsang/2026/12/06/6GJ3RTQVIBG7JI2V3YPZRLD3AU/",
      "pubDate": "2026-12-06T11:11:42.000Z",
@@ -187,128 +170,8 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [
-    {
-     "title": "끝없는 한준호 후보자 거짓말 의혹…공직자 자격에 의문",
-     "link": "https://www.joongang.co.kr/article/25485116",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "정권 따라 손바닥 뒤집듯 결론 달라지는 감사원",
-     "link": "https://www.joongang.co.kr/article/25485115",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "선거사범들만 웃게 만든 검사 보완수사권 폐지",
-     "link": "https://www.joongang.co.kr/article/25485114",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "반헌법적 대법원장 탄핵 추진, 이젠 멈춰야 한다",
-     "link": "https://www.joongang.co.kr/article/25484803",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "병렬형 지휘체계로 한·미 연합방위력 유지할 수 있나",
-     "link": "https://www.joongang.co.kr/article/25484524",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "계엄의 강 아직도 건너지 못한 국민의힘",
-     "link": "https://www.joongang.co.kr/article/25484520",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "[한 컷] 하늘의 제왕",
-     "link": "https://www.joongang.co.kr/article/25485086",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "설마 김정은이 핵을 쏠까?",
-     "link": "https://www.joongang.co.kr/article/25485113",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "정부는 모범 대주주인가",
-     "link": "https://www.joongang.co.kr/article/25485112",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "12·3 계엄후 2년...다시 흔들리는 민주주의",
-     "link": "https://www.joongang.co.kr/article/25485111",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "미·중 전략 경쟁시대, 중국의 ‘단검’이 돼가는 북한 핵",
-     "link": "https://www.joongang.co.kr/article/25485110",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "청년에게 ‘어차피’를 선택하게 만드는 국가",
-     "link": "https://www.joongang.co.kr/article/25485109",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "감각의 질서를 바꾸는 확장현실",
-     "link": "https://www.joongang.co.kr/article/25485108",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "‘사랑꾼 젠슨 황’의 무서운 습관",
-     "link": "https://www.joongang.co.kr/article/25485107",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "텍사스도 달라졌는데",
-     "link": "https://www.joongang.co.kr/article/25485106",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "증권전문가 활용법",
-     "link": "https://www.joongang.co.kr/article/25485096",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "사기인가, 혁신인가?",
-     "link": "https://www.joongang.co.kr/article/25485087",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
-     "link": "https://www.joongang.co.kr/article/25400758",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
-     "link": "https://www.joongang.co.kr/article/25394046",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "역할 애매한 중수청…이대로는 사건 피해자 부담만 증가한다",
-     "link": "https://www.joongang.co.kr/article/25387011",
-     "pubDate": null,
-     "kind": "칼럼"
-    }
-   ]
+   "items": [],
+   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
   },
   {
    "id": "donga",
