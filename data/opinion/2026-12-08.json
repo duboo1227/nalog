@@ -1,58 +1,7 @@
 {
  "date": "2026-12-08",
- "generatedAt": "2026-12-08T06:14:14.215Z",
+ "generatedAt": "2026-12-08T08:38:58.214Z",
  "debates": [
-  {
-   "topic": [
-    "한준호",
-    "후보자",
-    "의혹"
-   ],
-   "both": true,
-   "papers": 5,
-   "sides": [
-    {
-     "title": "끝없는 한준호 후보자 거짓말 의혹…공직자 자격에 의문",
-     "link": "https://www.joongang.co.kr/article/25485116",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
-     "title": "공소청이 인정한 ‘정원오 칸쿤 의혹’, 경찰은 왜 “허위”라 했던 건가",
-     "link": "https://www.chosun.com/opinion/editorial/2026/12/08/GBGI2G2SQNFRFOMJPL6PS35JZE/",
-     "pubDate": "2026-12-07T15:00:00.000Z",
-     "kind": "사설",
-     "src": "조선일보",
-     "lean": "보수"
-    },
-    {
-     "title": "외신까지 번진 한준호 후보자의 ‘인종 비하’ 논란",
-     "link": "https://www.hankookilbo.com/news/article/A2026120614080005597",
-     "pubDate": null,
-     "kind": "칼럼",
-     "src": "한국일보",
-     "lean": "중도"
-    },
-    {
-     "title": "학력·인종차별 논란 한준호 후보자, 진솔하게 소명하고 사과하길",
-     "link": "https://www.khan.co.kr/article/202612061856001/",
-     "pubDate": "2026-12-06T09:56:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    },
-    {
-     "title": "한준호, ‘행안부 수장’ 자격 있는지 스스로 성찰하길",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1290952.html",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
-     "lean": "진보"
-    }
-   ]
-  },
   {
    "topic": [
     "사이버",
@@ -126,32 +75,6 @@
      "pubDate": null,
      "kind": "사설",
      "src": "한겨레",
-     "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "반대",
-    "탄핵"
-   ],
-   "both": true,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "판사들 잇따른 반대에도 대법원장 탄핵 강행하려는 여당",
-     "link": "https://www.joongang.co.kr/article/25485461",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
-     "title": "‘탄핵 반대’ 릴레이 나선 법원, 시민은 안중에 없나",
-     "link": "https://www.khan.co.kr/article/202612072021001/",
-     "pubDate": "2026-12-07T11:21:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
      "lean": "진보"
     }
    ]
@@ -316,128 +239,8 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [
-    {
-     "title": "사상 최대 예산 잉크도 안 말랐는데 추경 저울질 하나",
-     "link": "https://www.joongang.co.kr/article/25485465",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "“삶의 궤적”을 탓하는 게 아니라 정직성을 묻는 것이다",
-     "link": "https://www.joongang.co.kr/article/25485464",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "판사들 잇따른 반대에도 대법원장 탄핵 강행하려는 여당",
-     "link": "https://www.joongang.co.kr/article/25485461",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "끝없는 한준호 후보자 거짓말 의혹…공직자 자격에 의문",
-     "link": "https://www.joongang.co.kr/article/25485116",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "정권 따라 손바닥 뒤집듯 결론 달라지는 감사원",
-     "link": "https://www.joongang.co.kr/article/25485115",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "선거사범들만 웃게 만든 검사 보완수사권 폐지",
-     "link": "https://www.joongang.co.kr/article/25485114",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "[한 컷] 나눔의 하트",
-     "link": "https://www.joongang.co.kr/article/25485409",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "영생의 문은 누가 열어줄까",
-     "link": "https://www.joongang.co.kr/article/25485457",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "뉘른베르크 재판과 내란 재판",
-     "link": "https://www.joongang.co.kr/article/25485454",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "사람 대신 AI 찾는 아이들 마음건강 괜찮을까",
-     "link": "https://www.joongang.co.kr/article/25485451",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "미국 없는 사우디, 좌초 위기에 놓인 빈 살만의 꿈",
-     "link": "https://www.joongang.co.kr/article/25485447",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "“연구는 50%에 불과” 시장조사·창업 외친 출연연 원장님",
-     "link": "https://www.joongang.co.kr/article/25485446",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "익숙한 것과의 이별",
-     "link": "https://www.joongang.co.kr/article/25485442",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "지방의 약자 프레임",
-     "link": "https://www.joongang.co.kr/article/25485439",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "지능을 돈으로 사는 시대의 격차",
-     "link": "https://www.joongang.co.kr/article/25485436",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "부부의 은퇴설계엔 한 줄이 더 필요하다",
-     "link": "https://www.joongang.co.kr/article/25485434",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "“인생은 연기”라는 장관 후보자",
-     "link": "https://www.joongang.co.kr/article/25485423",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
-     "link": "https://www.joongang.co.kr/article/25400758",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
-     "link": "https://www.joongang.co.kr/article/25394046",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "역할 애매한 중수청…이대로는 사건 피해자 부담만 증가한다",
-     "link": "https://www.joongang.co.kr/article/25387011",
-     "pubDate": null,
-     "kind": "칼럼"
-    }
-   ]
+   "items": [],
+   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
   },
   {
    "id": "donga",
@@ -598,8 +401,8 @@
      "kind": "칼럼"
     },
     {
-     "title": "전도연의 ‘가능한 수상’",
-     "link": "https://www.hankookilbo.com/news/article/A2026120623510004810",
+     "title": "이젠 삼수도 필수?",
+     "link": "https://www.hankookilbo.com/news/article/A2026120813340003569",
      "pubDate": null,
      "kind": "칼럼"
     },
@@ -618,6 +421,12 @@
     {
      "title": "케인스 신화에 일조한 그의 전쟁 예언",
      "link": "https://www.hankookilbo.com/news/article/A2026120710480001472",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "전도연의 ‘가능한 수상’",
+     "link": "https://www.hankookilbo.com/news/article/A2026120623510004810",
      "pubDate": null,
      "kind": "칼럼"
     },
@@ -670,6 +479,18 @@
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1290747.html",
      "pubDate": null,
      "kind": "사설"
+    },
+    {
+     "title": "따뜻한 겨울의 서늘한 미래 [강석기의 과학풍경]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1291067.html",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "그린스펀의 ‘속옷 지수’와 2027년 한국 경제 [아침햇발]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1291053.html",
+     "pubDate": null,
+     "kind": "칼럼"
     },
     {
      "title": "‘필립스 머신’과 반도체 호황 [유레카]",
@@ -740,18 +561,6 @@
     {
      "title": "‘겨울철 별미’의 속사정 [유레카]",
      "link": "https://www.hani.co.kr/arti/opinion/column/1290765.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "민주당, 트럼프 견제와 민생 회복 다 해낼 수 있을까 [세계의 창]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1290764.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "쳇바퀴 도는 여…수렁 빠진 야 [한겨레 프리즘]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1290763.html",
      "pubDate": null,
      "kind": "칼럼"
     }
