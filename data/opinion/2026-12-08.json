@@ -1,58 +1,7 @@
 {
  "date": "2026-12-08",
- "generatedAt": "2026-12-08T10:22:21.345Z",
+ "generatedAt": "2026-12-08T12:18:17.927Z",
  "debates": [
-  {
-   "topic": [
-    "한준호",
-    "후보자",
-    "의혹"
-   ],
-   "both": true,
-   "papers": 5,
-   "sides": [
-    {
-     "title": "끝없는 한준호 후보자 거짓말 의혹…공직자 자격에 의문",
-     "link": "https://www.joongang.co.kr/article/25485116",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
-     "title": "공소청이 인정한 ‘정원오 칸쿤 의혹’, 경찰은 왜 “허위”라 했던 건가",
-     "link": "https://www.chosun.com/opinion/editorial/2026/12/08/GBGI2G2SQNFRFOMJPL6PS35JZE/",
-     "pubDate": "2026-12-07T15:00:00.000Z",
-     "kind": "사설",
-     "src": "조선일보",
-     "lean": "보수"
-    },
-    {
-     "title": "외신까지 번진 한준호 후보자의 ‘인종 비하’ 논란",
-     "link": "https://www.hankookilbo.com/news/article/A2026120614080005597",
-     "pubDate": null,
-     "kind": "칼럼",
-     "src": "한국일보",
-     "lean": "중도"
-    },
-    {
-     "title": "학력·인종차별 논란 한준호 후보자, 진솔하게 소명하고 사과하길",
-     "link": "https://www.khan.co.kr/article/202612061856001/",
-     "pubDate": "2026-12-06T09:56:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    },
-    {
-     "title": "한준호, ‘행안부 수장’ 자격 있는지 스스로 성찰하길",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1290952.html",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
-     "lean": "진보"
-    }
-   ]
-  },
   {
    "topic": [
     "사이버",
@@ -106,6 +55,41 @@
   },
   {
    "topic": [
+    "의혹",
+    "자격",
+    "한준호"
+   ],
+   "both": true,
+   "papers": 3,
+   "sides": [
+    {
+     "title": "끝없는 한준호 후보자 거짓말 의혹…공직자 자격에 의문",
+     "link": "https://www.joongang.co.kr/article/25485116",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
+     "title": "공소청이 인정한 ‘정원오 칸쿤 의혹’, 경찰은 왜 “허위”라 했던 건가",
+     "link": "https://www.chosun.com/opinion/editorial/2026/12/08/GBGI2G2SQNFRFOMJPL6PS35JZE/",
+     "pubDate": "2026-12-07T15:00:00.000Z",
+     "kind": "사설",
+     "src": "조선일보",
+     "lean": "보수"
+    },
+    {
+     "title": "한준호, ‘행안부 수장’ 자격 있는지 스스로 성찰하길",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1290952.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
     "반대",
     "탄핵"
    ],
@@ -124,56 +108,6 @@
      "title": "‘탄핵 반대’ 릴레이 나선 법원, 시민은 안중에 없나",
      "link": "https://www.khan.co.kr/article/202612072021001/",
      "pubDate": "2026-12-07T11:21:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "정청래"
-   ],
-   "both": true,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "‘주식피해 구제에 공적자금도’… 그게 정청래 쌈짓돈인가",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261207/135159205/2",
-     "pubDate": "2026-12-07T14:27:00.000Z",
-     "kind": "사설",
-     "src": "동아일보",
-     "lean": "보수"
-    },
-    {
-     "title": "정청래 전 대표가 치켜든 ‘여당 쇄신’ 깃발, 누굴 위한 것인가",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1290766.html",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
-     "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "AI발"
-   ],
-   "both": true,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "실질임금 줄고 AI발 채용 위축까지… 더 내몰리는 20대",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261206/135152193/2",
-     "pubDate": "2026-12-06T14:24:00.000Z",
-     "kind": "사설",
-     "src": "동아일보",
-     "lean": "보수"
-    },
-    {
-     "title": "AI발 암호 해독 위협 현실화, 디지털 보안체계 개편 서둘러야",
-     "link": "https://www.khan.co.kr/article/202612061810011/",
-     "pubDate": "2026-12-06T09:10:01.000Z",
      "kind": "사설",
      "src": "경향신문",
      "lean": "진보"
@@ -641,6 +575,12 @@
    "home": "https://www.hani.co.kr/arti/opinion",
    "items": [
     {
+     "title": "민주당은 탄핵소추 숙고하고, 조희대는 사퇴해야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1291115.html",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
      "title": "촉법소년 연령 13살로 하향, 국회서 신중히 논의하길",
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1291098.html",
      "pubDate": null,
@@ -671,10 +611,16 @@
      "kind": "사설"
     },
     {
-     "title": "정청래 전 대표가 치켜든 ‘여당 쇄신’ 깃발, 누굴 위한 것인가",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1290766.html",
+     "title": "‘언론 사명’과 ‘총독부 요구’ 사이…동아일보의 갈 길은 무엇이오",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1291113.html",
      "pubDate": null,
-     "kind": "사설"
+     "kind": "칼럼"
+    },
+    {
+     "title": "정년연장, 세대 간 갈등으로 볼 일인가 [세상읽기]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1291110.html",
+     "pubDate": null,
+     "kind": "칼럼"
     },
     {
      "title": "신뢰 상실의 시대와 디지털 경제의 재검토 [전성인 칼럼]",
@@ -747,18 +693,6 @@
      "link": "https://www.hani.co.kr/arti/opinion/because/1290941.html",
      "pubDate": null,
      "kind": "칼럼"
-    },
-    {
-     "title": "연말의 설렘, 기다림이 주는 선물 [유레카]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1290903.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "죽어야 할 존재로 태어나는 동물에 대하여 [정진아의 다르지만 함께]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1290788.html",
-     "pubDate": null,
-     "kind": "칼럼"
     }
    ]
   },
@@ -768,6 +702,18 @@
    "lean": "진보",
    "home": "https://www.khan.co.kr/opinion",
    "items": [
+    {
+     "title": "장애인 가구 열악한 주거 현실, 적극적 대책 시급하다",
+     "link": "https://www.khan.co.kr/article/202612081924001/",
+     "pubDate": "2026-12-08T10:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "촉법소년 연령 결국 하향, 재사회화 뒷받침할 후속대책 마련해야",
+     "link": "https://www.khan.co.kr/article/202612081923001/",
+     "pubDate": "2026-12-08T10:23:00.000Z",
+     "kind": "사설"
+    },
     {
      "title": "대통령 중재에도 모호한 균열 봉합, ‘석·청’ 통합 리더십 발휘하길",
      "link": "https://www.khan.co.kr/article/202612081921001/",
@@ -793,16 +739,46 @@
      "kind": "사설"
     },
     {
-     "title": "학력·인종차별 논란 한준호 후보자, 진솔하게 소명하고 사과하길",
-     "link": "https://www.khan.co.kr/article/202612061856001/",
-     "pubDate": "2026-12-06T09:56:00.000Z",
-     "kind": "사설"
+     "title": "[기자메모]PF 연대보증 기업 구제 못하는 금융당국",
+     "link": "https://www.khan.co.kr/article/202612082025005/",
+     "pubDate": "2026-12-08T11:25:00.000Z",
+     "kind": "칼럼"
     },
     {
-     "title": "AI발 암호 해독 위협 현실화, 디지털 보안체계 개편 서둘러야",
-     "link": "https://www.khan.co.kr/article/202612061810011/",
-     "pubDate": "2026-12-06T09:10:01.000Z",
-     "kind": "사설"
+     "title": "[정희진의 낯선 사이]“다음 세대는 무임승차하길”",
+     "link": "https://www.khan.co.kr/article/202612082007005/",
+     "pubDate": "2026-12-08T11:07:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[송혁기의 책상물림]거병에게 주는 처방전",
+     "link": "https://www.khan.co.kr/article/202612082005025/",
+     "pubDate": "2026-12-08T11:05:02.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[국제칼럼]중동의 평범한 일상을 꿈꾸며",
+     "link": "https://www.khan.co.kr/article/202612082005015/",
+     "pubDate": "2026-12-08T11:05:01.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[박상훈의 민주주의 시간]원인은 당 내부에 있다",
+     "link": "https://www.khan.co.kr/article/202612082005005/",
+     "pubDate": "2026-12-08T11:05:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[공감]의지력이 발목을 잡는다",
+     "link": "https://www.khan.co.kr/article/202612082002015/",
+     "pubDate": "2026-12-08T11:02:01.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[경제직필]수출 느는데 왜 살림은 빠듯한가",
+     "link": "https://www.khan.co.kr/article/202612082002005/",
+     "pubDate": "2026-12-08T11:02:00.000Z",
+     "kind": "칼럼"
     },
     {
      "title": "[여적]겨울 장마",
@@ -844,48 +820,6 @@
      "title": "[기고]괴짜와 혁신가 사이…‘열린 사고’가 건네는 것",
      "link": "https://www.khan.co.kr/article/202612071954025/",
      "pubDate": "2026-12-07T10:54:02.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[박래군의 인권과 삶]인권은 아직 실현되지 못하고 있다",
-     "link": "https://www.khan.co.kr/article/202612071954015/",
-     "pubDate": "2026-12-07T10:54:01.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[직설]‘유명성 자본’에 명운을 건 이유",
-     "link": "https://www.khan.co.kr/article/202612071954005/",
-     "pubDate": "2026-12-07T10:54:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[오항녕의 독사관견 讀史管見]“도대체 역사는 어디에 쓰나요”",
-     "link": "https://www.khan.co.kr/article/202612071951005/",
-     "pubDate": "2026-12-07T10:51:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[여적]‘무치지치’(無恥之恥)",
-     "link": "https://www.khan.co.kr/article/202612071837001/",
-     "pubDate": "2026-12-07T09:37:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[NGO 현장]민주정의 실패, 지금 필요한 건",
-     "link": "https://www.khan.co.kr/article/202612062012015/",
-     "pubDate": "2026-12-06T11:12:01.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[엄기호의 악당과 위선자]눈치와 염치",
-     "link": "https://www.khan.co.kr/article/202612062012005/",
-     "pubDate": "2026-12-06T11:12:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[고영의 문헌 속 ‘밥상’]과자, 감각, 시대, 옥춘당",
-     "link": "https://www.khan.co.kr/article/202612062011005/",
-     "pubDate": "2026-12-06T11:11:00.000Z",
      "kind": "칼럼"
     }
    ]
