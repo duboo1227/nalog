@@ -27,7 +27,16 @@ let reactReady = true, caseHearts = {};
 // 소견과 판독을 한 칸으로: 예전에 따로 적은 케이스는 이어 붙여서 보여줌
 const fi = c => [c.findings, c.impression].map(x => (x || "").trim()).filter(Boolean).join("\n\n");
 
-const sb = window.supabase.createClient(CFG.SUPABASE_URL, CFG.SUPABASE_ANON_KEY);
+// /share?demo → 로그인 없이 둘러보는 데모 (가짜 데이터, 저장 안 됨)
+const DEMO = /[?&]demo\b/.test(location.search) && typeof window.makeShareDemo === "function";
+const sb = DEMO ? window.makeShareDemo() : window.supabase.createClient(CFG.SUPABASE_URL, CFG.SUPABASE_ANON_KEY);
+if (DEMO) {
+  document.body.classList.add("demo");
+  const b = document.createElement("div"); b.className = "demobar";
+  b.innerHTML = `<b>👀 둘러보기 데모</b> 예시 케이스야. 사진은 실제 환자 영상이 아니라 그려 만든 그림이고, 올리기·댓글·하트를 눌러봐도 저장되지 않아 (새로고침하면 처음으로). <a href="/share">진짜로 들어가기 →</a>`;
+  document.querySelector(".wrap").prepend(b);
+  $("#pwBtn").hidden = true; $("#logoutBtn").textContent = "데모 나가기";
+}
 let user = null, me = null, members = {}, cases = [], counts = {}, filter = "전체", who = "", signed = {}, edit = null, viewId = null;
 
 let stT;
@@ -71,7 +80,7 @@ $("#joinForm").addEventListener("submit", async e => {
   if (!data) { m.textContent = "초대코드가 맞지 않아. 다시 확인해줘."; return; }
   m.hidden = true; start();
 });
-$("#logoutBtn").addEventListener("click", async () => { await sb.auth.signOut(); location.reload(); });
+$("#logoutBtn").addEventListener("click", async () => { if (DEMO) { location.href = "/share"; return; } await sb.auth.signOut(); location.reload(); });
 $("#nickBtn").addEventListener("click", () => {
   openSheet(`<div class="phead"><h2 id="mTitle">닉네임 바꾸기</h2><button class="x" data-act="close" aria-label="닫기">×</button></div>
     <form id="nickForm" style="display:flex;flex-direction:column;gap:10px"><input type="text" id="nick2" maxlength="20" value="${esc(me.nickname)}" required><div><button class="btn primary" type="submit">저장</button></div></form>`);
