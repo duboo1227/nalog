@@ -422,7 +422,9 @@ async function uploadDiaryImages(files) {
   if (day.diaryLocked && !diaryKey) return;
   diaryUploading = true;
   const msg = $("#diaryUpMsg"), added = []; let err = "";
-  for (const [i, f] of files.entries()) {
+  for (let [i, f] of files.entries()) {
+    // ✂️ 올리기 전에 위(환자정보 띠)·아래 잘라내기
+    if (window.cropMedia) { f = await window.cropMedia(f); if (!f) continue; }
     msg.textContent = `올리는 중 ${i + 1}/${files.length}…`;
     if (f.size > 20 * 1024 * 1024) { err = `${f.name}: 20MB 초과`; continue; }
     const ext = ((f.type.split("/")[1] || "").replace("jpeg", "jpg").replace(/[^a-z0-9]/g, "")) || "jpg";
@@ -1229,7 +1231,9 @@ async function uploadFiles(files) {
   if (!files || !files.length || uploading) return;
   uploading = true;
   readForm(); const msg = $("#cUpMsg"); let err = "";
-  for (const [i, f] of files.entries()) {
+  for (let [i, f] of files.entries()) {
+    // ✂️ 올리기 전에 위(환자정보 띠)·아래 잘라내기
+    if (window.cropMedia) { f = await window.cropMedia(f); if (!f) continue; }
     msg.textContent = `올리는 중 ${i + 1}/${files.length}…`;
     const vid = f.type.startsWith("video/") || VID_RE.test(f.name || "");
     if (f.size > (vid ? MAX_VID : MAX_IMG)) { err = `${f.name}: ${vid ? "동영상 50MB" : "사진 20MB"} 초과 (${(f.size / 1048576).toFixed(0)}MB)${vid ? " · 더 짧게 자르거나 720p로 찍어줘" : ""}`; continue; }
