@@ -1177,7 +1177,7 @@ async function renderCaseSheet(editing) {
     <label class="field"><span>태그 (쉼표로 구분)</span><input type="text" id="cTags" value="${esc((c.tags || []).join(", "))}" placeholder="예: 석회화, f/u, 조직검사"></label>
     ${shareReady ? `<label class="sharechk"><input type="checkbox" id="cShared" ${c.shared ? "checked" : ""}> 👥 친구들과 공유 <span class="muted">('케이스 같이 보기'에 올라가고 친구들이 댓글을 달 수 있어)</span></label>` : ""}
     <div class="field"><span>이미지·동영상 (메모 사진, 캡처, cine 클립)</span>
-      <div class="uploads">${(c.images || []).map((p, k, L) => `<div class="u">${mediaHtml(p, "edit")}<button data-rm-img="${k}" aria-label="빼기">×</button><button type="button" class="ucrop" data-crop="${k}" aria-label="다시 자르기" title="다시 자르기">✂️</button><span class="uno">${k + 1}</span><span class="umv">${k ? `<button type="button" data-mv="${k}" data-d="-1" aria-label="앞으로">◀</button>` : ""}${k < L.length - 1 ? `<button type="button" data-mv="${k}" data-d="1" aria-label="뒤로">▶</button>` : ""}</span></div>`).join("")}</div>${(c.images || []).length > 1 ? `<span class="muted uhint">◀ ▶로 순서 바꾸기 · 1번이 목록 썸네일</span>` : ""}
+      <div class="uploads">${(c.images || []).map((p, k, L) => `<div class="u">${mediaHtml(p, "edit")}<button data-rm-img="${k}" aria-label="빼기">×</button><button type="button" class="ucrop" data-crop="${k}" aria-label="다시 자르기" title="다시 자르기">✂️</button><span class="uno">${k + 1}</span><span class="umv">${k ? `<button type="button" data-mv="${k}" data-d="-1" aria-label="앞으로">◀</button>` : ""}${k < L.length - 1 ? `<button type="button" data-mv="${k}" data-d="1" aria-label="뒤로">▶</button>` : ""}</span></div>`).join("")}</div>${(c.images || []).length > 1 ? `<span class="muted uhint">◀ ▶로 순서 바꾸기 · 1번이 목록 썸네일</span>` : ""}${(c.images || []).length ? ` <button type="button" class="linkbtn" data-cropall>✂️ 전부 한 번에 다시 자르기</button>` : ""}
       <div class="pastebox" id="cPaste" contenteditable="true" role="textbox" aria-label="이미지 붙여넣기 칸" inputmode="none">
         <b>여기에 이미지 붙여넣기</b>
         <span>PC: 복사 후 Ctrl+V (⌘V) · 폰: 이 칸을 길게 눌러 '붙여넣기' · 끌어다 놓기도 돼 · 동영상은 끌어다 놓기나 '파일에서 선택'으로</span>
@@ -1225,6 +1225,15 @@ function readForm() {
   if ($("#cShared")) c.shared = $("#cShared").checked;
 }
 let uploading = false;
+async function recropAll() {
+  const L = (editCase.data.images || []).slice(); if (!L.length) return;
+  $("#cUpMsg").textContent = ("원본 " + L.length + "개 불러오는 중…");
+  try {
+    const files = [];
+    for (const p of L) { const r = await fetch(imgUrl(p)); if (!r.ok) throw new Error("HTTP " + r.status); const b = await r.blob(); files.push(new File([b], p.split("/").pop(), { type: b.type || (isVid(p) ? "video/mp4" : "image/jpeg") })); }
+    await uploadFiles(files, L.map((_, k) => k));
+  } catch (e) { $("#cUpMsg").textContent = ("불러오지 못했어: " + e.message); }
+}
 // ✂️ 이미 올린 사진·동영상 다시 자르기: 저장소에서 받아와 자르기 화면에 띄우고, 잘린 파일로 같은 자리를 바꿈 (저장 시 예전 파일 삭제)
 async function recropAt(k) {
   const p = (editCase.data.images || [])[k]; if (!p) return;
@@ -1239,11 +1248,16 @@ async function uploadFiles(files, at) {   // at: 다시 자른 파일을 바꿔 
   if (!files || !files.length || uploading) return;
   uploading = true;
   readForm(); const msg = $("#cUpMsg"); let err = "";
+  let auto = null;   // '남은 것도 이 높이로' 고르면 이후 파일은 화면 없이 같은 높이로 자름
   for (let [i, f] of files.entries()) {
     // ✂️ 올리기 전에 위(환자정보 띠)·아래 잘라내기
-    const orig = f;
-    if (window.cropMedia) { f = await window.cropMedia(f); if (!f) continue; }
-    if (at != null && f === orig) continue;   // 다시 자르기에서 '자르지 않고' 고르면 그대로 둠
+    const orig = f, slot = Array.isArray(at) ? at[i] : at;
+    try {
+      if (auto) f = await window.cropApply(f, auto, `동영상 자르는 중 ${i + 1}/${files.length}`);
+      else if (window.cropMedia) { f = await window.cropMedia(f, { rest: files.length - 1 - i }); if (window.cropMedia.applyAll) auto = window.cropMedia.applyAll; }
+    } catch (e) { err = `${orig.name}: 자르지 못했어 (${e.message})`; continue; }
+    if (!f) continue;
+    if (slot != null && f === orig) continue;   // 다시 자르기에서 '자르지 않고' 고르면 그대로 둠
     msg.textContent = `올리는 중 ${i + 1}/${files.length}…`;
     const vid = f.type.startsWith("video/") || VID_RE.test(f.name || "");
     if (f.size > (vid ? MAX_VID : MAX_IMG)) { err = `${f.name}: ${vid ? "동영상 50MB" : "사진 20MB"} 초과 (${(f.size / 1048576).toFixed(0)}MB)${vid ? " · 더 짧게 자르거나 720p로 찍어줘" : ""}`; continue; }
@@ -1253,7 +1267,7 @@ async function uploadFiles(files, at) {   // at: 다시 자른 파일을 바꿔 
     const ext = vid ? (VID_RE.test("." + nameExt) ? nameExt : (VID_RE.test("." + fromType) ? fromType : "mp4")) : (fromType || nameExt || "jpg");
     const path = `${user.id}/${editCase.data.id}/${Date.now()}-${i}.${ext}`;
     const { error } = await sb.storage.from("cases").upload(path, f, { contentType: f.type || (vid ? (ext === "mov" ? "video/quicktime" : "video/mp4") : "image/jpeg") });
-    if (error) err = `${f.name}: ${error.message}`; else if (at != null) editCase.data.images[at] = path; else editCase.data.images.push(path);
+    if (error) err = `${f.name}: ${error.message}`; else if (slot != null) editCase.data.images[slot] = path; else editCase.data.images.push(path);
   }
   uploading = false;
   await renderCaseSheet(true);
@@ -1278,6 +1292,7 @@ async function saveCase() {
 $("#caseSheet").addEventListener("click", async e => {
   const rm = e.target.closest("[data-rm-img]");
   if (rm) { readForm(); editCase.data.images.splice(Number(rm.dataset.rmImg), 1); renderCaseSheet(true); return; }
+  if (e.target.closest("[data-cropall]")) { readForm(); recropAll(); return; }
   const cb = e.target.closest("[data-crop]");
   if (cb) { readForm(); recropAt(Number(cb.dataset.crop)); return; }
   const mvb = e.target.closest("[data-mv]");

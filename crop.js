@@ -21,7 +21,7 @@ function pickMime() {
 }
 const canRecord = () => !!(pickMime() && HTMLCanvasElement.prototype.captureStream);
 
-function ui(file, video) {
+function ui(file, video, rest) {
   const wrap = document.createElement("div");
   wrap.className = "cropmodal";
   wrap.innerHTML = `<div class="cropsheet" role="dialog" aria-modal="true" aria-labelledby="cropTitle">
@@ -39,18 +39,20 @@ function ui(file, video) {
       <button type="button" class="btn" data-c="raw">자르지 않고 올리기</button>
       <button type="button" class="btn ghost" data-c="skip">이 파일 빼기</button>
     </div>
+    ${rest ? `<button type="button" class="btn primary cropall" data-c="all">✂️ 남은 ${rest}개도 이 높이로 한 번에 자르기</button>` : ""}
     ${video && !canRecord() ? `<div class="notice">이 브라우저는 동영상 자르기를 지원하지 않아. 크롬이나 사파리 최신 버전에서 해줘. (자르지 않고 올리거나 빼기만 가능)</div>` : ""}
   </div>`;
   document.body.appendChild(wrap);
   return wrap;
 }
 
-window.cropMedia = function (file) {
+window.cropMedia = function (file, opts) {
+  opts = opts || {}; window.cropMedia.applyAll = null;
   if (!file || !(isImage(file) || isVideo(file)) || /gif|svg/.test(file.type || "")) return Promise.resolve(file);
   const video = isVideo(file);
   return new Promise(resolve => {
     const frac = load();
-    const el = ui(file, video), media = el.querySelector(".cropmedia"), box = el.querySelector(".cropbox");
+    const el = ui(file, video, opts.rest || 0), media = el.querySelector(".cropmedia"), box = el.querySelector(".cropbox");
     const url = URL.createObjectURL(file);
     media.src = url;
     const finish = out => { try { media.pause && media.pause(); } catch (_) {} URL.revokeObjectURL(url); el.remove(); document.removeEventListener("keydown", onKey); resolve(out); };
@@ -95,6 +97,7 @@ window.cropMedia = function (file) {
       const c = b.dataset.c;
       if (c === "skip") return finish(null);
       if (c === "raw") return finish(file);
+      if (c === "all") window.cropMedia.applyAll = { top: frac.top, bot: frac.bot };
       if (frac.top + frac.bot < 0.005) return finish(file);
       save({ top: frac.top, bot: frac.bot });
       el.querySelectorAll("button").forEach(x => { x.disabled = true; });
@@ -108,6 +111,25 @@ window.cropMedia = function (file) {
       }
     });
   });
+};
+
+// 같은 높이로 바로 자르기 (화면 없이, 동영상이면 진행 막대만)
+window.cropApply = async function (file, frac, label) {
+  if (!file || !(isImage(file) || isVideo(file)) || /gif|svg/.test(file.type || "") || frac.top + frac.bot < 0.005) return file;
+  const url = URL.createObjectURL(file);
+  let ov = null;
+  try {
+    if (isVideo(file)) {
+      ov = document.createElement("div"); ov.className = "cropmodal";
+      ov.innerHTML = `<div class="cropsheet"><b>✂️ ${esc(label || "동영상 자르는 중")}</b><span class="muted" style="font-size:12px">${esc(file.name || "")}</span><div class="cropbar"><i></i></div><span class="muted" style="font-size:12.5px">영상 길이만큼 걸려. 창 닫지 마</span></div>`;
+      document.body.appendChild(ov);
+      const v = document.createElement("video"); v.src = url;
+      return await cropVideo(v, frac, file, p => { ov.querySelector(".cropbar i").style.width = Math.round(p * 100) + "%"; });
+    }
+    const img = new Image(); img.src = url;
+    await new Promise((res, rej) => { img.onload = res; img.onerror = () => rej(new Error("이미지를 읽지 못했어")); });
+    return await cropImage(img, frac, file);
+  } finally { URL.revokeObjectURL(url); if (ov) ov.remove(); }
 };
 
 function cropImage(img, frac, file) {
