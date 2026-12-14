@@ -618,3 +618,4 @@ nav.tabs a[aria-current="page"]{font-weight:400}
 .cropprog{display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:var(--muted)}
 .cropbar{height:8px;border-radius:999px;background:var(--line);overflow:hidden}
 .cropbar i{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}
+.uploads .u button.ucrop{right:auto;left:auto;top:3px;right:30px;font-size:12px;background:var(--surface)}

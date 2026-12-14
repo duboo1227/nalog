@@ -260,7 +260,7 @@ function renderEdit(msg) {
     <label class="field"><span>📝 메모 / 공부할 것</span><textarea id="fMemo" class="studyta" rows="12" placeholder="이 케이스 보고 공부한 것, 찾아본 가이드라인·논문, 감별진단, 헷갈렸던 점, 다음에 볼 때 체크할 것">${esc(c.memo)}</textarea></label>
     <label class="field"><span>태그 (쉼표로 구분)</span><input type="text" id="fTags" value="${esc((c.tags || []).join(", "))}"></label>
     <div class="field"><span>사진·동영상</span>
-      <div class="uploads">${c.images.map((p, k, L) => `<div class="u">${media(p, "edit")}<button type="button" data-rm="${k}" aria-label="빼기">×</button><span class="uno">${k + 1}</span><span class="umv">${k ? `<button type="button" data-mv="${k}" data-d="-1" aria-label="앞으로">◀</button>` : ""}${k < L.length - 1 ? `<button type="button" data-mv="${k}" data-d="1" aria-label="뒤로">▶</button>` : ""}</span></div>`).join("")}</div>${c.images.length > 1 ? `<span class="muted uhint">◀ ▶로 순서 바꾸기 · 1번이 목록 썸네일</span>` : ""}
+      <div class="uploads">${c.images.map((p, k, L) => `<div class="u">${media(p, "edit")}<button type="button" data-rm="${k}" aria-label="빼기">×</button><button type="button" class="ucrop" data-crop="${k}" aria-label="다시 자르기" title="다시 자르기">✂️</button><span class="uno">${k + 1}</span><span class="umv">${k ? `<button type="button" data-mv="${k}" data-d="-1" aria-label="앞으로">◀</button>` : ""}${k < L.length - 1 ? `<button type="button" data-mv="${k}" data-d="1" aria-label="뒤로">▶</button>` : ""}</span></div>`).join("")}</div>${c.images.length > 1 ? `<span class="muted uhint">◀ ▶로 순서 바꾸기 · 1번이 목록 썸네일</span>` : ""}
       <div class="pastebox" id="paste" contenteditable="true" role="textbox" aria-label="이미지 붙여넣기 칸" inputmode="none"><b>여기에 이미지 붙여넣기</b><span>PC: Ctrl+V (⌘V) · 끌어다 놓기 · 동영상은 끌어다 놓기나 '파일에서 선택'으로</span></div>
       <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:4px">
         <label class="linkbtn" style="cursor:pointer">파일에서 선택<input type="file" id="fFile" accept="image/*,video/*" multiple hidden></label>
@@ -299,12 +299,24 @@ function readForm() {
   c.tags = $("#fTags").value.split(",").map(s => s.trim()).filter(Boolean);
 }
 let uploading = false;
-async function upload(files) {
+// ✂️ 이미 올린 사진·동영상 다시 자르기 (저장 시 예전 파일 삭제)
+async function recropAt(k) {
+  const p = (edit.data.images || [])[k]; if (!p) return;
+  $("#upMsg").textContent = "원본 불러오는 중…";
+  try {
+    const r = await fetch(signed[p]); if (!r.ok) throw new Error("HTTP " + r.status);
+    const b = await r.blob();
+    await upload([new File([b], p.split("/").pop(), { type: b.type || (isVid(p) ? "video/mp4" : "image/jpeg") })], k);
+  } catch (e) { $("#upMsg").textContent = "불러오지 못했어: " + e.message; }
+}
+async function upload(files, at) {
   if (!files.length || uploading) return;
   uploading = true; readForm(); let err = "";
   for (let [i, f] of files.entries()) {
     // ✂️ 올리기 전에 위(환자정보 띠)·아래 잘라내기
+    const orig = f;
     if (window.cropMedia) { f = await window.cropMedia(f); if (!f) continue; }
+    if (at != null && f === orig) continue;
     const vid = f.type.startsWith("video/") || VID_RE.test(f.name || "");
     if (f.size > (vid ? MAX_VID : MAX_IMG)) { err = `${f.name}: ${vid ? "동영상 50MB" : "사진 20MB"} 초과 (${(f.size / 1048576).toFixed(0)}MB)`; continue; }
     $("#upMsg").textContent = `${vid ? "동영상" : "사진"} 올리는 중 ${i + 1}/${files.length}… 창 닫지 마`;
@@ -313,7 +325,7 @@ async function upload(files) {
     const ext = vid ? (VID_RE.test("." + nameExt) ? nameExt : (VID_RE.test("." + fromType) ? fromType : "mp4")) : (fromType || nameExt || "jpg");
     const path = `${user.id}/${edit.data.id}/${Date.now()}-${i}.${ext}`;
     const { error } = await sb.storage.from("cases").upload(path, f, { contentType: f.type || (vid ? (ext === "mov" ? "video/quicktime" : "video/mp4") : "image/jpeg") });
-    if (error) err = `${f.name}: ${error.message}`; else { edit.data.images.push(path); }
+    if (error) err = `${f.name}: ${error.message}`; else if (at != null) edit.data.images[at] = path; else { edit.data.images.push(path); }
   }
   uploading = false;
   await sign(edit.data.images);
@@ -338,6 +350,8 @@ async function save() {
 $("#sheet").addEventListener("click", async e => {
   const rm = e.target.closest("[data-rm]");
   if (rm && edit) { readForm(); edit.data.images.splice(Number(rm.dataset.rm), 1); renderEdit(); return; }
+  const cb = e.target.closest("[data-crop]");
+  if (cb && edit) { readForm(); recropAt(Number(cb.dataset.crop)); return; }
   const mvb = e.target.closest("[data-mv]");
   if (mvb && edit) { readForm(); const L = edit.data.images, k = Number(mvb.dataset.mv), j = k + Number(mvb.dataset.d); if (j >= 0 && j < L.length) { [L[k], L[j]] = [L[j], L[k]]; } renderEdit(); return; }
   const dc = e.target.closest("[data-delc]");
