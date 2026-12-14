@@ -35,11 +35,12 @@ function ui(file, video, rest) {
     <div class="cropinfo muted" id="cropInfo"></div>
     <div class="cropprog" hidden><div class="cropbar"><i></i></div><span>잘라서 다시 만드는 중… 창 닫지 마</span></div>
     <div class="cropbtns">
-      <button type="button" class="btn primary" data-c="ok">${video ? "잘라서 올리기" : "이대로 올리기"}</button>
+      ${rest ? `<button type="button" class="btn primary cropall" data-c="all">✂️ ${rest + 1}개 전부 이 높이로 자르기</button>` : ""}
+      <button type="button" class="btn${rest ? "" : " primary"}" data-c="ok">${rest ? "이 파일만 자르기" : video ? "잘라서 올리기" : "이대로 올리기"}</button>
       <button type="button" class="btn" data-c="raw">자르지 않고 올리기</button>
       <button type="button" class="btn ghost" data-c="skip">이 파일 빼기</button>
     </div>
-    ${rest ? `<button type="button" class="btn primary cropall" data-c="all">✂️ 남은 ${rest}개도 이 높이로 한 번에 자르기</button>` : ""}
+    ${rest ? `<div class="muted" style="font-size:12px">한 번에 ${rest + 1}개를 골랐어. 첫 파일로 높이를 맞추고 맨 위 버튼을 누르면 나머지도 같은 높이로 잘려.</div>` : ""}
     ${video && !canRecord() ? `<div class="notice">이 브라우저는 동영상 자르기를 지원하지 않아. 크롬이나 사파리 최신 버전에서 해줘. (자르지 않고 올리거나 빼기만 가능)</div>` : ""}
   </div>`;
   document.body.appendChild(wrap);
