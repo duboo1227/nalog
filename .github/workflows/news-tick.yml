@@ -1,0 +1,35 @@
+name: 뉴스 수집 타이머
+
+# GitHub 예약(cron)이 자주 건너뛰어져서(12/9부터 하루 1~2번만 실행됨),
+# 수집이 끝날 때마다 이 타이머를 켜고 → 2시간 기다렸다가 → 다음 수집을 직접 실행한다.
+# 타이머는 항상 하나만 돌도록, 새 타이머가 켜지면 이전 타이머는 취소된다.
+on:
+  workflow_dispatch: {}
+
+permissions:
+  actions: write
+
+concurrency:
+  group: news-tick
+  cancel-in-progress: true
+
+jobs:
+  wait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - name: 2시간 기다리기 (KST 01~05시는 06시까지)
+        run: |
+          now=$(date +%s)
+          next=$((now + 7200))
+          h=$(TZ=Asia/Seoul date -d @$next +%H)
+          if [ "$h" -ge 1 ] && [ "$h" -lt 6 ]; then
+            next=$(TZ=Asia/Seoul date -d "$(TZ=Asia/Seoul date -d @$next +%F) 06:10" +%s)
+          fi
+          wait=$((next - now)); [ $wait -gt 8400 ] && wait=8400
+          echo "다음 수집: $(TZ=Asia/Seoul date -d @$((now + wait)) '+%m/%d %H:%M') KST (${wait}초 뒤)"
+          sleep $wait
+      - name: 다음 수집 실행
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run news.yml -R ${{ github.repository }} --ref main
