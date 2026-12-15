@@ -1,74 +1,7 @@
 {
  "date": "2026-12-16",
- "generatedAt": "2026-12-15T23:27:53.001Z",
+ "generatedAt": "2026-12-15T23:30:46.380Z",
  "debates": [
-  {
-   "topic": [
-    "임명한",
-    "아닌"
-   ],
-   "both": true,
-   "papers": 3,
-   "sides": [
-    {
-     "title": "‘금감원 2인자’가 피감기관 회장 후보에…이해상충 아닌가",
-     "link": "https://www.joongang.co.kr/article/25487523",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
-     "title": "국민 놀림감 된 장관, 임명한 정권도 같은 수모 겪을 것",
-     "link": "https://www.chosun.com/opinion/editorial/2026/12/15/V2TX3UGKOBHKVKH7SSEYRDNMDI/",
-     "pubDate": "2026-12-14T15:10:00.000Z",
-     "kind": "사설",
-     "src": "조선일보",
-     "lean": "보수"
-    },
-    {
-     "title": "순방 중 한준호 장관 임명한 이 대통령, ‘오기·불통 인사’ 아닌가",
-     "link": "https://www.khan.co.kr/article/202612141844001/",
-     "pubDate": "2026-12-14T09:44:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "민주당"
-   ],
-   "both": true,
-   "papers": 3,
-   "sides": [
-    {
-     "title": "탄핵 성토 확산이 언론·음모론 탓이라는 민주당",
-     "link": "https://www.joongang.co.kr/article/25487888",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
-     "title": "민주당, 민심 외면하는 ‘남탓·거수기’ 방패 내려놔야할 때",
-     "link": "https://www.khan.co.kr/article/202612151902001/",
-     "pubDate": "2026-12-15T10:02:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    },
-    {
-     "title": "‘한준호 직언’ 못 하다 이제 와 청문제도 탓하는 민주당",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1292141.html",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
-     "lean": "진보"
-    }
-   ]
-  },
   {
    "topic": [
     "임명",
@@ -79,11 +12,11 @@
    "papers": 3,
    "sides": [
     {
-     "title": "“국민은 언제나 옳다”더니…민심 거스른 한준호 임명 강행",
-     "link": "https://www.joongang.co.kr/article/25487528",
-     "pubDate": null,
+     "title": "한준호 청문보고서 채택-당일 임명… 민심 역주행 어디까지",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261214/135200034/2",
+     "pubDate": "2026-12-14T14:27:00.000Z",
      "kind": "사설",
-     "src": "중앙일보",
+     "src": "동아일보",
      "lean": "보수"
     },
     {
@@ -106,17 +39,102 @@
   },
   {
    "topic": [
+    "이상민",
+    "확정",
+    "유죄"
+   ],
+   "both": true,
+   "papers": 3,
+   "sides": [
+    {
+     "title": "대법, 이상민 징역 9년… ‘12·3’ 2년 만의 첫 ‘내란죄’ 확정 판결",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261214/135200032/2",
+     "pubDate": "2026-12-14T14:24:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "내란 혐의 이상민 첫 유죄 확정, 헌정 파괴 단죄 속도내야",
+     "link": "https://www.khan.co.kr/article/202612141810001/",
+     "pubDate": "2026-12-14T09:10:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    },
+    {
+     "title": "‘내란 유죄 첫 확정’ 이상민, 다른 재판도 서둘러야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1291979.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "임명한"
+   ],
+   "both": true,
+   "papers": 2,
+   "sides": [
+    {
+     "title": "국민 놀림감 된 장관, 임명한 정권도 같은 수모 겪을 것",
+     "link": "https://www.chosun.com/opinion/editorial/2026/12/15/V2TX3UGKOBHKVKH7SSEYRDNMDI/",
+     "pubDate": "2026-12-14T15:10:00.000Z",
+     "kind": "사설",
+     "src": "조선일보",
+     "lean": "보수"
+    },
+    {
+     "title": "순방 중 한준호 장관 임명한 이 대통령, ‘오기·불통 인사’ 아닌가",
+     "link": "https://www.khan.co.kr/article/202612141844001/",
+     "pubDate": "2026-12-14T09:44:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "G20"
+   ],
+   "both": true,
+   "papers": 2,
+   "sides": [
+    {
+     "title": "트럼프 ‘G20 생중계 쇼’가 드러낸 갈등과 반목, 그리고 결탁",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261215/135207459/2",
+     "pubDate": "2026-12-15T14:30:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "G20 정상들 ‘AI 재앙 대비’ 한목소리, 미·중도 동참해야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1292152.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
     "헌재"
    ],
    "both": true,
    "papers": 2,
    "sides": [
     {
-     "title": "첫 회의 연 헌재, 눈치보지 말고 신속·엄정하게 결론내야",
-     "link": "https://www.joongang.co.kr/article/25487524",
-     "pubDate": null,
+     "title": "38년간 신뢰 자산 쌓아온 헌재, 흔들지 말고 기다려야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261215/135207463/2",
+     "pubDate": "2026-12-15T14:27:00.000Z",
      "kind": "사설",
-     "src": "중앙일보",
+     "src": "동아일보",
      "lean": "보수"
     },
     {
@@ -125,6 +143,32 @@
      "pubDate": "2026-12-15T09:10:00.000Z",
      "kind": "사설",
      "src": "경향신문",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "정년",
+    "연장"
+   ],
+   "both": true,
+   "papers": 2,
+   "sides": [
+    {
+     "title": "[리셋 코리아] 정년 연장이 청년 입사 기회 빼앗아선 안 돼",
+     "link": "https://www.joongang.co.kr/article/25482971",
+     "pubDate": null,
+     "kind": "칼럼",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
+     "title": "정년 연장 입법, 숙의 필요하지만 계속 미룰 순 없어",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1292139.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
      "lean": "진보"
     }
    ]
@@ -266,40 +310,22 @@
    "home": "https://www.joongang.co.kr/opinion",
    "items": [
     {
+     "title": "2026년 12월 10일, 민주주의가 탄핵 당했다",
+     "link": "https://www.joongang.co.kr/article/25486599",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
      "title": "탄핵 성토 확산이 언론·음모론 탓이라는 민주당",
      "link": "https://www.joongang.co.kr/article/25487888",
      "pubDate": null,
-     "kind": "사설"
+     "kind": "칼럼"
     },
     {
      "title": "헌법재판소 중립성에 흠집 낸 문형배 발언",
      "link": "https://www.joongang.co.kr/article/25487886",
      "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "“국민은 언제나 옳다”더니…민심 거스른 한준호 임명 강행",
-     "link": "https://www.joongang.co.kr/article/25487528",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "첫 회의 연 헌재, 눈치보지 말고 신속·엄정하게 결론내야",
-     "link": "https://www.joongang.co.kr/article/25487524",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "‘금감원 2인자’가 피감기관 회장 후보에…이해상충 아닌가",
-     "link": "https://www.joongang.co.kr/article/25487523",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "계엄 규탄에서 이젠 탄핵 성토로…역풍 거센 대법원장 탄핵",
-     "link": "https://www.joongang.co.kr/article/25487184",
-     "pubDate": null,
-     "kind": "사설"
+     "kind": "칼럼"
     },
     {
      "title": "[한 컷] 철없다",
@@ -384,6 +410,24 @@
      "link": "https://www.joongang.co.kr/article/25379591",
      "pubDate": null,
      "kind": "칼럼"
+    },
+    {
+     "title": "[리셋 코리아] 혜택이 일부에 쏠리는 정년연장 해선 안 된다",
+     "link": "https://www.joongang.co.kr/article/25487168",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "[리셋 코리아] 정년 연장이 청년 입사 기회 빼앗아선 안 돼",
+     "link": "https://www.joongang.co.kr/article/25482971",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "[리셋 코리아] 증시 제도 고치면 주가 오른다는 착각 버려야",
+     "link": "https://www.joongang.co.kr/article/25478845",
+     "pubDate": null,
+     "kind": "칼럼"
     }
    ]
   },
@@ -392,8 +436,128 @@
    "name": "동아일보",
    "lean": "보수",
    "home": "https://www.donga.com/news/Opinion",
-   "items": [],
-   "error": "https://rss.donga.com/editorials.xml… The operation was aborted due to timeout"
+   "items": [
+    {
+     "title": "트럼프 ‘G20 생중계 쇼’가 드러낸 갈등과 반목, 그리고 결탁",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261215/135207459/2",
+     "pubDate": "2026-12-15T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "38년간 신뢰 자산 쌓아온 헌재, 흔들지 말고 기다려야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261215/135207463/2",
+     "pubDate": "2026-12-15T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "北 위협 삭제한 사이버안보전략… 북한발 해킹 급증하는데",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261215/135207461/2",
+     "pubDate": "2026-12-15T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "美 부통령 “세계화 시대 끝났다”… ‘수출 한국’엔 진짜 위기",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261214/135200030/2",
+     "pubDate": "2026-12-14T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "한준호 청문보고서 채택-당일 임명… 민심 역주행 어디까지",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261214/135200034/2",
+     "pubDate": "2026-12-14T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "대법, 이상민 징역 9년… ‘12·3’ 2년 만의 첫 ‘내란죄’ 확정 판결",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261214/135200032/2",
+     "pubDate": "2026-12-14T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "KT&G ‘먹튀’ 아이칸의 몰락[횡설수설/김재영]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261215/135207355/2",
+     "pubDate": "2026-12-15T14:18:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "효율성보다 차별성… 양상추 한 장의 교훈[동아광장/유재동]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261215/135207357/2",
+     "pubDate": "2026-12-15T14:15:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[오늘과 내일/문병기]다수당의 무게를 견디지 못하는 민주당",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261215/135207466/2",
+     "pubDate": "2026-12-15T14:12:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[광화문에서/이호재]‘AI 유령 번역’이 빚은 논란… 독자는 뭘 믿고 책을 사는가",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261215/135207359/2",
+     "pubDate": "2026-12-15T14:09:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[고양이 눈]어떻게 올라갔니?",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261215/135207352/2",
+     "pubDate": "2026-12-15T14:06:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[글로벌 현장을 가다/유근형]폭력 시위에 휑했던 파리 샹젤리제… 성탄절 맞아 다시 활기",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261215/135207249/2",
+     "pubDate": "2026-12-15T14:03:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "보이는 것과 진실 사이[정덕현의 그 영화 이 대사]〈137〉",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261215/135207468/2",
+     "pubDate": "2026-12-15T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "英 5부 팀 구단주는 할리우드 스타… 콘텐츠로 축구-지역경제 살렸다[이준만의 세상을 바꾼 기업가들]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261215/135207177/2",
+     "pubDate": "2026-12-15T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "‘유전자 가위’ 탄생 뒤에 숨은 운[서광원의 자연과 삶]〈133〉",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261215/135207292/2",
+     "pubDate": "2026-12-15T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "지하철에서 공격당할 걱정 없이 다닌다는 것[콜린 마샬 한국 블로그]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261215/135207298/2",
+     "pubDate": "2026-12-15T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[횡설수설/신광영]‘유승민 딸 교수 채용, 공정성 훼손’",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261214/135200043/2",
+     "pubDate": "2026-12-14T14:18:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[오늘과 내일/김창덕]뚫으려는 AI, 막아내야 할 인간",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261214/135200037/2",
+     "pubDate": "2026-12-14T14:15:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[동아광장/전재성]미래의 동맹을 묻는 美, 과거와 싸우는 韓",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261214/135200045/2",
+     "pubDate": "2026-12-14T14:12:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[광화문에서/이유종]청년 떠난 원인 모두 달라… 지역마다 맞춤형 처방을",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261214/135200047/2",
+     "pubDate": "2026-12-14T14:09:00.000Z",
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "hankook",
