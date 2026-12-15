@@ -176,7 +176,14 @@ export function isPaid(html, link) {
   if (/"isAccessibleForFree"\s*:\s*("?false"?)/i.test(html)) return true;             // 중앙(더중앙플러스) 등 표준 표시
   const mk = html.match(/is_paid_content\s*:\s*['"]([^'"]*)['"]/);                         // 매일경제(매경플러스)
   if (mk && mk[1] && !/^(n|no|false|0)$/i.test(mk[1])) return true;
-  if (/chosun\.com/.test(link) && /조선멤버십/.test(html)) return true;                    // 조선일보(조선멤버십)
+  if (/chosun\.com/.test(link)) {                                                         // 조선일보(조선멤버십)
+    // 2026-12부터 모든 기사에 '조선멤버십' 이벤트 배너(aria-label·mevent 링크·배너 이미지)가 붙어서, 배너는 빼고 본다
+    const body = html
+      .replace(/<a\b[^>]*mevent[\s\S]*?<\/a>/gi, " ")
+      .replace(/[^"\\]*mevent[^"\\]*/gi, " ")
+      .replace(/(aria-label|alt|title)=\\?["']조선멤버십\\?["']/g, " ");
+    if (/조선멤버십\s*(전용|회원|구독자?\s*전용|독자\s*전용)|멤버십\s*전용\s*기사/.test(body)) return true;
+  }
   return false;
 }
 // 기사 페이지에서 발행 시각 찾기 (메타 태그 → JSON-LD 순서). 시간대가 없으면 한국 시간으로 봄
