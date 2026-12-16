@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generatedAt": "2026-12-16T06:21:36.922Z",
+ "generatedAt": "2026-12-16T08:22:34.074Z",
  "debates": [
   {
    "topic": [
@@ -9,7 +9,7 @@
     "한준호"
    ],
    "both": true,
-   "papers": 4,
+   "papers": 3,
    "sides": [
     {
      "title": "한준호 청문보고서 채택-당일 임명… 민심 역주행 어디까지",
@@ -17,14 +17,6 @@
      "pubDate": "2026-12-14T14:27:00.000Z",
      "kind": "사설",
      "src": "동아일보",
-     "lean": "보수"
-    },
-    {
-     "title": "“국민은 언제나 옳다”더니…민심 거스른 한준호 임명 강행",
-     "link": "https://www.joongang.co.kr/article/25487528",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
      "lean": "보수"
     },
     {
@@ -82,31 +74,6 @@
   },
   {
    "topic": [
-    "아닌"
-   ],
-   "both": true,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "‘금감원 2인자’가 피감기관 회장 후보에…이해상충 아닌가",
-     "link": "https://www.joongang.co.kr/article/25487523",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
-     "title": "순방 중 한준호 장관 임명한 이 대통령, ‘오기·불통 인사’ 아닌가",
-     "link": "https://www.khan.co.kr/article/202612141844001/",
-     "pubDate": "2026-12-14T09:44:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
     "G20"
    ],
    "both": true,
@@ -132,19 +99,18 @@
   },
   {
    "topic": [
-    "탄핵심판",
     "헌재"
    ],
-   "both": false,
+   "both": true,
    "papers": 2,
    "sides": [
     {
-     "title": "정치 중립성 확고히 해야 할 헌재의 대법원장 탄핵심판",
-     "link": "https://www.hankookilbo.com/news/article/A2026121515350002834",
-     "pubDate": null,
-     "kind": "칼럼",
-     "src": "한국일보",
-     "lean": "중도"
+     "title": "38년간 신뢰 자산 쌓아온 헌재, 흔들지 말고 기다려야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261215/135207463/2",
+     "pubDate": "2026-12-15T14:27:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
     },
     {
      "title": "헌정질서 규범될 조희대 탄핵심판, 헌재는 쟁점별 기준도 제시해야",
@@ -195,128 +161,8 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [
-    {
-     "title": "탄핵 성토 확산이 언론·음모론 탓이라는 민주당",
-     "link": "https://www.joongang.co.kr/article/25487888",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "헌법재판소 중립성에 흠집 낸 문형배 발언",
-     "link": "https://www.joongang.co.kr/article/25487886",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "“국민은 언제나 옳다”더니…민심 거스른 한준호 임명 강행",
-     "link": "https://www.joongang.co.kr/article/25487528",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "첫 회의 연 헌재, 눈치보지 말고 신속·엄정하게 결론내야",
-     "link": "https://www.joongang.co.kr/article/25487524",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "‘금감원 2인자’가 피감기관 회장 후보에…이해상충 아닌가",
-     "link": "https://www.joongang.co.kr/article/25487523",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "계엄 규탄에서 이젠 탄핵 성토로…역풍 거센 대법원장 탄핵",
-     "link": "https://www.joongang.co.kr/article/25487184",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "[한 컷] 철없다",
-     "link": "https://www.joongang.co.kr/article/25487826",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "얄타의 유령과 한국의 선택",
-     "link": "https://www.joongang.co.kr/article/25487884",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "민주당 잔해 속, 86 이후 정치 온다",
-     "link": "https://www.joongang.co.kr/article/25487883",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "국민은 부글부글, 민주당은 조마조마, 대통령만 든든",
-     "link": "https://www.joongang.co.kr/article/25487882",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "“반도체 잭팟, 왜 현 세대만 나눠 쓰려 하나”",
-     "link": "https://www.joongang.co.kr/article/25487880",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "삶의 환경을 스스로 개척한 한국인들",
-     "link": "https://www.joongang.co.kr/article/25487878",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "정직의 가격은 얼마인가",
-     "link": "https://www.joongang.co.kr/article/25487875",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "눈 내리는 밤에 쓰는 편지",
-     "link": "https://www.joongang.co.kr/article/25487870",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "몸값 뛴 동남아 광물, 한국은 어디에",
-     "link": "https://www.joongang.co.kr/article/25487868",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "[신준봉의 뉴스터치] 수퍼 엘니뇨",
-     "link": "https://www.joongang.co.kr/article/25487850",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
-     "link": "https://www.joongang.co.kr/article/25400758",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
-     "link": "https://www.joongang.co.kr/article/25394046",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "역할 애매한 중수청…이대로는 사건 피해자 부담만 증가한다",
-     "link": "https://www.joongang.co.kr/article/25387011",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "순기능보다 역기능 커진 전세, 질서 있는 퇴장 정책 펴야",
-     "link": "https://www.joongang.co.kr/article/25379591",
-     "pubDate": null,
-     "kind": "칼럼"
-    }
-   ]
+   "items": [],
+   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
   },
   {
    "id": "donga",
@@ -513,12 +359,6 @@
      "kind": "칼럼"
     },
     {
-     "title": "‘그땐 맞고 지금은 틀린’ 시국선언",
-     "link": "https://www.hankookilbo.com/news/article/A2026121510150004492",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
      "title": "민심과 정면으로 맞서겠다는 대통령의 한준호 임명",
      "link": "https://www.hankookilbo.com/news/article/A2026121415430005169",
      "pubDate": null,
@@ -545,6 +385,12 @@
     {
      "title": "스스로 지킬 힘이 동맹을 단단하게 한다",
      "link": "https://www.hankookilbo.com/news/article/A2026121509510001705",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "‘그땐 맞고 지금은 틀린’ 시국선언",
+     "link": "https://www.hankookilbo.com/news/article/A2026121510150004492",
      "pubDate": null,
      "kind": "칼럼"
     },
