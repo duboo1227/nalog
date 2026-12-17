@@ -1,93 +1,7 @@
 {
  "date": "2026-12-17",
- "generatedAt": "2026-12-17T03:49:11.315Z",
+ "generatedAt": "2026-12-17T05:50:29.384Z",
  "debates": [
-  {
-   "topic": [
-    "중립성",
-    "헌재",
-    "탄핵심판"
-   ],
-   "both": true,
-   "papers": 3,
-   "sides": [
-    {
-     "title": "헌법재판소 중립성에 흠집 낸 문형배 발언",
-     "link": "https://www.joongang.co.kr/article/25487886",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
-     "title": "대법원장 탄핵소추가 당내 단합 수단이라니",
-     "link": "https://www.joongang.co.kr/article/25488298",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
-     "title": "정치 중립성 확고히 해야 할 헌재의 대법원장 탄핵심판",
-     "link": "https://www.hankookilbo.com/news/article/A2026121515350002834",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한국일보",
-     "lean": "중도"
-    },
-    {
-     "title": "헌정질서 규범될 조희대 탄핵심판, 헌재는 쟁점별 기준도 제시해야",
-     "link": "https://www.khan.co.kr/article/202612151810001/",
-     "pubDate": "2026-12-15T09:10:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "민주당",
-    "민심",
-    "한준호"
-   ],
-   "both": true,
-   "papers": 3,
-   "sides": [
-    {
-     "title": "“국민은 언제나 옳다”더니…민심 거스른 한준호 임명 강행",
-     "link": "https://www.joongang.co.kr/article/25487528",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
-     "title": "탄핵 성토 확산이 언론·음모론 탓이라는 민주당",
-     "link": "https://www.joongang.co.kr/article/25487888",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
-     "title": "민주당, 민심 외면하는 ‘남탓·거수기’ 방패 내려놔야할 때",
-     "link": "https://www.khan.co.kr/article/202612151902001/",
-     "pubDate": "2026-12-15T10:02:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    },
-    {
-     "title": "‘한준호 직언’ 못 하다 이제 와 청문제도 탓하는 민주당",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1292141.html",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
-     "lean": "진보"
-    }
-   ]
-  },
   {
    "topic": [
     "지지율"
@@ -115,26 +29,52 @@
   },
   {
    "topic": [
-    "한미",
-    "동맹"
+    "박상용",
+    "면직"
    ],
-   "both": true,
+   "both": false,
    "papers": 2,
    "sides": [
     {
-     "title": "한·미 정상회담, 흔들림 없는 동맹 재확인 기회로 삼아야",
-     "link": "https://www.joongang.co.kr/article/25488296",
-     "pubDate": null,
+     "title": "박상용 검사 끝내 ‘닥치고 면직’, 참으로 무도한 정권의 보복",
+     "link": "https://www.chosun.com/opinion/editorial/2026/12/17/QAOZ4RPK4RC75BPZOGQ4TXFUDU/",
+     "pubDate": "2026-12-16T15:10:00.000Z",
      "kind": "사설",
-     "src": "중앙일보",
+     "src": "조선일보",
      "lean": "보수"
     },
     {
-     "title": "재조정되는 한-미 동맹, 이익 균형 맞춰야",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1292339.html",
+     "title": "대북송금 수사검사 박상용 면직...공소취소 수순인가",
+     "link": "https://www.hankookilbo.com/news/article/A2026121612130001062",
+     "pubDate": null,
+     "kind": "칼럼",
+     "src": "한국일보",
+     "lean": "중도"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "헌재",
+    "탄핵심판"
+   ],
+   "both": false,
+   "papers": 2,
+   "sides": [
+    {
+     "title": "정치 중립성 확고히 해야 할 헌재의 대법원장 탄핵심판",
+     "link": "https://www.hankookilbo.com/news/article/A2026121515350002834",
      "pubDate": null,
      "kind": "사설",
-     "src": "한겨레",
+     "src": "한국일보",
+     "lean": "중도"
+    },
+    {
+     "title": "헌정질서 규범될 조희대 탄핵심판, 헌재는 쟁점별 기준도 제시해야",
+     "link": "https://www.khan.co.kr/article/202612151810001/",
+     "pubDate": "2026-12-15T09:10:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
      "lean": "진보"
     }
    ]
@@ -232,128 +172,8 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [
-    {
-     "title": "대법원장 탄핵소추가 당내 단합 수단이라니",
-     "link": "https://www.joongang.co.kr/article/25488298",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "한·미 정상회담, 흔들림 없는 동맹 재확인 기회로 삼아야",
-     "link": "https://www.joongang.co.kr/article/25488296",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "불법 대북송금 수사 검사 쫓아낸 이용철 법무부 장관",
-     "link": "https://www.joongang.co.kr/article/25488295",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "탄핵 성토 확산이 언론·음모론 탓이라는 민주당",
-     "link": "https://www.joongang.co.kr/article/25487888",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "헌법재판소 중립성에 흠집 낸 문형배 발언",
-     "link": "https://www.joongang.co.kr/article/25487886",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "“국민은 언제나 옳다”더니…민심 거스른 한준호 임명 강행",
-     "link": "https://www.joongang.co.kr/article/25487528",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "[한 컷] 춥지?",
-     "link": "https://www.joongang.co.kr/article/25488244",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "수사권력과 염치",
-     "link": "https://www.joongang.co.kr/article/25488294",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "어쩌다 모두 ‘월세’ 내는 시대",
-     "link": "https://www.joongang.co.kr/article/25488293",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "국정원장의 무게",
-     "link": "https://www.joongang.co.kr/article/25488292",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "곽상언 “대법원장 탄핵은 적장 목 따려는 것…자기 목도 내놔야”",
-     "link": "https://www.joongang.co.kr/article/25488291",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "글항아리의 거짓말과 AI 시대 윤리",
-     "link": "https://www.joongang.co.kr/article/25488286",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "촉박한 전기차 골든타임, 이젠 ‘간극’ 메울 시간",
-     "link": "https://www.joongang.co.kr/article/25488283",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "돈과 친척·친구로부터 홀가분하려면(無錢休入衆 遭難莫尋親·무전휴입중 조난막심친)",
-     "link": "https://www.joongang.co.kr/article/25488281",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "나사를 풀어도 ‘인지 혁명’은 보이지 않는다",
-     "link": "https://www.joongang.co.kr/article/25488273",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "이방자 여사 회상",
-     "link": "https://www.joongang.co.kr/article/25488270",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "(359) 하나 둘 세 기러기",
-     "link": "https://www.joongang.co.kr/article/25488268",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
-     "link": "https://www.joongang.co.kr/article/25400758",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
-     "link": "https://www.joongang.co.kr/article/25394046",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "역할 애매한 중수청…이대로는 사건 피해자 부담만 증가한다",
-     "link": "https://www.joongang.co.kr/article/25387011",
-     "pubDate": null,
-     "kind": "칼럼"
-    }
-   ]
+   "items": [],
+   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
   },
   {
    "id": "donga",
@@ -361,7 +181,7 @@
    "lean": "보수",
    "home": "https://www.donga.com/news/Opinion",
    "items": [],
-   "error": "https://rss.donga.com/editorials.xml… The operation was aborted due to timeout"
+   "error": "https://rss.donga.com/editorials.xml… fetch failed"
   },
   {
    "id": "hankook",
@@ -582,7 +402,7 @@
      "kind": "칼럼"
     },
     {
-     "title": "AI 쓰나미, 우리 아이들은 뭘 먹고살 것인가 [안선희 칼럼]",
+     "title": "AI 쓰나미, 우리 아이들은 뭘 먹고 살 것인가 [안선희 칼럼]",
      "link": "https://www.hani.co.kr/arti/opinion/column/1292330.html",
      "pubDate": null,
      "kind": "칼럼"
