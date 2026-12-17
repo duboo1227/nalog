@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generatedAt": "2026-12-17T11:53:39.084Z",
+ "generatedAt": "2026-12-17T13:54:14.241Z",
  "core": [
   {
    "title": "우리은행, 제휴서비스 시스템 해킹…개인정보 1만4000건 유출",
@@ -199,6 +199,39 @@
    "_size": 5
   },
   {
+   "title": "내년부터 월세도 받고 주택연금도 받는다…‘안심신탁’ 연계",
+   "link": "https://www.donga.com/news/Economy/article/all/20261217/135218648/1",
+   "src": "동아일보",
+   "pubDate": "2026-12-17T07:03:00.000Z",
+   "papers": [
+    "동아일보",
+    "서울경제",
+    "연합뉴스"
+   ],
+   "n": 3,
+   "top": true,
+   "excl": false,
+   "score": 9.5,
+   "why": [
+    "3개 신문",
+    "메인 1",
+    "시장·정책"
+   ],
+   "more": [
+    {
+     "src": "서울경제",
+     "title": "안심신탁으로 임대수익 얻고 주택연금도 받는다",
+     "link": "https://www.sedaily.com/article/20128211"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "수도권 집 안심신탁으로 임대하고 지방가면 주택연금 계속 수령(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261217072551003"
+    }
+   ],
+   "_size": 3
+  },
+  {
    "title": "“삼성 지분 15% 요구” 보도에…靑 이어 러트닉도 “사실 아니다”",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfMW5WXzU0T2ZOUnJVSllpaUswLWR0QTl3NWlpVEo3X2ZiYW1ibmNMd21ZTjc3RWdORkNldTBEQWZQUF9scUF4X0M2TnRXUXdzeHc4M2dR?oc=5",
    "src": "중앙일보",
@@ -373,38 +406,6 @@
     }
    ],
    "_size": 3
-  },
-  {
-   "title": "“아들, 태권도 다시 다니자”…초등2학년 예체능 학원비도 세액공제",
-   "link": "https://www.mk.co.kr/news/economy/12236220",
-   "src": "매일경제",
-   "pubDate": "2026-12-16T21:29:03.000Z",
-   "papers": [
-    "중앙일보",
-    "매일경제",
-    "한국경제"
-   ],
-   "n": 3,
-   "top": false,
-   "excl": false,
-   "score": 7.5,
-   "why": [
-    "3개 신문",
-    "시장·정책"
-   ],
-   "more": [
-    {
-     "src": "중앙일보",
-     "title": "주말부부 월세도, 초등생 예체능 학원비도 세액공제",
-     "link": "https://www.joongang.co.kr/article/25488257"
-    },
-    {
-     "src": "한국경제",
-     "title": "주말부부 각자 월세·초2 피아노 학원비도 공제받는다",
-     "link": "https://www.hankyung.com/article/2026121646211"
-    }
-   ],
-   "_size": 3
   }
  ],
  "sources": [
@@ -414,6 +415,13 @@
    "home": "https://www.joongang.co.kr/money",
    "via": "page",
    "items": [
+    {
+     "title": "영국 기준금리 연 4%로 ‘깜짝 동결’…두 달 연속 인상 전망 뒤집어",
+     "link": "https://www.joongang.co.kr/article/25488599",
+     "pubDate": "2026-12-17T13:13:32.000Z",
+     "n": 1,
+     "score": 2.5
+    },
     {
      "title": "마드라스체크, ‘클라우드 산업발전 유공’ 과기정통부 장관 표창",
      "link": "https://www.joongang.co.kr/article/25488571",
@@ -566,7 +574,7 @@
      "link": "https://www.joongang.co.kr/article/25488457",
      "pubDate": "2026-12-17T05:32:44.000Z",
      "n": 1,
-     "score": 0
+     "score": 2
     },
     {
      "title": "현대차그룹 ‘엔지니어’ 전진 배치…신규임원 열 중 넷은 기술통",
@@ -594,7 +602,7 @@
      "link": "https://www.joongang.co.kr/article/25488409",
      "pubDate": "2026-12-17T02:15:31.000Z",
      "n": 1,
-     "score": 2
+     "score": 0
     },
     {
      "title": "美, 한국 관세 25% 가능성 열어두자…산업장관 “기존 15% 합의 지켜야”",
@@ -650,7 +658,7 @@
      "link": "https://www.joongang.co.kr/article/25488362",
      "pubDate": "2026-12-17T00:08:43.000Z",
      "n": 1,
-     "score": 4.5
+     "score": 2.5
     },
     {
      "title": "94세 의사 남편·38세 아내, 둘째 계획에…“잔인하다” 발칵 왜",
@@ -888,7 +896,7 @@
      "link": "https://www.joongang.co.kr/article/25487862",
      "pubDate": "2026-12-15T15:03:01.000Z",
      "n": 1,
-     "score": -1.5
+     "score": 0.5
     }
    ],
    "tops": [
@@ -900,23 +908,23 @@
      "score": 2
     },
     {
-     "title": "한은 현관에 근조화환…노조 “지방 이전 발표땐 정부와 전면전”",
-     "link": "https://www.joongang.co.kr/article/25488362",
-     "pubDate": "2026-12-17T00:08:43.000Z",
-     "n": 1,
-     "score": 4.5
-    },
-    {
-     "title": "“삼전닉스 없이 85억 만들었다” 그가 7년째 사모으는 종목",
-     "link": "https://www.joongang.co.kr/article/25488409",
-     "pubDate": "2026-12-17T02:15:31.000Z",
+     "title": "‘별’ 새긴 항공기 띄운 통합 대한항공…뉴욕행 하루 4편으로",
+     "link": "https://www.joongang.co.kr/article/25488457",
+     "pubDate": "2026-12-17T05:32:44.000Z",
      "n": 1,
      "score": 2
+    },
+    {
+     "title": "배추 -49% 토마토 -45% 무 -28%…농민들 “쌀 빼고 가격 다 내려갔다”",
+     "link": "https://www.joongang.co.kr/article/25487862",
+     "pubDate": "2026-12-15T15:03:01.000Z",
+     "n": 1,
+     "score": 0.5
     }
    ],
    "topsFrom": "page",
-   "added": 20,
-   "kept": 48
+   "added": 19,
+   "kept": 50
   },
   {
    "id": "mk",
@@ -1118,7 +1126,7 @@
      "link": "https://www.mk.co.kr/news/economy/12236593",
      "pubDate": "2026-12-17T04:36:51.000Z",
      "n": 1,
-     "score": 2
+     "score": 0
     },
     {
      "title": "“우리 댕댕이만 바가지 썼나”…동물병원 초음파 값 3.8배 차이 난다는데",
@@ -1501,18 +1509,18 @@
      "score": 2.8
     },
     {
+     "title": "\"원전 늘리거나 유지\" 80% … 힘 실리는 원전 신규건설",
+     "link": "https://www.mk.co.kr/news/business/12237025",
+     "pubDate": "2026-12-17T08:40:36.000Z",
+     "n": 1,
+     "score": 2.8
+    },
+    {
      "title": "시민 권고안 맞추려면 … 대형 원전 10기 추가로 지어야",
      "link": "https://www.mk.co.kr/news/economy/12236968",
      "pubDate": "2026-12-17T08:32:56.000Z",
      "n": 1,
      "score": 2.8
-    },
-    {
-     "title": "국민연금만으론 빠듯한 노후 … 은퇴 전 소득의 40%도 안 돼",
-     "link": "https://www.mk.co.kr/news/economy/12236593",
-     "pubDate": "2026-12-17T04:36:51.000Z",
-     "n": 1,
-     "score": 2
     }
    ],
    "topsFrom": "page",
@@ -2162,6 +2170,13 @@
    "via": "rss",
    "items": [
     {
+     "title": "“엔비디아까지 국유화해야”…美 경제학자, AI 통제 촉구",
+     "link": "https://www.donga.com/news/Inter/article/all/20261217/135222286/1",
+     "pubDate": "2026-12-17T12:12:46.000Z",
+     "n": 1,
+     "score": 0.8
+    },
+    {
      "title": "새벽 6시부터 ‘오픈런’…맥도날드 치이카와 장난감이 뭐길래",
      "link": "https://www.donga.com/news/Economy/article/all/20261217/135222039/2",
      "pubDate": "2026-12-17T11:46:00.000Z",
@@ -2279,6 +2294,13 @@
      "pubDate": "2026-12-17T08:11:31.000Z",
      "n": 3,
      "score": 6
+    },
+    {
+     "title": "현대차그룹, 임원 232명 인사…R&D·품질 분야 대거 발탁",
+     "link": "https://www.donga.com/news/Economy/article/all/20261217/135219338/1",
+     "pubDate": "2026-12-17T08:10:00.000Z",
+     "n": 1,
+     "score": 0
     },
     {
      "title": "리버스마운틴 김경민 대표, “1대1 대화를 조직 데이터로 AI 분석” [SBA 글로벌]",
@@ -2410,8 +2432,8 @@
      "title": "내년부터 월세도 받고 주택연금도 받는다…‘안심신탁’ 연계",
      "link": "https://www.donga.com/news/Economy/article/all/20261217/135218648/1",
      "pubDate": "2026-12-17T07:03:00.000Z",
-     "n": 1,
-     "score": 3.5
+     "n": 3,
+     "score": 9.5
     },
     {
      "title": "“韓, 우주협력 분야 대체불가 역량 확보해야…민간 주도 구조로”",
@@ -2680,13 +2702,6 @@
      "score": 0
     },
     {
-     "title": "현대차그룹, 임원 232명 인사…경영 안정·기술 경쟁력 강화",
-     "link": "https://www.donga.com/news/list/article/all/20261217/135216943/2",
-     "pubDate": "2026-12-17T01:40:27.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
      "title": "[기분 좋은 날] 투자 실패한 아버지, 빚더미 주식만 상속 포기 가능할까?, MBC 261217 방송",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GbWZkcHJPMXBmUWQxVDQ0X25qdXRuVVlOLUFiMFdfZkpKTU9FX1VzUV9fZTdSUmJBY1RDZzBwLXdnQVNiSTZNVWRzWFp2WFEzemRLdUw3TXl5dw?oc=5",
      "pubDate": "2026-12-17T01:31:33.000Z",
@@ -2769,13 +2784,6 @@
      "pubDate": "2026-12-17T00:36:00.000Z",
      "n": 1,
      "score": 2.5
-    },
-    {
-     "title": "[전국창경 OI 혁신] 세상을바꾸는사람들 \"인공지능 전력자율운영 성과 전국으로 확장\"",
-     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9nTXUzNngwRGVZbl9RVzBCTjFZcFRZWWJXdDJoc1Q2QVdhWW1DRG1ZV3pKQ1EtWlFmOG5WSXlBMloxUQ?oc=5",
-     "pubDate": "2026-12-17T00:34:50.000Z",
-     "n": 1,
-     "score": 0.8
     }
    ],
    "tops": [
@@ -2797,8 +2805,8 @@
      "title": "내년부터 월세도 받고 주택연금도 받는다…‘안심신탁’ 연계",
      "link": "https://www.donga.com/news/Economy/article/all/20261217/135218648/1",
      "pubDate": "2026-12-17T07:03:00.000Z",
-     "n": 1,
-     "score": 3.5
+     "n": 3,
+     "score": 9.5
     }
    ],
    "topsFrom": "page",
@@ -3327,7 +3335,7 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02UEpQdy1tWUw2TEtTYkQxNkNFNUJYbEtqSW9nTUN6eE9xZW54dnRFd0VJdWhteHlkNGNvc2xrQWxhWS15QnpYWk5samNRMEF1NVZXVE9tbGxsQQ?oc=5",
      "pubDate": "2026-12-16T12:16:23.000Z",
      "n": 1,
-     "score": 2.5
+     "score": 1
     },
     {
      "title": "\"러트닉, 삼성 지분 15% 요구…李대통령 격분, 방미 취소 경고도\"",
@@ -3459,8 +3467,8 @@
     }
    ],
    "topsFrom": "page",
-   "added": 33,
-   "kept": 57
+   "added": 32,
+   "kept": 58
   },
   {
    "id": "sedaily",
@@ -3468,6 +3476,13 @@
    "home": "https://www.sedaily.com/",
    "via": "page",
    "items": [
+    {
+     "title": "안심신탁으로 임대수익 얻고 주택연금도 받는다",
+     "link": "https://www.sedaily.com/article/20128211",
+     "pubDate": "2026-12-17T12:24:37.000Z",
+     "n": 3,
+     "score": 9.5
+    },
     {
      "title": "송파구 집값 한 주만에 0.76% 뚝…강남4구 올해 상승분 반납",
      "link": "https://www.sedaily.com/article/20128176",
@@ -3516,6 +3531,13 @@
      "pubDate": "2026-12-17T09:05:19.000Z",
      "n": 1,
      "score": 1.5
+    },
+    {
+     "title": "‘윤이나 경기’ 평균 시청자 46만…WTGL, 출범 첫해 흥행 홈런",
+     "link": "https://www.sedaily.com/article/20128144",
+     "pubDate": "2026-12-17T09:03:58.000Z",
+     "n": 1,
+     "score": 2.5
     },
     {
      "title": "휘청이는 리츠…‘반쪽 분리과세’에 큰손 복귀도 요원",
@@ -4069,20 +4091,6 @@
      "pubDate": "2026-12-16T06:43:26.000Z",
      "n": 1,
      "score": -1.5
-    },
-    {
-     "title": "[코스닥] 8.00포인트(1.08%) 내린 732.52 마감",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85T2VVdWtBcFRRcWpRdHh2dDE3aWFMQjJ1X1NCekQ4bmJ3amQyNlhnWFZlaC1OYkV5RGlWSXNxTXdLSl9iUkNudm4yRTc4RkpOUWfSAVNBVV95cUxPT3NVbkhicndINXVKMnhTcnBCMU1ramVRTDBDQmluM3MtZFRBWERiZ3dERElVX1VpTVdRMWUyWm1zYmRVbGVCYXg4MHExZExNZG5nZw?oc=5",
-     "pubDate": "2026-12-16T06:34:28.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "기업 공시 [12월 16일]",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDSEVubzRMcTU3TkM4TnB5LTh1dGZmOUY5WktZQnBSMnBEbkdncUdmRFRlM2VKVE5ncGt0MjIzbDNGZGlpZ3ZsT1JnM19TT0lIVkQxQl9Gb3c3MmRBQ1JR?oc=5",
-     "pubDate": "2026-12-16T06:34:27.000Z",
-     "n": 1,
-     "score": -1.5
     }
    ],
    "tops": [
@@ -4109,8 +4117,8 @@
     }
    ],
    "topsFrom": "page",
-   "added": 44,
-   "kept": 46
+   "added": 45,
+   "kept": 45
   },
   {
    "id": "yna",
@@ -4118,6 +4126,13 @@
    "home": "https://www.yna.co.kr/economy/all",
    "via": "rss",
    "items": [
+    {
+     "title": "[경제스냅] 우리금융, 보호아동 6천500명에 꿈 응원상자 전달",
+     "link": "https://www.yna.co.kr/view/AKR20261217175400002",
+     "pubDate": "2026-12-17T09:07:20.000Z",
+     "n": 1,
+     "score": 0
+    },
     {
      "title": "한화에어로, 공정거래 자율준수 우수 등급 연속 획득",
      "link": "https://www.yna.co.kr/view/AKR20261217173400003",
@@ -4612,8 +4627,8 @@
      "title": "수도권 집 안심신탁으로 임대하고 지방가면 주택연금 계속 수령(종합)",
      "link": "https://www.yna.co.kr/view/AKR20261217072551003",
      "pubDate": "2026-12-17T05:34:54.000Z",
-     "n": 1,
-     "score": 1.5
+     "n": 3,
+     "score": 9.5
     },
     {
      "title": "석유화학 고용안정에 노사정 합의…협력사·화물기사까지 지원(종합)",
@@ -4698,16 +4713,16 @@
      "pubDate": "2026-12-17T05:00:01.000Z",
      "n": 1,
      "score": 0.8
-    },
-    {
-     "title": "코트라, 미국 상호관세 환급 지원체계 구축 토론회",
-     "link": "https://www.yna.co.kr/view/AKR20261217112000003",
-     "pubDate": "2026-12-17T04:57:05.000Z",
-     "n": 1,
-     "score": 1.5
     }
    ],
    "tops": [
+    {
+     "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
+     "link": "https://www.yna.co.kr/view/AKR20261217186300017?section=economy/all",
+     "pubDate": "2026-12-17T11:53:59.000Z",
+     "n": 1,
+     "score": 4.5
+    },
     {
      "title": "뉴라이즌, UNIST에 청년 창업 발전 기금 5천만원 기탁",
      "link": "https://www.yna.co.kr/view/AKR20261217180900057?section=economy/all",
@@ -4721,13 +4736,6 @@
      "pubDate": "2026-12-17T09:31:58.000Z",
      "n": 1,
      "score": 3.5
-    },
-    {
-     "title": "[경제스냅] 우리금융, 보호아동 6천500명에 꿈 응원상자 전달",
-     "link": "https://www.yna.co.kr/view/AKR20261217175400002?section=economy/all",
-     "pubDate": "2026-12-17T09:07:20.000Z",
-     "n": 1,
-     "score": 2
     }
    ],
    "topsFrom": "page",
