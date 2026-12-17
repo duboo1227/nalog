@@ -1,7 +1,42 @@
 {
  "date": "2026-12-17",
- "generatedAt": "2026-12-17T09:52:17.073Z",
+ "generatedAt": "2026-12-17T11:53:41.010Z",
  "debates": [
+  {
+   "topic": [
+    "동맹",
+    "한미",
+    "이익"
+   ],
+   "both": true,
+   "papers": 3,
+   "sides": [
+    {
+     "title": "李-트럼프 마러라고 회담… 동맹 ‘이익 균형’ 찾는 담판을",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261216/135214745/2",
+     "pubDate": "2026-12-16T14:30:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "한·미 정상회담, 흔들림 없는 동맹 재확인 기회로 삼아야",
+     "link": "https://www.joongang.co.kr/article/25488296",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
+     "title": "재조정되는 한-미 동맹, 이익 균형 맞춰야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1292339.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
   {
    "topic": [
     "G20",
@@ -25,14 +60,6 @@
      "pubDate": "2026-12-16T10:02:00.000Z",
      "kind": "사설",
      "src": "경향신문",
-     "lean": "진보"
-    },
-    {
-     "title": "G20 정상들 ‘AI 재앙 대비’ 한목소리, 미·중도 동참해야",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1292152.html",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
      "lean": "진보"
     },
     {
@@ -72,24 +99,49 @@
   },
   {
    "topic": [
-    "동맹",
-    "이익",
-    "균형"
+    "당내",
+    "대법원장"
    ],
    "both": true,
    "papers": 2,
    "sides": [
     {
-     "title": "李-트럼프 마러라고 회담… 동맹 ‘이익 균형’ 찾는 담판을",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261216/135214745/2",
-     "pubDate": "2026-12-16T14:30:00.000Z",
+     "title": "대법원장 탄핵소추가 당내 단합 수단이라니",
+     "link": "https://www.joongang.co.kr/article/25488298",
+     "pubDate": null,
      "kind": "사설",
-     "src": "동아일보",
+     "src": "중앙일보",
      "lean": "보수"
     },
     {
-     "title": "재조정되는 한-미 동맹, 이익 균형 맞춰야",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1292339.html",
+     "title": "대법원장 탄핵이 통합용이란 정청래, 헌정이 당내 정치수단인가",
+     "link": "https://www.khan.co.kr/article/202612171810001/",
+     "pubDate": "2026-12-17T09:10:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "민주당",
+    "탄핵"
+   ],
+   "both": true,
+   "papers": 2,
+   "sides": [
+    {
+     "title": "탄핵 성토 확산이 언론·음모론 탓이라는 민주당",
+     "link": "https://www.joongang.co.kr/article/25487888",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
+     "title": "탄핵 불신·반감 키우는 민주당의 거듭된 설화",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1292511.html",
      "pubDate": null,
      "kind": "사설",
      "src": "한겨레",
@@ -124,27 +176,26 @@
   },
   {
    "topic": [
-    "박상용",
-    "면직"
+    "아니다"
    ],
    "both": false,
    "papers": 2,
    "sides": [
     {
-     "title": "박상용 검사 끝내 ‘닥치고 면직’, 참으로 무도한 정권의 보복",
-     "link": "https://www.chosun.com/opinion/editorial/2026/12/17/QAOZ4RPK4RC75BPZOGQ4TXFUDU/",
-     "pubDate": "2026-12-16T15:10:00.000Z",
-     "kind": "사설",
-     "src": "조선일보",
-     "lean": "보수"
-    },
-    {
-     "title": "대북송금 수사검사 박상용 면직...공소취소 수순인가",
-     "link": "https://www.hankookilbo.com/news/article/A2026121612130001062",
+     "title": "늘어나는 아파트 '생존 매수', 가볍게 볼 일 아니다",
+     "link": "https://www.hankookilbo.com/news/article/A2026121513400003180",
      "pubDate": null,
-     "kind": "칼럼",
+     "kind": "사설",
      "src": "한국일보",
      "lean": "중도"
+    },
+    {
+     "title": "대중국 전초기지화 우려, 미군의 전략적 유연성 확대 동의할 일 아니다",
+     "link": "https://www.khan.co.kr/article/202612171853001/",
+     "pubDate": "2026-12-17T09:53:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
     }
    ]
   }
@@ -173,6 +224,18 @@
      "link": "https://www.chosun.com/opinion/editorial/2026/12/17/TAQTXJIJD5DUTKUD6TXTOHNCRY/",
      "pubDate": "2026-12-16T15:00:00.000Z",
      "kind": "사설"
+    },
+    {
+     "title": "[만물상] 배달은 환영, 라이더는 사절",
+     "link": "https://www.chosun.com/opinion/manmulsang/2026/12/17/F3HZW6XPABBUDNV2E2Q7YD5RM4/",
+     "pubDate": "2026-12-17T11:48:17.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[정우상 칼럼] 한총련 단죄한 검사, 30년 뒤 그들의 ‘법 기술자’로",
+     "link": "https://www.chosun.com/opinion/column/2026/12/15/A3MHQTK4F5EBFEECA73HY7BJVQ/",
+     "pubDate": "2026-12-15T14:55:00.000Z",
+     "kind": "칼럼"
     },
     {
      "title": "[기고] AI 시대에 더 절실해진 ‘기업가 정신’",
@@ -241,8 +304,128 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [],
-   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
+   "items": [
+    {
+     "title": "대법원장 탄핵소추가 당내 단합 수단이라니",
+     "link": "https://www.joongang.co.kr/article/25488298",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "한·미 정상회담, 흔들림 없는 동맹 재확인 기회로 삼아야",
+     "link": "https://www.joongang.co.kr/article/25488296",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "불법 대북송금 수사 검사 쫓아낸 이용철 법무부 장관",
+     "link": "https://www.joongang.co.kr/article/25488295",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "탄핵 성토 확산이 언론·음모론 탓이라는 민주당",
+     "link": "https://www.joongang.co.kr/article/25487888",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "헌법재판소 중립성에 흠집 낸 문형배 발언",
+     "link": "https://www.joongang.co.kr/article/25487886",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "“국민은 언제나 옳다”더니…민심 거스른 한준호 임명 강행",
+     "link": "https://www.joongang.co.kr/article/25487528",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "[한 컷] 춥지?",
+     "link": "https://www.joongang.co.kr/article/25488244",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "수사권력과 염치",
+     "link": "https://www.joongang.co.kr/article/25488294",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "어쩌다 모두 ‘월세’ 내는 시대",
+     "link": "https://www.joongang.co.kr/article/25488293",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "국정원장의 무게",
+     "link": "https://www.joongang.co.kr/article/25488292",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "곽상언 “대법원장 탄핵은 적장 목 따려는 것…자기 목도 내놔야”",
+     "link": "https://www.joongang.co.kr/article/25488291",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "글항아리의 거짓말과 AI 시대 윤리",
+     "link": "https://www.joongang.co.kr/article/25488286",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "촉박한 전기차 골든타임, 이젠 ‘간극’ 메울 시간",
+     "link": "https://www.joongang.co.kr/article/25488283",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "돈과 친척·친구로부터 홀가분하려면(無錢休入衆 遭難莫尋親·무전휴입중 조난막심친)",
+     "link": "https://www.joongang.co.kr/article/25488281",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "나사를 풀어도 ‘인지 혁명’은 보이지 않는다",
+     "link": "https://www.joongang.co.kr/article/25488273",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "이방자 여사 회상",
+     "link": "https://www.joongang.co.kr/article/25488270",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "(359) 하나 둘 세 기러기",
+     "link": "https://www.joongang.co.kr/article/25488268",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
+     "link": "https://www.joongang.co.kr/article/25400758",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
+     "link": "https://www.joongang.co.kr/article/25394046",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "역할 애매한 중수청…이대로는 사건 피해자 부담만 증가한다",
+     "link": "https://www.joongang.co.kr/article/25387011",
+     "pubDate": null,
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "donga",
@@ -409,6 +592,12 @@
      "kind": "칼럼"
     },
     {
+     "title": "김채연 고려대 심리학부 교수·뇌인지과학자",
+     "link": "https://www.hankookilbo.com/news/article/A2026121711090005863",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
      "title": "한국 음식에 담긴 역사적 관계들",
      "link": "https://www.hankookilbo.com/news/article/A2026121610440004232",
      "pubDate": null,
@@ -439,8 +628,8 @@
      "kind": "칼럼"
     },
     {
-     "title": "김채연 고려대 심리학부 교수·뇌인지과학자",
-     "link": "https://www.hankookilbo.com/news/article/A2026121711090005863",
+     "title": "[뉴스룸에서] 부끄러움을 가르칩니다",
+     "link": "https://www.hankookilbo.com/news/article/A2026121513050002123",
      "pubDate": null,
      "kind": "칼럼"
     },
@@ -469,20 +658,8 @@
      "kind": "칼럼"
     },
     {
-     "title": "부끄러움을 가르칩니다",
-     "link": "https://www.hankookilbo.com/news/article/A2026121513050002123",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
      "title": "K푸드 열풍? 미국에선 일식 인지도가 한식의 두 배",
      "link": "https://www.hankookilbo.com/news/article/A2026121510530005285",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "진화의 흔적, 단백질을 펼치다",
-     "link": "https://www.hankookilbo.com/news/article/A2026121509530004065",
      "pubDate": null,
      "kind": "칼럼"
     }
@@ -494,6 +671,18 @@
    "lean": "진보",
    "home": "https://www.hani.co.kr/arti/opinion",
    "items": [
+    {
+     "title": "매매보다 더 뛴 수도권 전월세, 임대차 대책 서둘러야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1292525.html",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "의제·절차·결론 모두 아쉬운 원전 공론화",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1292523.html",
+     "pubDate": null,
+     "kind": "사설"
+    },
     {
      "title": "탄핵 불신·반감 키우는 민주당의 거듭된 설화",
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1292511.html",
@@ -519,19 +708,31 @@
      "kind": "사설"
     },
     {
-     "title": "G20 정상들 ‘AI 재앙 대비’ 한목소리, 미·중도 동참해야",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1292152.html",
+     "title": "‘민생’과 ‘어포더빌리티’ 사이에 놓인 강 [특파원 칼럼]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1292539.html",
      "pubDate": null,
-     "kind": "사설"
+     "kind": "칼럼"
     },
     {
-     "title": "‘한준호 직언’ 못 하다 이제 와 청문제도 탓하는 민주당",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1292141.html",
+     "title": "거짓말쟁이들에게 대처하는 방법 [박권일의 다이내믹 도넛]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1292533.html",
      "pubDate": null,
-     "kind": "사설"
+     "kind": "칼럼"
     },
     {
-     "title": "시대를 증언한 재일조선인…그의 3주기",
+     "title": "광장 시민에게 들은 내란 이후 요즘 [슬기로운 기자생활]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1292532.html",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "시선 밖에 있던 것들 [세상읽기]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1292530.html",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "시대를 증언한 재일조선인…그의 3주기 [나는 역사다]",
      "link": "https://www.hani.co.kr/arti/opinion/column/1292515.html",
      "pubDate": null,
      "kind": "칼럼"
@@ -589,30 +790,6 @@
      "link": "https://www.hani.co.kr/arti/opinion/column/1292343.html",
      "pubDate": null,
      "kind": "칼럼"
-    },
-    {
-     "title": "한지와 전통 먹은 한 몸 [크리틱]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1292342.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "갈등 회피 비용, 누가 치르나 [한채윤의 비 온 뒤 무지개]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1292341.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "공예의 문화적·실천적 가치…AI 시대에 더 중요해진 이유 [왜냐면]",
-     "link": "https://www.hani.co.kr/arti/opinion/because/1292340.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "번식견도 ‘정년’이 있어야 한다 [왜냐면]",
-     "link": "https://www.hani.co.kr/arti/opinion/because/1292337.html",
-     "pubDate": null,
-     "kind": "칼럼"
     }
    ]
   },
@@ -622,6 +799,12 @@
    "lean": "진보",
    "home": "https://www.khan.co.kr/opinion",
    "items": [
+    {
+     "title": "대중국 전초기지화 우려, 미군의 전략적 유연성 확대 동의할 일 아니다",
+     "link": "https://www.khan.co.kr/article/202612171853001/",
+     "pubDate": "2026-12-17T09:53:00.000Z",
+     "kind": "사설"
+    },
     {
      "title": "원전 확대 명분 쌓기 급급한 공론화, 혼란만 키운 것 아니길",
      "link": "https://www.khan.co.kr/article/202612171815001/",
@@ -653,10 +836,64 @@
      "kind": "사설"
     },
     {
-     "title": "민주당, 민심 외면하는 ‘남탓·거수기’ 방패 내려놔야할 때",
-     "link": "https://www.khan.co.kr/article/202612151902001/",
-     "pubDate": "2026-12-15T10:02:00.000Z",
-     "kind": "사설"
+     "title": "[김학균의 쓰고 달콤한 경제]행복의 이연과 부의 쏠림",
+     "link": "https://www.khan.co.kr/article/202612172009015/",
+     "pubDate": "2026-12-17T11:09:01.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[중얼거리는 사진 한 장]선명함과 흐릿함 사이에서",
+     "link": "https://www.khan.co.kr/article/202612172009005/",
+     "pubDate": "2026-12-17T11:09:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[기고]국민의 일상을 지키는 예산, 성평등가족부가 응답하겠습니다",
+     "link": "https://www.khan.co.kr/article/202612172005025/",
+     "pubDate": "2026-12-17T11:05:02.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[사유와 성찰]한국환경운동의 전환점이 된 판결",
+     "link": "https://www.khan.co.kr/article/202612172005015/",
+     "pubDate": "2026-12-17T11:05:01.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[고병권의 묵묵]고마운 작가",
+     "link": "https://www.khan.co.kr/article/202612172005005/",
+     "pubDate": "2026-12-17T11:05:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[이갑수의 일생의 일상]과천의 별, 과천으로 떨어진 별똥별",
+     "link": "https://www.khan.co.kr/article/202612172002025/",
+     "pubDate": "2026-12-17T11:02:02.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[녹색세상]포장재는 마트 하기 나름",
+     "link": "https://www.khan.co.kr/article/202612172002015/",
+     "pubDate": "2026-12-17T11:02:01.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[에디터의 창]정년연장이라는 숙제",
+     "link": "https://www.khan.co.kr/article/202612172002005/",
+     "pubDate": "2026-12-17T11:02:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[세상 읽기]민주공화국을 수호하는 말들",
+     "link": "https://www.khan.co.kr/article/202612171957005/",
+     "pubDate": "2026-12-17T10:57:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[정동칼럼]미국 중간선거의 역설과 교훈",
+     "link": "https://www.khan.co.kr/article/202612171956005/",
+     "pubDate": "2026-12-17T10:56:00.000Z",
+     "kind": "칼럼"
     },
     {
      "title": "[여적]한국인의 하루, ‘삼전닉스’와 ‘마운자로’",
@@ -680,66 +917,6 @@
      "title": "[역사와 현실]인류문화유산 한지, 고됨의 역사",
      "link": "https://www.khan.co.kr/article/202612162024005/",
      "pubDate": "2026-12-16T11:24:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[내일의 태도]생존자",
-     "link": "https://www.khan.co.kr/article/202612162022015/",
-     "pubDate": "2026-12-16T11:22:01.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[송현숙의 공통감각]에스파 닝닝과 박보검의 ‘휴먼’",
-     "link": "https://www.khan.co.kr/article/202612162022005/",
-     "pubDate": "2026-12-16T11:22:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[예술과 오늘]AI라는 큰 타자",
-     "link": "https://www.khan.co.kr/article/202612162021005/",
-     "pubDate": "2026-12-16T11:21:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[임의진의 시골편지]바흐의 마을과 첫눈",
-     "link": "https://www.khan.co.kr/article/202612162019025/",
-     "pubDate": "2026-12-16T11:19:02.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[경향의 눈]이스라엘의 ‘8번째 전선’",
-     "link": "https://www.khan.co.kr/article/202612162019015/",
-     "pubDate": "2026-12-16T11:19:01.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[겨를]기왕 이렇게 된 거, 대담하게",
-     "link": "https://www.khan.co.kr/article/202612162019005/",
-     "pubDate": "2026-12-16T11:19:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[문화와 삶]인공지능 시대의 불싯 잡 이야기",
-     "link": "https://www.khan.co.kr/article/202612162016015/",
-     "pubDate": "2026-12-16T11:16:01.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[정동칼럼]집중의 위험과 민주주의",
-     "link": "https://www.khan.co.kr/article/202612162016005/",
-     "pubDate": "2026-12-16T11:16:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[여적]EU의 ‘탈중국’ 선언",
-     "link": "https://www.khan.co.kr/article/202612161810001/",
-     "pubDate": "2026-12-16T09:10:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[공감]인생의 모래시계",
-     "link": "https://www.khan.co.kr/article/202612151957015/",
-     "pubDate": "2026-12-15T10:57:01.000Z",
      "kind": "칼럼"
     }
    ]
