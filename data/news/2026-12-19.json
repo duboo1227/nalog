@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generatedAt": "2026-12-19T02:31:36.005Z",
+ "generatedAt": "2026-12-19T04:32:09.754Z",
  "core": [
   {
    "title": "정부, 대미투자 1호 프로젝트에 76억달러 추가송금 결정",
@@ -16,10 +16,10 @@
    "n": 4,
    "top": true,
    "excl": false,
-   "score": 15,
+   "score": 13.5,
    "why": [
     "4개 신문",
-    "메인 2",
+    "메인 1",
     "거시"
    ],
    "more": [
@@ -55,45 +55,6 @@
     }
    ],
    "_size": 7
-  },
-  {
-   "title": "서울 전역-경기 12곳 토허구역 6개월 연장",
-   "link": "https://www.donga.com/news/Economy/article/all/20261218/135228737/2",
-   "src": "동아일보",
-   "pubDate": "2026-12-18T16:40:00.000Z",
-   "papers": [
-    "중앙일보",
-    "조선일보",
-    "동아일보",
-    "서울경제"
-   ],
-   "n": 4,
-   "top": true,
-   "excl": false,
-   "score": 13.5,
-   "why": [
-    "4개 신문",
-    "메인 1",
-    "거시"
-   ],
-   "more": [
-    {
-     "src": "중앙일보",
-     "title": "집값 하락에도 부동산 규제 안 푼다…서울·경기 토허구역 6개월 연장",
-     "link": "https://www.joongang.co.kr/article/25488829"
-    },
-    {
-     "src": "조선일보",
-     "title": "서울 전역·경기 12곳 토허제 6개월 연장",
-     "link": "https://www.chosun.com/economy/real_estate/2026/12/19/RIKZJTRWAFALLGON2SA65X3K3U/"
-    },
-    {
-     "src": "서울경제",
-     "title": "서울 전역·경기 12개 지역 토허구역 6개월 연장",
-     "link": "https://www.sedaily.com/article/20128478"
-    }
-   ],
-   "_size": 4
   },
   {
    "title": "공공부문 부채 2000조 육박…작년 부채 GDP 대비 70% 넘어",
@@ -135,6 +96,44 @@
    "_size": 4
   },
   {
+   "title": "집값 하락에도 부동산 규제 안 푼다…서울·경기 토허구역 6개월 연장",
+   "link": "https://www.joongang.co.kr/article/25488829",
+   "src": "중앙일보",
+   "pubDate": "2026-12-18T05:59:32.000Z",
+   "papers": [
+    "중앙일보",
+    "조선일보",
+    "동아일보",
+    "서울경제"
+   ],
+   "n": 4,
+   "top": false,
+   "excl": false,
+   "score": 11.5,
+   "why": [
+    "4개 신문",
+    "거시"
+   ],
+   "more": [
+    {
+     "src": "조선일보",
+     "title": "서울 전역·경기 12곳 토허제 6개월 연장",
+     "link": "https://www.chosun.com/economy/real_estate/2026/12/19/RIKZJTRWAFALLGON2SA65X3K3U/"
+    },
+    {
+     "src": "동아일보",
+     "title": "서울 전역-경기 12곳 토허구역 6개월 연장",
+     "link": "https://www.donga.com/news/Economy/article/all/20261218/135228737/2"
+    },
+    {
+     "src": "서울경제",
+     "title": "서울 전역·경기 12개 지역 토허구역 6개월 연장",
+     "link": "https://www.sedaily.com/article/20128478"
+    }
+   ],
+   "_size": 4
+  },
+  {
    "title": "현대차 새만금 AI 데이터센터 사업비 5.8조서 10조원으로",
    "link": "https://www.chosun.com/economy/industry-company/2026/12/18/ZCAQRQJUWNGEDPZNPJVZYWG2VI/",
    "src": "조선일보",
@@ -168,6 +167,44 @@
      "src": "서울경제",
      "title": "현대차그룹, 새만금 AI 데이터센터 투자 10조로 확대…내년 3월 착공",
      "link": "https://www.sedaily.com/article/20128322"
+    }
+   ],
+   "_size": 4
+  },
+  {
+   "title": "위기의 철강산업…인천 제물포구 '산업위기선제대응지역' 지정",
+   "link": "https://www.hankyung.com/article/202612189536i",
+   "src": "한국경제",
+   "pubDate": "2026-12-18T08:36:31.000Z",
+   "papers": [
+    "매일경제",
+    "한국경제",
+    "서울경제",
+    "연합뉴스"
+   ],
+   "n": 4,
+   "top": false,
+   "excl": false,
+   "score": 9.8,
+   "why": [
+    "4개 신문",
+    "산업"
+   ],
+   "more": [
+    {
+     "src": "매일경제",
+     "title": "인천 제물포구 '산업위기 선제대응지역' 지정",
+     "link": "https://www.mk.co.kr/news/economy/12238039"
+    },
+    {
+     "src": "서울경제",
+     "title": "中에 밀린 철강 ‘SOS’에…인천 제물포구, 수도권 첫 산업위기지역",
+     "link": "https://www.sedaily.com/article/20128583"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "철강기업 밀집한 인천 제물포구, 산업위기 선제대응지역 지정",
+     "link": "https://www.yna.co.kr/view/AKR20261218141500065"
     }
    ],
    "_size": 4
@@ -214,44 +251,6 @@
     }
    ],
    "_size": 5
-  },
-  {
-   "title": "위기의 철강산업…인천 제물포구 '산업위기선제대응지역' 지정",
-   "link": "https://www.hankyung.com/article/202612189536i",
-   "src": "한국경제",
-   "pubDate": "2026-12-18T08:36:31.000Z",
-   "papers": [
-    "매일경제",
-    "한국경제",
-    "서울경제",
-    "연합뉴스"
-   ],
-   "n": 4,
-   "top": false,
-   "excl": false,
-   "score": 9.8,
-   "why": [
-    "4개 신문",
-    "산업"
-   ],
-   "more": [
-    {
-     "src": "매일경제",
-     "title": "인천 제물포구 '산업위기 선제대응지역' 지정",
-     "link": "https://www.mk.co.kr/news/economy/12238039"
-    },
-    {
-     "src": "서울경제",
-     "title": "中에 밀린 철강 ‘SOS’에…인천 제물포구, 수도권 첫 산업위기지역",
-     "link": "https://www.sedaily.com/article/20128583"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "철강기업 밀집한 인천 제물포구, 산업위기 선제대응지역 지정",
-     "link": "https://www.yna.co.kr/view/AKR20261218141500065"
-    }
-   ],
-   "_size": 4
   },
   {
    "title": "계좌번호에 비밀번호 네자리까지…상상인플러스저축은행 고객정보 유출",
@@ -497,7 +496,7 @@
      "link": "https://www.joongang.co.kr/article/25488832",
      "pubDate": "2026-12-18T06:08:32.000Z",
      "n": 4,
-     "score": 15
+     "score": 13.5
     },
     {
      "title": "디폰, 유럽 상용차용 스마트필름 수주…글로벌 시장 진출",
@@ -511,7 +510,7 @@
      "link": "https://www.joongang.co.kr/article/25488829",
      "pubDate": "2026-12-18T05:59:32.000Z",
      "n": 4,
-     "score": 13.5
+     "score": 11.5
     },
     {
      "title": "종근당건강, 1270만달러 수출…‘K-푸드+ 수출탑’ 최우수상",
@@ -589,6 +588,13 @@
    "home": "https://www.mk.co.kr/news/economy/",
    "via": "rss",
    "items": [
+    {
+     "title": "시작부터 “적자” 거론하더니 주한미군 철수까지 카드로…트럼프 의중은",
+     "link": "https://www.mk.co.kr/news/economy/12238336",
+     "pubDate": "2026-12-19T02:48:11.000Z",
+     "n": 1,
+     "score": 0
+    },
     {
      "title": "“형, 나한테 재산 주기로 한 거 맞지?”…숨지기 직전 수천만원 챙긴 동생 [어쩌다 세상이]",
      "link": "https://www.mk.co.kr/news/economy/12238317",
@@ -748,7 +754,7 @@
      "link": "https://www.mk.co.kr/news/economy/12237636",
      "pubDate": "2026-12-18T02:05:00.000Z",
      "n": 4,
-     "score": 15
+     "score": 13.5
     },
     {
      "title": "신보, 5극3특 핵심기업 8개사 선정…기업당 최대 200억 보증",
@@ -918,12 +924,12 @@
      "link": "https://www.mk.co.kr/news/economy/12237636",
      "pubDate": "2026-12-18T02:05:00.000Z",
      "n": 4,
-     "score": 15
+     "score": 13.5
     }
    ],
    "topsFrom": "page",
    "added": 45,
-   "kept": 3
+   "kept": 4
   },
   {
    "id": "chosun",
@@ -931,6 +937,13 @@
    "home": "https://www.chosun.com/economy/",
    "via": "rss",
    "items": [
+    {
+     "title": "비트코인 평가 손실 538조원… 4년 전 폭락장 때 두 배",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/19/GDJ4CZJFCFDBJORRGT27UI2PNI/",
+     "pubDate": "2026-12-19T03:31:38.000Z",
+     "n": 1,
+     "score": 0
+    },
     {
      "title": "“曺 탄핵 추진 송구하다”…與김남희, 공개 사과",
      "link": "https://www.chosun.com/economy/economy_general/2026/12/19/GFQTEMBSG5RWIOJSG43TGNTFMU/",
@@ -995,18 +1008,18 @@
      "score": 1.5
     },
     {
-     "title": "“크리스마스엔 나도 연애할까”… 연말 특수에 인스타·당근 제친 ‘AI 사주’",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/19/SHWTSQ46VBFJNL6AUWPFRYPAWM/",
-     "pubDate": "2026-12-18T21:00:01.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
      "title": "상가 15개 묶어 36% 깎아도 안 팔렸다… 재건축 조합의 고민",
      "link": "https://www.chosun.com/economy/real_estate/2026/12/19/GVRTMYLCMEYDONRYGQ3GIYRTGY/",
      "pubDate": "2026-12-18T21:00:01.000Z",
      "n": 1,
      "score": 0
+    },
+    {
+     "title": "“크리스마스엔 나도 연애할까”… 연말 특수에 인스타·당근 제친 ‘AI 사주’",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/19/SHWTSQ46VBFJNL6AUWPFRYPAWM/",
+     "pubDate": "2026-12-18T21:00:01.000Z",
+     "n": 1,
+     "score": 0.8
     },
     {
      "title": "VI 18만회·사이드카 100회 넘어… 증시 안전장치 손질 목소리 커져",
@@ -1016,11 +1029,11 @@
      "score": 3.5
     },
     {
-     "title": "서장훈, 450억 빌딩으로 만든 비법 \"40년 된 건물 안 허물고 버텼다\"",
-     "link": "https://www.chosun.com/economy/realty/investment_trends/2026/12/19/GJTGKZRYGE3DOMDEMY3TQMZRGA/",
+     "title": "“베젤도, 금속 테두리도 안보인다” 애플, ‘올글라스 아이폰’ 특허 취득… 20주년 기념작에 담길까",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/19/GQYDOOJUGMZGKNZUHBRTEYRUMY/",
      "pubDate": "2026-12-18T21:00:00.000Z",
      "n": 1,
-     "score": 0
+     "score": -3
     },
     {
      "title": "국세청 자료 제출 내년인데… 코인 거래소 내역 발급은 제각각",
@@ -1028,6 +1041,20 @@
      "pubDate": "2026-12-18T21:00:00.000Z",
      "n": 1,
      "score": 0
+    },
+    {
+     "title": "서장훈이 경매로 28억에 산 양재동 빌딩을 450억원으로 만든 비결",
+     "link": "https://www.chosun.com/economy/realty/investment_trends/2026/12/19/GJTGKZRYGE3DOMDEMY3TQMZRGA/",
+     "pubDate": "2026-12-18T21:00:00.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "[데스크 칼럼] 독일차의 중국 시장 성공은 어떻게 독이 돼 돌아왔나",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/19/GJSDGNZXHBRWMNBZGU3TCN3EGE/",
+     "pubDate": "2026-12-18T21:00:00.000Z",
+     "n": 1,
+     "score": -1.5
     },
     {
      "title": "월세 1만9000원 인천 '낙원 아파트'..여성 근로자 보금자리의 몰락[르포]",
@@ -1065,20 +1092,6 @@
      "score": 0
     },
     {
-     "title": "“베젤도, 금속 테두리도 안보인다” 애플, ‘올글라스 아이폰’ 특허 취득… 20주년 기념작에 담길까",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/19/GQYDOOJUGMZGKNZUHBRTEYRUMY/",
-     "pubDate": "2026-12-18T21:00:00.000Z",
-     "n": 1,
-     "score": -3
-    },
-    {
-     "title": "[데스크 칼럼] 독일차의 중국 시장 성공은 어떻게 독이 돼 돌아왔나",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/19/GJSDGNZXHBRWMNBZGU3TCN3EGE/",
-     "pubDate": "2026-12-18T21:00:00.000Z",
-     "n": 1,
-     "score": -1.5
-    },
-    {
      "title": "경쟁사가 만든 엔진 AS도 따낸다… HD현대, 美 골튼스 인수로 영토 확장",
      "link": "https://www.chosun.com/economy/industry-company/2026/12/19/MVRDOMDEGNSWMOBWMY2DANZZMU/",
      "pubDate": "2026-12-18T21:00:00.000Z",
@@ -1111,28 +1124,7 @@
      "link": "https://www.chosun.com/economy/real_estate/2026/12/19/RIKZJTRWAFALLGON2SA65X3K3U/",
      "pubDate": "2026-12-18T15:34:00.000Z",
      "n": 4,
-     "score": 13.5
-    },
-    {
-     "title": "“내년 HBM 완판”… 美 마이크론, 7분기 연속 최대 매출",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/19/MX4DD6S2LZAWLFSD4E3F44TQ7U/",
-     "pubDate": "2026-12-18T15:34:00.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
-     "title": "[주식 매매 상위 종목 및 환율] 2026년 12월 18일자",
-     "link": "https://www.chosun.com/economy/stock-finance/2026/12/19/WSMP27DCDVD2LLDNBFE7Y2WKIQ/",
-     "pubDate": "2026-12-18T15:34:00.000Z",
-     "n": 1,
-     "score": 2.5
-    },
-    {
-     "title": "HD현대重, 페루와 잠수함 2척 공동 건조",
-     "link": "https://www.chosun.com/economy/industry-company/2026/12/19/LIOEIOL3LVCQVN6RWMF2AK5NHQ/",
-     "pubDate": "2026-12-18T15:34:00.000Z",
-     "n": 2,
-     "score": 2.8
+     "score": 11.5
     },
     {
      "title": "“中기업, 한국 거쳐 첨단 AI 칩 밀반입”",
@@ -1154,6 +1146,27 @@
      "pubDate": "2026-12-18T15:34:00.000Z",
      "n": 1,
      "score": 0
+    },
+    {
+     "title": "[주식 매매 상위 종목 및 환율] 2026년 12월 18일자",
+     "link": "https://www.chosun.com/economy/stock-finance/2026/12/19/WSMP27DCDVD2LLDNBFE7Y2WKIQ/",
+     "pubDate": "2026-12-18T15:34:00.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "HD현대重, 페루와 잠수함 2척 공동 건조",
+     "link": "https://www.chosun.com/economy/industry-company/2026/12/19/LIOEIOL3LVCQVN6RWMF2AK5NHQ/",
+     "pubDate": "2026-12-18T15:34:00.000Z",
+     "n": 2,
+     "score": 2.8
+    },
+    {
+     "title": "“내년 HBM 완판”… 美 마이크론, 7분기 연속 최대 매출",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/19/MX4DD6S2LZAWLFSD4E3F44TQ7U/",
+     "pubDate": "2026-12-18T15:34:00.000Z",
+     "n": 1,
+     "score": 0.8
     },
     {
      "title": "MB “똘똘 뭉쳐 李정권 총공격해야”... 친이계 만나 국힘 단일대오 당부",
@@ -1398,14 +1411,14 @@
      "link": "https://www.chosun.com/economy/economy_general/2026/12/18/HH7QHKR3DBGQBBD5NWANYSZGZA/",
      "pubDate": "2026-12-18T04:31:25.000Z",
      "n": 1,
-     "score": 5
+     "score": 3.5
     },
     {
      "title": "박용근 KAIST 교수, 미국 국립발명학술원 펠로우 선출",
      "link": "https://www.chosun.com/economy/science/2026/12/18/LEX44KR6YFEQBPRTSX74PL3ZBY/",
      "pubDate": "2026-12-18T04:29:40.000Z",
      "n": 1,
-     "score": 0.8
+     "score": -0.7
     },
     {
      "title": "작년 정부 부채 1400조 돌파…GDP 대비 53.3% 역대 최고",
@@ -1454,7 +1467,7 @@
    ],
    "topsFrom": "page",
    "added": 49,
-   "kept": 24
+   "kept": 25
   },
   {
    "id": "donga",
@@ -1462,6 +1475,13 @@
    "home": "https://www.donga.com/news/Economy",
    "via": "rss",
    "items": [
+    {
+     "title": "뷰티 숏폼 260만 건 보니…11월 콜라겐·PDRN 제친 화장품 성분은? [룩앤씬]",
+     "link": "https://www.donga.com/news/Economy/article/all/20261218/135208884/2",
+     "pubDate": "2026-12-19T03:00:00.000Z",
+     "n": 1,
+     "score": 0
+    },
     {
      "title": "신입사원 부모까지 챙긴 농협… ‘농심천심’ 조직문화로",
      "link": "https://www.donga.com/news/Economy/article/all/20261219/135229928/2",
@@ -1495,7 +1515,7 @@
      "link": "https://www.donga.com/news/Economy/article/all/20261219/135229715/1",
      "pubDate": "2026-12-18T23:43:00.000Z",
      "n": 1,
-     "score": 2.5
+     "score": 4.5
     },
     {
      "title": "“금·은·비트코인도 다 떨어지는데”… 전 세계 돈 몰린 곳은",
@@ -1523,21 +1543,14 @@
      "link": "https://www.donga.com/news/Economy/article/all/20261219/135228046/2",
      "pubDate": "2026-12-18T16:40:00.000Z",
      "n": 1,
-     "score": 2.5
-    },
-    {
-     "title": "정부, 대미투자 1호에 76억달러 더 보낸다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135228863/2",
-     "pubDate": "2026-12-18T16:40:00.000Z",
-     "n": 4,
-     "score": 15
+     "score": 4.5
     },
     {
      "title": "서울 전역-경기 12곳 토허구역 6개월 연장",
      "link": "https://www.donga.com/news/Economy/article/all/20261218/135228737/2",
      "pubDate": "2026-12-18T16:40:00.000Z",
      "n": 4,
-     "score": 13.5
+     "score": 11.5
     },
     {
      "title": "국제 유가 하루만에 4% 넘게 치솟아… 이란의 유조선 8척 공격에 공급 우려",
@@ -1722,6 +1735,13 @@
      "score": 0
     },
     {
+     "title": "정부, 대미투자 1호에 76억 달러 추가 송금…누적 100억 달러",
+     "link": "https://www.donga.com/news/Economy/article/all/20261218/135225294/1",
+     "pubDate": "2026-12-18T07:12:00.000Z",
+     "n": 4,
+     "score": 13.5
+    },
+    {
      "title": "서울 청약 경쟁률 31개월 만에 최저…경기 6곳 중 5곳 미달",
      "link": "https://www.donga.com/news/Economy/article/all/20261218/135226236/1",
      "pubDate": "2026-12-18T06:57:35.000Z",
@@ -1864,23 +1884,23 @@
      "score": 2.8
     },
     {
-     "title": "정부, 대미투자 1호에 76억달러 더 보낸다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135228863/2",
-     "pubDate": "2026-12-18T16:40:00.000Z",
-     "n": 4,
-     "score": 15
+     "title": "서울 집값 치솟자 경기 지역 경매 찾아나선 실수요자들",
+     "link": "https://www.donga.com/news/Economy/article/all/20261219/135229715/1",
+     "pubDate": "2026-12-18T23:43:00.000Z",
+     "n": 1,
+     "score": 4.5
     },
     {
-     "title": "서울 전역-경기 12곳 토허구역 6개월 연장",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135228737/2",
+     "title": "“유산균으로 숙성시킨 2, 3등급 한우, 1+ 제쳐”… 수출길도 넓힌다",
+     "link": "https://www.donga.com/news/Economy/article/all/20261219/135228046/2",
      "pubDate": "2026-12-18T16:40:00.000Z",
-     "n": 4,
-     "score": 13.5
+     "n": 1,
+     "score": 4.5
     }
    ],
    "topsFrom": "page",
    "added": 45,
-   "kept": 13
+   "kept": 14
   },
   {
    "id": "hankyung",
@@ -1963,7 +1983,7 @@
      "link": "https://www.hankyung.com/article/2026121884597",
      "pubDate": "2026-12-18T02:02:58.000Z",
      "n": 4,
-     "score": 15
+     "score": 13.5
     },
     {
      "title": "하나은행, 현대차·기아와 업무협약...해외 진출 협력사에 자금 공급",
@@ -2361,7 +2381,7 @@
      "link": "https://www.sedaily.com/article/20128478",
      "pubDate": "2026-12-18T05:38:29.000Z",
      "n": 4,
-     "score": 13.5
+     "score": 11.5
     },
     {
      "title": "삼성, 멕시코서 오븐 생산 중단 부가세 이중과세 논란",
@@ -2563,8 +2583,8 @@
     }
    ],
    "topsFrom": "page",
-   "added": 45,
-   "kept": 14
+   "added": 43,
+   "kept": 16
   },
   {
    "id": "yna",
@@ -2576,6 +2596,13 @@
      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
      "link": "https://www.yna.co.kr/view/AKR20261219029800011",
      "pubDate": "2026-12-19T01:30:00.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "[민선9기 서울] 유보화 성동구청장 \"성수·왕십리·마장 잇는 경제축 조성\"",
+     "link": "https://www.yna.co.kr/view/AKR20261218114600004",
+     "pubDate": "2026-12-19T00:00:05.000Z",
      "n": 1,
      "score": 0
     },
@@ -2974,6 +3001,13 @@
    ],
    "tops": [
     {
+     "title": "[코인프리즘] 코인도 주식처럼 위탁매매?…중개시장 주목",
+     "link": "https://www.yna.co.kr/view/AKR20261218173800002?section=economy/all",
+     "pubDate": "2026-12-19T04:00:00.000Z",
+     "n": 1,
+     "score": 2
+    },
+    {
      "title": "단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과",
      "link": "https://www.yna.co.kr/view/AKR20261219029700530?section=economy/all",
      "pubDate": "2026-12-19T01:23:50.000Z",
@@ -2986,18 +3020,11 @@
      "pubDate": "2026-12-19T00:31:55.000Z",
      "n": 1,
      "score": 4.5
-    },
-    {
-     "title": "[민선9기 서울] 유보화 성동구청장 \"성수·왕십리·마장 잇는 경제축 조성\"",
-     "link": "https://www.yna.co.kr/view/AKR20261218114600004?section=economy/all",
-     "pubDate": "2026-12-19T00:00:05.000Z",
-     "n": 1,
-     "score": 2
     }
    ],
    "topsFrom": "page",
    "added": 50,
-   "kept": 18
+   "kept": 19
   }
  ]
 }
