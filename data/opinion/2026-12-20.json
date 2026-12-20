@@ -1,42 +1,7 @@
 {
  "date": "2026-12-20",
- "generatedAt": "2026-12-20T12:23:57.702Z",
+ "generatedAt": "2026-12-20T13:21:17.116Z",
  "debates": [
-  {
-   "topic": [
-    "한미",
-    "정상회담",
-    "트럼프"
-   ],
-   "both": true,
-   "papers": 3,
-   "sides": [
-    {
-     "title": "한·미 정상회담, 흔들림 없는 동맹 재확인 기회로 삼아야",
-     "link": "https://www.joongang.co.kr/article/25488296",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
-     "title": "트럼프의 안보·통상 압박 두드러진 한·미 정상회담",
-     "link": "https://www.khan.co.kr/article/202612201810001/",
-     "pubDate": "2026-12-20T09:10:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    },
-    {
-     "title": "극단적 ‘거래주의’ 내건 트럼프, 부당한 요구는 거부해야",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1292841.html",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
-     "lean": "진보"
-    }
-   ]
-  },
   {
    "topic": [
     "지방",
@@ -73,18 +38,19 @@
   },
   {
    "topic": [
-    "대법원장"
+    "규탄",
+    "탄핵"
    ],
-   "both": true,
+   "both": false,
    "papers": 2,
    "sides": [
     {
-     "title": "대법원장 탄핵소추가 당내 단합 수단이라니",
-     "link": "https://www.joongang.co.kr/article/25488298",
+     "title": "새벽 3시 '曺 탄핵 규탄' 고대생들, 與 엄중함 직시해야",
+     "link": "https://www.hankookilbo.com/news/article/A2026121814450000155",
      "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
+     "kind": "칼럼",
+     "src": "한국일보",
+     "lean": "중도"
     },
     {
      "title": "대학가 잇따르는 대법원장 탄핵 규탄, 범여권은 무겁게 직시하길",
@@ -189,128 +155,8 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [
-    {
-     "title": "헌정 훼손에 민심 폭발…국정 기조 전환 결단해야",
-     "link": "https://www.joongang.co.kr/article/25488950",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "법관들의 항의 사직…사법부 혼란 빠뜨린 책임 누가 지나",
-     "link": "https://www.joongang.co.kr/article/25488677",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "미래대응기금 19.6조 주식에…정부가 ‘빚투’하는 격",
-     "link": "https://www.joongang.co.kr/article/25488676",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "세금으로 키운 ‘모두의 AI’, 특정 진영 나팔수 돼선 안 된다",
-     "link": "https://www.joongang.co.kr/article/25488675",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "대법원장 탄핵소추가 당내 단합 수단이라니",
-     "link": "https://www.joongang.co.kr/article/25488298",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "한·미 정상회담, 흔들림 없는 동맹 재확인 기회로 삼아야",
-     "link": "https://www.joongang.co.kr/article/25488296",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "[한 컷] 봄 한잔",
-     "link": "https://www.joongang.co.kr/article/25488625",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "거짓이 역사를 조롱하는 시대에 사는 아픔",
-     "link": "https://www.joongang.co.kr/article/25488949",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "부자 나라, 가난한 청춘",
-     "link": "https://www.joongang.co.kr/article/25488944",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "역사는 지금 대한민국을 어떻게 기록할까",
-     "link": "https://www.joongang.co.kr/article/25488943",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "보이지 않는 풍경",
-     "link": "https://www.joongang.co.kr/article/25488942",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "모순과 혼란의 시대, 2027년 한국은?",
-     "link": "https://www.joongang.co.kr/article/25488672",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "[최민우의 시시각각]공화정의 타락",
-     "link": "https://www.joongang.co.kr/article/25488669",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "민주적 통제라는 가스라이팅",
-     "link": "https://www.joongang.co.kr/article/25488667",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "대중용 챗봇에 자원 낭비 말고 개발자용 플랫폼 열어야",
-     "link": "https://www.joongang.co.kr/article/25488664",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "나라와 백성을 위해 혼신을 다한 큰 정치인",
-     "link": "https://www.joongang.co.kr/article/25488661",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "이게, 원래 되는 건데요",
-     "link": "https://www.joongang.co.kr/article/25488660",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
-     "link": "https://www.joongang.co.kr/article/25400758",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
-     "link": "https://www.joongang.co.kr/article/25394046",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "역할 애매한 중수청…이대로는 사건 피해자 부담만 증가한다",
-     "link": "https://www.joongang.co.kr/article/25387011",
-     "pubDate": null,
-     "kind": "칼럼"
-    }
-   ]
+   "items": [],
+   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
   },
   {
    "id": "donga",
