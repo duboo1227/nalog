@@ -1,16 +1,24 @@
 {
  "date": "2026-12-21",
- "generatedAt": "2026-12-20T17:55:25.716Z",
+ "generatedAt": "2026-12-20T19:20:27.796Z",
  "debates": [
   {
    "topic": [
     "한미",
     "트럼프",
-    "정상회담"
+    "동맹"
    ],
    "both": true,
-   "papers": 4,
+   "papers": 5,
    "sides": [
+    {
+     "title": "“주한미군 철수할 수도”… 거래적 ‘동맹 청구서’ 어디까지",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234919/2",
+     "pubDate": "2026-12-20T14:30:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
     {
      "title": "안보 합의 없이 트럼프 청구서만 받아든 한·미 정상회담",
      "link": "https://www.joongang.co.kr/article/25489256",
@@ -38,6 +46,66 @@
     {
      "title": "극단적 ‘거래주의’ 내건 트럼프, 부당한 요구는 거부해야",
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1292841.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "전월세",
+    "서둘러야"
+   ],
+   "both": true,
+   "papers": 3,
+   "sides": [
+    {
+     "title": "토허제 6개월 연장… 전월세 안정 위한 출구전략 짤 때",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234921/2",
+     "pubDate": "2026-12-20T14:24:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "유해 콘텐츠 무방비 노출된 청소년들, 디지털 시민성 교육 서둘러야",
+     "link": "https://www.khan.co.kr/article/202612201852001/",
+     "pubDate": "2026-12-20T09:52:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    },
+    {
+     "title": "매매보다 더 뛴 수도권 전월세, 임대차 대책 서둘러야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1292525.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "비대면",
+    "진료"
+   ],
+   "both": true,
+   "papers": 2,
+   "sides": [
+    {
+     "title": "38년 시범 사업만 하던 비대면 진료 시작… ‘흑역사’ 끝내야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234923/2",
+     "pubDate": "2026-12-20T14:27:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "초진 비대면 진료, 오진과 약물 오남용 막을 수 있나",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1292840.html",
      "pubDate": null,
      "kind": "사설",
      "src": "한겨레",
@@ -266,8 +334,92 @@
    "name": "동아일보",
    "lean": "보수",
    "home": "https://www.donga.com/news/Opinion",
-   "items": [],
-   "error": "https://rss.donga.com/editorials.xml… The operation was aborted due to timeout"
+   "items": [
+    {
+     "title": "“주한미군 철수할 수도”… 거래적 ‘동맹 청구서’ 어디까지",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234919/2",
+     "pubDate": "2026-12-20T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "38년 시범 사업만 하던 비대면 진료 시작… ‘흑역사’ 끝내야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234923/2",
+     "pubDate": "2026-12-20T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "토허제 6개월 연장… 전월세 안정 위한 출구전략 짤 때",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234921/2",
+     "pubDate": "2026-12-20T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "[김승련 칼럼]386 정치의 종언? 야당하기에 달렸다",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135235054/2",
+     "pubDate": "2026-12-20T14:21:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[횡설수설/김준일]英 685년 역사 ‘귀족원’ 폐지되나",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135235052/2",
+     "pubDate": "2026-12-20T14:18:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[특파원 칼럼/황인찬]日 오사카 엑스포 ‘한국관’의 부활",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234926/2",
+     "pubDate": "2026-12-20T14:12:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[광화문에서/조권형]청년 보수화 탓하는 與, 미래세대와 괴리 자성해야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135235056/2",
+     "pubDate": "2026-12-20T14:09:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[고양이 눈]이중 안전장치",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135235050/2",
+     "pubDate": "2026-12-20T14:06:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[독자위원회]복지 담론 추상성 깬 ‘내일에서 밀려난 청년들’ 시리즈 인상적",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234913/2",
+     "pubDate": "2026-12-20T14:03:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "최고의 처방[내가 만난 명문장/이웅혁]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234916/2",
+     "pubDate": "2026-12-20T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "세상은 영웅의 무대가 아니다… 자신과 화해하는 삶의 고귀함[김영민의 본다는 것은]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234773/2",
+     "pubDate": "2026-12-20T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "AI가 부른 노래, 보통 사람들의 마음에 닿다[2030세상/박찬용]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234775/2",
+     "pubDate": "2026-12-20T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "젊은 대장암의 경고, ‘배고픈 장’을 위한 식이섬유[정세연의 음식처방]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234779/2",
+     "pubDate": "2026-12-20T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "퇴직 후 달라진 한 해를 돌아보는 기준[정경아의 퇴직생활백서]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234781/2",
+     "pubDate": "2026-12-20T14:00:00.000Z",
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "hankook",
