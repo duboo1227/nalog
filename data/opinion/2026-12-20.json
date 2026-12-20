@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generatedAt": "2026-12-20T06:21:12.403Z",
+ "generatedAt": "2026-12-20T08:22:34.614Z",
  "debates": [
   {
    "topic": [
@@ -277,62 +277,8 @@
    "name": "동아일보",
    "lean": "보수",
    "home": "https://www.donga.com/news/Opinion",
-   "items": [
-    {
-     "title": "일반정부 부채 156조 급증… 습관성 추경 등이 키운 방만 재정",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261218/135228900/2",
-     "pubDate": "2026-12-18T14:30:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "李 부정평가 60%대, 與 첫 데드크로스… 민심에 귀 막은 결과",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261218/135228905/2",
-     "pubDate": "2026-12-18T14:27:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "집안싸움 하느라 견제도 대안 제시도 못 하는 무능한 국힘",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261218/135228902/2",
-     "pubDate": "2026-12-18T14:24:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "[횡설수설/박희창]한은의 집단행동이 유별나 보이는 이유",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261218/135228886/2",
-     "pubDate": "2026-12-18T14:18:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[오늘과 내일/우경임]누구도 정의를 독점할 순 없다",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261218/135228908/2",
-     "pubDate": "2026-12-18T14:15:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[동아시론/박종희]강대국 정상의 ‘말’이 곧 ‘세계 질서’는 아니다",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261218/135228888/2",
-     "pubDate": "2026-12-18T14:12:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[광화문에서/조건희]난폭 운전 잦아든 도로, 이제는 방심이 달린다",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261218/135228891/2",
-     "pubDate": "2026-12-18T14:09:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[고양이 눈]“없는 것 빼곤 다 있습니다”",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261218/135228883/2",
-     "pubDate": "2026-12-18T14:06:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "그 쪽지[박연준의 토요일은 시가 좋아]〈72〉",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261218/135228897/2",
-     "pubDate": "2026-12-18T14:03:00.000Z",
-     "kind": "칼럼"
-    }
-   ]
+   "items": [],
+   "error": "https://rss.donga.com/editorials.xml… The operation was aborted due to timeout"
   },
   {
    "id": "hankook",
@@ -373,6 +319,12 @@
     {
      "title": "민주당과 윤석열: 다른 무기, 같은 실수?",
      "link": "https://www.hankookilbo.com/news/article/A2026121810540005569",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "'조국의 고동'과 고려대",
+     "link": "https://www.hankookilbo.com/news/article/A2026122015490000824",
      "pubDate": null,
      "kind": "칼럼"
     }
@@ -419,6 +371,24 @@
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1292339.html",
      "pubDate": null,
      "kind": "사설"
+    },
+    {
+     "title": "시대에 뒤처진 아름다움 [정문정의 대화의 발견]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1292820.html",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "강대국의 횡포와 일본의 나아갈 길 [세계의 창]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1292809.html",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "문화 다양성이 없다는 것 [서울 말고]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1292806.html",
+     "pubDate": null,
+     "kind": "칼럼"
     },
     {
      "title": "‘천룡인 아파트’의 세가지 선택지 [아침햇발]",
@@ -483,24 +453,6 @@
     {
      "title": "민주주의 확장으로서의 대법원장 탄핵 [아침햇발]",
      "link": "https://www.hani.co.kr/arti/opinion/column/1292489.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "아흔아홉 이용수 할머니는 언제까지 기다려야 하는가 [왜냐면]",
-     "link": "https://www.hani.co.kr/arti/opinion/because/1292483.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "힘자랑 ‘하드볼 게임’의 무익함 [편집국에서]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1292374.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "대미 투자, 짝사랑 아니라 주고받는 동맹이어야 [왜냐면]",
-     "link": "https://www.hani.co.kr/arti/opinion/because/1292368.html",
      "pubDate": null,
      "kind": "칼럼"
     }
