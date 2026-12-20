@@ -1,22 +1,22 @@
 {
  "date": "2026-12-21",
- "generatedAt": "2026-12-20T15:22:59.827Z",
+ "generatedAt": "2026-12-20T17:55:25.716Z",
  "debates": [
   {
    "topic": [
     "한미",
-    "동맹",
-    "트럼프"
+    "트럼프",
+    "정상회담"
    ],
    "both": true,
    "papers": 4,
    "sides": [
     {
-     "title": "“주한미군 철수할 수도”… 거래적 ‘동맹 청구서’ 어디까지",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234919/2",
-     "pubDate": "2026-12-20T14:30:00.000Z",
+     "title": "안보 합의 없이 트럼프 청구서만 받아든 한·미 정상회담",
+     "link": "https://www.joongang.co.kr/article/25489256",
+     "pubDate": null,
      "kind": "사설",
-     "src": "동아일보",
+     "src": "중앙일보",
      "lean": "보수"
     },
     {
@@ -44,66 +44,6 @@
      "lean": "진보"
     }
    ]
-  },
-  {
-   "topic": [
-    "전월세",
-    "서둘러야"
-   ],
-   "both": true,
-   "papers": 3,
-   "sides": [
-    {
-     "title": "토허제 6개월 연장… 전월세 안정 위한 출구전략 짤 때",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234921/2",
-     "pubDate": "2026-12-20T14:24:00.000Z",
-     "kind": "사설",
-     "src": "동아일보",
-     "lean": "보수"
-    },
-    {
-     "title": "유해 콘텐츠 무방비 노출된 청소년들, 디지털 시민성 교육 서둘러야",
-     "link": "https://www.khan.co.kr/article/202612201852001/",
-     "pubDate": "2026-12-20T09:52:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    },
-    {
-     "title": "매매보다 더 뛴 수도권 전월세, 임대차 대책 서둘러야",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1292525.html",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
-     "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "비대면",
-    "진료"
-   ],
-   "both": true,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "38년 시범 사업만 하던 비대면 진료 시작… ‘흑역사’ 끝내야",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234923/2",
-     "pubDate": "2026-12-20T14:27:00.000Z",
-     "kind": "사설",
-     "src": "동아일보",
-     "lean": "보수"
-    },
-    {
-     "title": "초진 비대면 진료, 오진과 약물 오남용 막을 수 있나",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1292840.html",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
-     "lean": "진보"
-    }
-   ]
   }
  ],
  "outlets": [
@@ -113,6 +53,12 @@
    "lean": "보수",
    "home": "https://www.chosun.com/opinion/",
    "items": [
+    {
+     "title": "탄핵은 성장통? 결국 국민들을 가르치겠다는 것",
+     "link": "https://www.chosun.com/opinion/editorial/2026/12/21/RRM6OLDETBDO7CBHOE57PXPE6I/",
+     "pubDate": "2026-12-20T15:20:00.000Z",
+     "kind": "사설"
+    },
     {
      "title": "리더십 손상된 한미 정상, 동맹을 실험 대상 삼으면 안 된다",
      "link": "https://www.chosun.com/opinion/editorial/2026/12/21/INE34G3WFJDGBFQILPRKV5WSLE/",
@@ -192,100 +138,136 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [],
-   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
+   "items": [
+    {
+     "title": "들끓는 민심에 “성장통”이라는 김민석 대표의 억지와 오만",
+     "link": "https://www.joongang.co.kr/article/25489259",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "안보 합의 없이 트럼프 청구서만 받아든 한·미 정상회담",
+     "link": "https://www.joongang.co.kr/article/25489256",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "한국은행 지방 이전, 충분한 숙의 없이 강행할 일인가",
+     "link": "https://www.joongang.co.kr/article/25489254",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "헌정 훼손에 민심 폭발…국정 기조 전환 결단해야",
+     "link": "https://www.joongang.co.kr/article/25488950",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "법관들의 항의 사직…사법부 혼란 빠뜨린 책임 누가 지나",
+     "link": "https://www.joongang.co.kr/article/25488677",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "미래대응기금 19.6조 주식에…정부가 ‘빚투’하는 격",
+     "link": "https://www.joongang.co.kr/article/25488676",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "[한 컷] 미끄럼 권장 구역",
+     "link": "https://www.joongang.co.kr/article/25489221",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "무너지는 ‘언덕 위의 도시’",
+     "link": "https://www.joongang.co.kr/article/25489251",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "산으로 가는 미래기금",
+     "link": "https://www.joongang.co.kr/article/25489248",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "‘고려대 학생총회’ 한 걸음만 더",
+     "link": "https://www.joongang.co.kr/article/25489247",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "공급 충격·AI 투자가 불러온 인플레에 중앙은행 긴축 도미노",
+     "link": "https://www.joongang.co.kr/article/25489245",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "가짜가 운전대 잡을 수 없는 시스템 만들어야",
+     "link": "https://www.joongang.co.kr/article/25489243",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "인공지능과 스핑크스의 수수께끼",
+     "link": "https://www.joongang.co.kr/article/25489240",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "보스는 자신이 보스라고 주장할 필요가 없다",
+     "link": "https://www.joongang.co.kr/article/25489237",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "더는 묻지 말라는 국민연금",
+     "link": "https://www.joongang.co.kr/article/25489236",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "2012년 마야력 종말론",
+     "link": "https://www.joongang.co.kr/article/25489235",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "통화가치는 상대적 국력을 따른다",
+     "link": "https://www.joongang.co.kr/article/25489234",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "40년 저물가의 역설",
+     "link": "https://www.joongang.co.kr/article/25489227",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
+     "link": "https://www.joongang.co.kr/article/25400758",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
+     "link": "https://www.joongang.co.kr/article/25394046",
+     "pubDate": null,
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "donga",
    "name": "동아일보",
    "lean": "보수",
    "home": "https://www.donga.com/news/Opinion",
-   "items": [
-    {
-     "title": "“주한미군 철수할 수도”… 거래적 ‘동맹 청구서’ 어디까지",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234919/2",
-     "pubDate": "2026-12-20T14:30:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "38년 시범 사업만 하던 비대면 진료 시작… ‘흑역사’ 끝내야",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234923/2",
-     "pubDate": "2026-12-20T14:27:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "토허제 6개월 연장… 전월세 안정 위한 출구전략 짤 때",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234921/2",
-     "pubDate": "2026-12-20T14:24:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "[김승련 칼럼]386 정치의 종언? 야당하기에 달렸다",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135235054/2",
-     "pubDate": "2026-12-20T14:21:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[횡설수설/김준일]英 685년 역사 ‘귀족원’ 폐지되나",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135235052/2",
-     "pubDate": "2026-12-20T14:18:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[특파원 칼럼/황인찬]日 오사카 엑스포 ‘한국관’의 부활",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234926/2",
-     "pubDate": "2026-12-20T14:12:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[광화문에서/조권형]청년 보수화 탓하는 與, 미래세대와 괴리 자성해야",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135235056/2",
-     "pubDate": "2026-12-20T14:09:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[고양이 눈]이중 안전장치",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135235050/2",
-     "pubDate": "2026-12-20T14:06:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[독자위원회]복지 담론 추상성 깬 ‘내일에서 밀려난 청년들’ 시리즈 인상적",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234913/2",
-     "pubDate": "2026-12-20T14:03:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "최고의 처방[내가 만난 명문장/이웅혁]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234916/2",
-     "pubDate": "2026-12-20T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "세상은 영웅의 무대가 아니다… 자신과 화해하는 삶의 고귀함[김영민의 본다는 것은]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234773/2",
-     "pubDate": "2026-12-20T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "AI가 부른 노래, 보통 사람들의 마음에 닿다[2030세상/박찬용]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234775/2",
-     "pubDate": "2026-12-20T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "젊은 대장암의 경고, ‘배고픈 장’을 위한 식이섬유[정세연의 음식처방]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234779/2",
-     "pubDate": "2026-12-20T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "퇴직 후 달라진 한 해를 돌아보는 기준[정경아의 퇴직생활백서]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234781/2",
-     "pubDate": "2026-12-20T14:00:00.000Z",
-     "kind": "칼럼"
-    }
-   ]
+   "items": [],
+   "error": "https://rss.donga.com/editorials.xml… The operation was aborted due to timeout"
   },
   {
    "id": "hankook",
@@ -293,12 +275,6 @@
    "lean": "중도",
    "home": "https://www.hankookilbo.com/News/Opinion",
    "items": [
-    {
-     "title": "'조국의 고동'과 고려대",
-     "link": "https://www.hankookilbo.com/news/article/A2026122015490000824",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
     {
      "title": "무역적자에 주한미군 묶은 트럼프… 통상·안보 분리돼야",
      "link": "https://www.hankookilbo.com/news/article/A2026122015240001534",
@@ -314,6 +290,12 @@
     {
      "title": "조작기소 특검 출범… 정치 편향 논란 스스로 극복하길",
      "link": "https://www.hankookilbo.com/news/article/A2026122014040004655",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "'조국의 고동'과 고려대",
+     "link": "https://www.hankookilbo.com/news/article/A2026122015490000824",
      "pubDate": null,
      "kind": "칼럼"
     }
