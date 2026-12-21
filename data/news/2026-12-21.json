@@ -1,9 +1,9 @@
 {
  "date": "2026-12-21",
- "generatedAt": "2026-12-21T11:19:18.120Z",
+ "generatedAt": "2026-12-21T13:20:12.576Z",
  "core": [
   {
-   "title": "12월 1∼20일 수출 789억달러, 83.5% 증가 … 일평균 95.4%↑",
+   "title": "12월 1∼20일 수출 789억달러, 83.5% 증가",
    "link": "https://www.mk.co.kr/news/economy/12238953",
    "src": "매일경제",
    "pubDate": "2026-12-21T00:08:07.000Z",
@@ -90,39 +90,6 @@
     }
    ],
    "_size": 4
-  },
-  {
-   "title": "아리바이오, 중국 푸싱제약과 47억달러 글로벌 판권 계약",
-   "link": "https://www.yna.co.kr/view/AKR20261221156000017?section=economy/all",
-   "src": "연합뉴스",
-   "pubDate": "2026-12-21T09:30:21.000Z",
-   "papers": [
-    "조선일보",
-    "서울경제",
-    "연합뉴스"
-   ],
-   "n": 3,
-   "top": true,
-   "excl": false,
-   "score": 10.5,
-   "why": [
-    "3개 신문",
-    "메인 1",
-    "거시"
-   ],
-   "more": [
-    {
-     "src": "조선일보",
-     "title": "아리바이오, 中 푸싱제약과 47억달러 규모 치매 신약 판권 본계약",
-     "link": "https://www.chosun.com/economy/science/2026/12/21/MUZDOYJVMVRTIZJYMI2DSMJQGM/"
-    },
-    {
-     "src": "서울경제",
-     "title": "아리바이오, 치매약 판권 본계약…푸싱제약 옵션 행사",
-     "link": "https://www.sedaily.com/article/20129453"
-    }
-   ],
-   "_size": 3
   },
   {
    "title": "코오롱, 이규호 회장 선임…오너 4세 경영 체제 본격화",
@@ -221,6 +188,38 @@
      "src": "한국경제",
      "title": "기업 60% \"회사채 발행 어려워졌다\"",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yU1V4U2tnS1V3Qm5tN1p0aU9fdUxlSkREZ3lsZk90b2N6U1F0aHpGYlFzZzZuZlVoaXNacG94UkFjSEtLUk56OEdEdnpaTHVSekU0TEJuMzV4dw?oc=5"
+    }
+   ],
+   "_size": 3
+  },
+  {
+   "title": "아리바이오, 中 푸싱제약과 47억달러 규모 치매 신약 판권 본계약",
+   "link": "https://www.chosun.com/economy/science/2026/12/21/MUZDOYJVMVRTIZJYMI2DSMJQGM/",
+   "src": "조선일보",
+   "pubDate": "2026-12-21T08:52:01.000Z",
+   "papers": [
+    "조선일보",
+    "서울경제",
+    "연합뉴스"
+   ],
+   "n": 3,
+   "top": false,
+   "excl": false,
+   "score": 8.5,
+   "why": [
+    "3개 신문",
+    "거시"
+   ],
+   "more": [
+    {
+     "src": "서울경제",
+     "title": "아리바이오, 치매약 판권 본계약…푸싱제약 옵션 행사",
+     "link": "https://www.sedaily.com/article/20129453"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "아리바이오, 중국 푸싱제약과 47억달러 글로벌 판권 계약",
+     "link": "https://www.yna.co.kr/view/AKR20261221156000017"
     }
    ],
    "_size": 3
@@ -623,14 +622,14 @@
      "link": "https://www.joongang.co.kr/article/25489198",
      "pubDate": "2026-12-20T12:52:32.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "연금의 기술 2",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBQ0VWdjBQSjF5N2VmbjlueVlmTFFibVJsQUFVWGdSTmRSLWR4THJ4Ql9fa3NPUFk3UTY4MEJDRS03U0puMkJ4Y3laSQ?oc=5",
      "pubDate": "2026-12-20T12:17:07.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "김민석 “반도체 초과세수 활용, 국민소득 높일 특단 대책 필요”",
@@ -814,6 +813,13 @@
    "via": "rss",
    "items": [
     {
+     "title": "“하루에 순이익 548억씩 냈습니다”…4대금융 20조 벌어들인 돈줄 어디",
+     "link": "https://www.mk.co.kr/news/economy/12239714",
+     "pubDate": "2026-12-21T11:57:11.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
      "title": "삼전닉스 보유 한국이 경제성과 2위…1위는 짐작도 못한 ‘이 나라’",
      "link": "https://www.mk.co.kr/news/world/12239667",
      "pubDate": "2026-12-21T11:01:44.000Z",
@@ -853,7 +859,7 @@
      "link": "https://www.mk.co.kr/news/economy/12239572",
      "pubDate": "2026-12-21T08:42:45.000Z",
      "n": 1,
-     "score": 0
+     "score": 2.8
     },
     {
      "title": "정체된 월급에 이자·월세 급증 … 실질소득 0.9% 뒷걸음질",
@@ -884,15 +890,15 @@
      "score": 1.5
     },
     {
-     "title": "기업대출 늘어…4대금융 올 순익 20조 시대",
-     "link": "https://www.mk.co.kr/news/economy/12239552",
+     "title": "수은 공급망기금 10조 돌파 … SMR·해상풍력사업에 지원",
+     "link": "https://www.mk.co.kr/news/economy/12239553",
      "pubDate": "2026-12-21T08:39:00.000Z",
      "n": 1,
      "score": 0
     },
     {
-     "title": "수은 공급망기금 10조 돌파 … SMR·해상풍력사업에 지원",
-     "link": "https://www.mk.co.kr/news/economy/12239553",
+     "title": "기업대출 늘어…4대금융 올 순익 20조 시대",
+     "link": "https://www.mk.co.kr/news/economy/12239552",
      "pubDate": "2026-12-21T08:39:00.000Z",
      "n": 1,
      "score": 0
@@ -1007,7 +1013,7 @@
      "link": "https://www.mk.co.kr/news/economy/12239173",
      "pubDate": "2026-12-21T05:00:00.000Z",
      "n": 1,
-     "score": 3.5
+     "score": 1.5
     },
     {
      "title": "대전에 ‘포용금융 복합 거점’…대전·충남 서민에 100억대출, 연10% 청년적금도",
@@ -1334,30 +1340,30 @@
    ],
    "tops": [
     {
-     "title": "“이번 달 월급도 못받았습니다”…홈플러스 직원들, 임금 체불 4개월째",
+     "title": "\"반도체 호황은 남얘기죠\" … 부실징후 기업 40% 늘었다",
+     "link": "https://www.mk.co.kr/news/economy/12239572",
+     "pubDate": "2026-12-21T08:42:45.000Z",
+     "n": 1,
+     "score": 2.8
+    },
+    {
+     "title": "“이번 달 월급도 못받았습니다” … 홈플러스 직원들, 임금 체불 4개월째",
      "link": "https://www.mk.co.kr/news/business/12239285",
      "pubDate": "2026-12-21T06:31:14.000Z",
      "n": 2,
      "score": 5
     },
     {
-     "title": "12월 1∼20일 수출 789억달러, 83.5% 증가 … 일평균 95.4%↑",
+     "title": "12월 1∼20일 수출 789억달러, 83.5% 증가",
      "link": "https://www.mk.co.kr/news/economy/12238953",
      "pubDate": "2026-12-21T00:08:07.000Z",
      "n": 5,
      "score": 16.5
-    },
-    {
-     "title": "자녀에 매번 아쉬운 소리 하느니…주택연금으로 월263만원씩 받는다",
-     "link": "https://www.mk.co.kr/news/economy/12239173",
-     "pubDate": "2026-12-21T05:00:00.000Z",
-     "n": 1,
-     "score": 3.5
     }
    ],
    "topsFrom": "page",
    "added": 44,
-   "kept": 33
+   "kept": 34
   },
   {
    "id": "chosun",
@@ -1373,7 +1379,7 @@
      "score": 0
     },
     {
-     "title": "김민석·친청계 전면전으로…“당 기강 바로 잡겠다” vs “민주당에 민주주의 없다”",
+     "title": "최민희 징계에 계파 전면전…친청 “민주당에 민주 없다” vs 金 “기강 바로잡겠다”",
      "link": "https://www.chosun.com/economy/economy_general/2026/12/21/MVQTMZBUGM3TOZRVMQYGCZBXGM/",
      "pubDate": "2026-12-21T10:21:09.000Z",
      "n": 1,
@@ -1454,7 +1460,7 @@
      "link": "https://www.chosun.com/economy/science/2026/12/21/MUZDOYJVMVRTIZJYMI2DSMJQGM/",
      "pubDate": "2026-12-21T08:52:01.000Z",
      "n": 3,
-     "score": 10.5
+     "score": 8.5
     },
     {
      "title": "레드햇 “양자컴퓨터 등장 기다리다 늦는다… 지금부터 양자내성암호 전환해야”",
@@ -1643,7 +1649,7 @@
      "link": "https://www.chosun.com/economy/auto/2026/12/21/YXCYSUXCNJD3JICNYVPMYZ3AKA/",
      "pubDate": "2026-12-21T07:02:53.000Z",
      "n": 1,
-     "score": 2
+     "score": -3
     },
     {
      "title": "[정책 인사이트] ‘쉬었음 청년’ 4년 만에 줄어든다는 정부… “취업 낙관 힘들어”",
@@ -1972,7 +1978,7 @@
      "link": "https://www.chosun.com/economy/stock-finance/2026/12/21/PFJIZTL2RRF57PMDIKZQWZM2AA/",
      "pubDate": "2026-12-21T04:00:00.000Z",
      "n": 1,
-     "score": 0
+     "score": 2
     },
     {
      "title": "53주년 맞은 상장회사협의회, 새로운 CI 공개…“회원사와 함께 성장”",
@@ -1991,13 +1997,6 @@
    ],
    "tops": [
     {
-     "title": "현대차 국내 첫 '수소 광역버스', 한 번 충전에 1130㎞ 간다",
-     "link": "https://www.chosun.com/economy/auto/2026/12/21/YXCYSUXCNJD3JICNYVPMYZ3AKA/",
-     "pubDate": "2026-12-21T06:55:40.220Z",
-     "n": 1,
-     "score": 2
-    },
-    {
      "title": "'집 팔아 ETF' 금감원장 \"10억까지 찍었는데…\"",
      "link": "https://www.chosun.com/economy/stock-finance/2026/12/21/NNS2FAC7VBC4VMGPIRSV3TWUPA/",
      "pubDate": "2026-12-21T06:27:36.327Z",
@@ -2010,6 +2009,13 @@
      "pubDate": "2026-12-20T10:08:45.034Z",
      "n": 1,
      "score": 0.5
+    },
+    {
+     "title": "그래프 보니 삼전닉스의 데자뷔 마이크론, 바닥 탈출? 추가 하락?",
+     "link": "https://www.chosun.com/economy/stock-finance/2026/12/21/PFJIZTL2RRF57PMDIKZQWZM2AA/",
+     "pubDate": "2026-12-21T00:58:32.243Z",
+     "n": 1,
+     "score": 2
     }
    ],
    "topsFrom": "page",
@@ -2022,6 +2028,13 @@
    "home": "https://www.donga.com/news/Economy",
    "via": "rss",
    "items": [
+    {
+     "title": "서장훈, 양재 이어 홍대 빌딩도 매각 추진…2채 매도 희망가 650억",
+     "link": "https://www.donga.com/news/Economy/article/all/20261221/135242610/1",
+     "pubDate": "2026-12-21T12:17:14.000Z",
+     "n": 1,
+     "score": 0
+    },
     {
      "title": "청년 재무상담부터 채무조정 안내까지…서민금융진흥원, AI 서비스 개시",
      "link": "https://www.donga.com/news/It/article/all/20261221/135239079/2",
@@ -2630,13 +2643,6 @@
      "pubDate": "2026-12-20T23:16:08.000Z",
      "n": 2,
      "score": 3
-    },
-    {
-     "title": "李 집권 3년 차 3대 복병, 증시‧부동산‧호남 반도체",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96aXhHYVFHVmFaTG5HYlZIRlNQYXYyeE1jTmE1VlJ5TGVFR0xDdHluRUVFWF8yVXJ0Q2dONE53Y2ptazZrcDBuTHMzdVF4cGQ0R01WTm1lT2g1QQ?oc=5",
-     "pubDate": "2026-12-20T22:00:01.000Z",
-     "n": 1,
-     "score": 1.5
     }
    ],
    "tops": [
@@ -2729,7 +2735,7 @@
      "score": 3
     },
     {
-     "title": "'서울 갔으면 인생 달라졌겠죠'…지방 남았더니 '8년째 소득 0'",
+     "title": "서울 올라갔으면 인생 달라졌을까…8년째 '소득 0원' 눈물",
      "link": "https://www.hankyung.com/article/2026122136371",
      "pubDate": "2026-12-21T08:54:04.000Z",
      "n": 1,
@@ -3062,14 +3068,14 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qUGZqVE1RR01pbTBsZ0ZNeERfdGpIODhIZS1Na00xRlB4bDBhV2xmSFFOdmgtLVJPT3h5Nk55SzgxTE9nTDV5QkhoOTVjYU92RF9jS1FjMUVWdw?oc=5",
      "pubDate": "2026-12-20T12:00:03.000Z",
      "n": 1,
-     "score": 0.8
+     "score": -0.7
     },
     {
      "title": "서울 여성 커트비 2만4500원…5년 새 35% 올랐다 [프라이스&]",
      "link": "https://www.hankyung.com/article/202612201437i",
      "pubDate": "2026-12-20T11:55:22.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "'7% 빠졌다고? 지금 사야지'…개미들 1136억 쓸어담은 종목 [한경우의 돈 되는 데이터]",
@@ -3306,8 +3312,8 @@
     }
    ],
    "topsFrom": "page",
-   "added": 25,
-   "kept": 65
+   "added": 24,
+   "kept": 66
   },
   {
    "id": "sedaily",
@@ -3320,7 +3326,7 @@
      "link": "https://www.sedaily.com/article/20129453",
      "pubDate": "2026-12-21T10:19:27.000Z",
      "n": 3,
-     "score": 10.5
+     "score": 8.5
     },
     {
      "title": "‘디지털 금’이라더니…비트코인 5년 실질 수익률 마이너스",
@@ -3970,8 +3976,8 @@
     }
    ],
    "topsFrom": "page",
-   "added": 46,
-   "kept": 44
+   "added": 45,
+   "kept": 45
   },
   {
    "id": "yna",
@@ -3980,11 +3986,32 @@
    "via": "rss",
    "items": [
     {
+     "title": "아리바이오, 중국 푸싱제약과 47억달러 글로벌 판권 계약",
+     "link": "https://www.yna.co.kr/view/AKR20261221156000017",
+     "pubDate": "2026-12-21T09:30:21.000Z",
+     "n": 3,
+     "score": 8.5
+    },
+    {
+     "title": "창원상의 정영식 회장 취임…\"제조업 부활로 지역경제 재도약\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221066300052",
+     "pubDate": "2026-12-21T09:00:01.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
      "link": "https://www.yna.co.kr/view/AKR20261221147700011",
      "pubDate": "2026-12-21T09:00:00.000Z",
      "n": 1,
      "score": 0
+    },
+    {
+     "title": "대구참여연대 \"한은 지방 이전 반대, 자체 연구 결과마저 부정\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221140600053",
+     "pubDate": "2026-12-21T08:42:27.000Z",
+     "n": 1,
+     "score": 2.5
     },
     {
      "title": "정부, 유무상 연계 원조 후보 24개 선정…참여기업 고충 청취",
@@ -4552,48 +4579,34 @@
      "pubDate": "2026-12-21T02:41:28.000Z",
      "n": 1,
      "score": 0
-    },
-    {
-     "title": "DL이앤씨 노조, 청와대에 사내갑질 개입 촉구 탄원서 제출",
-     "link": "https://www.yna.co.kr/view/AKR20261221071600003",
-     "pubDate": "2026-12-21T02:33:37.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "배경훈 \"2030년 피지컬AI 1강…외국산 플랫폼 국산화 서둘러야\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261221029051017",
-     "pubDate": "2026-12-21T02:26:27.000Z",
-     "n": 1,
-     "score": 0.8
     }
    ],
    "tops": [
     {
-     "title": "아리바이오, 중국 푸싱제약과 47억달러 글로벌 판권 계약",
-     "link": "https://www.yna.co.kr/view/AKR20261221156000017?section=economy/all",
-     "pubDate": "2026-12-21T09:30:21.000Z",
-     "n": 3,
-     "score": 10.5
-    },
-    {
-     "title": "창원상의 정영식 회장 취임…\"제조업 부활로 지역경제 재도약\"",
-     "link": "https://www.yna.co.kr/view/AKR20261221066300052?section=economy/all",
-     "pubDate": "2026-12-21T09:00:01.000Z",
+     "title": "비트맥스 \"앱튼 주식 317억원어치 취득…지분율 75%\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221161300008?section=economy/all",
+     "pubDate": "2026-12-21T11:31:41.000Z",
      "n": 1,
      "score": 2
     },
     {
-     "title": "대구참여연대 \"한은 지방 이전 반대, 자체 연구 결과마저 부정\"",
-     "link": "https://www.yna.co.kr/view/AKR20261221140600053?section=economy/all",
-     "pubDate": "2026-12-21T08:42:27.000Z",
+     "title": "비트맥스, 460억원 제3자배정 유상증자",
+     "link": "https://www.yna.co.kr/view/AKR20261221160700008?section=economy/all",
+     "pubDate": "2026-12-21T11:31:27.000Z",
      "n": 1,
-     "score": 4.5
+     "score": 2
+    },
+    {
+     "title": "앱튼, 117억원 유상증자…비트맥스㈜에 제3자배정",
+     "link": "https://www.yna.co.kr/view/AKR20261221160000008?section=economy/all",
+     "pubDate": "2026-12-21T11:30:49.000Z",
+     "n": 1,
+     "score": 2
     }
    ],
    "topsFrom": "page",
    "added": 50,
-   "kept": 39
+   "kept": 40
   }
  ]
 }
