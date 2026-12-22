@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generatedAt": "2026-12-22T10:15:21.004Z",
+ "generatedAt": "2026-12-22T12:16:20.146Z",
  "core": [
   {
    "title": "\"석유 최고가격제는 독 빨리 쓰고 빨리 빼야\"",
@@ -9,16 +9,17 @@
    "pubDate": "2026-12-22T07:02:25.676Z",
    "papers": [
     "중앙일보",
+    "매일경제",
     "조선일보",
     "한국경제",
     "서울경제"
    ],
-   "n": 4,
+   "n": 5,
    "top": true,
    "excl": false,
-   "score": 11,
+   "score": 14,
    "why": [
-    "4개 신문",
+    "5개 신문",
     "메인 1"
    ],
    "more": [
@@ -26,6 +27,11 @@
      "src": "중앙일보",
      "title": "김정관 “최고가격제 종료 타이밍 오고 있다…휘발유·경유 차별화 필요”",
      "link": "https://www.joongang.co.kr/article/25489860"
+    },
+    {
+     "src": "매일경제",
+     "title": "\"석유 최고가격 할수만 있다면 빨리 종료할 것\"",
+     "link": "https://www.mk.co.kr/news/economy/12240680"
     },
     {
      "src": "한국경제",
@@ -38,7 +44,7 @@
      "link": "https://www.sedaily.com/article/20129580"
     }
    ],
-   "_size": 4
+   "_size": 5
   },
   {
    "title": "내년 3.9% 성장 전망에도 민생은 ‘냉골’…50조원 투입한다",
@@ -74,6 +80,44 @@
      "src": "서울경제",
      "title": "내년 3.9% 성장 전망 일자리·금융·주거에 50조 투입",
      "link": "https://www.sedaily.com/article/20129607"
+    }
+   ],
+   "_size": 4
+  },
+  {
+   "title": "공정위, 다우·CJ컨소시엄의 중앙일보 인수 최종 승인",
+   "link": "https://www.chosun.com/economy/economy_general/2026/12/22/2A6NNK5FJVHOVKI5SEOLGD4TVI/",
+   "src": "조선일보",
+   "pubDate": "2026-12-22T07:21:46.000Z",
+   "papers": [
+    "조선일보",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 3,
+   "top": false,
+   "excl": true,
+   "score": 10,
+   "why": [
+    "3개 신문",
+    "단독",
+    "시장·정책"
+   ],
+   "more": [
+    {
+     "src": "조선일보",
+     "title": "[단독] 다우키움·CJ 중앙일보 인수, 공정위 문턱 넘었다… 연내 워크아웃 졸업 확실시",
+     "link": "https://www.chosun.com/economy/stock-finance/2026/12/22/MUYTEMTBGU3TKYRUHAZGCZBXMY/"
+    },
+    {
+     "src": "동아일보",
+     "title": "공정위, 다우-CJ 컨소시엄의 중앙일보 인수 승인",
+     "link": "https://www.donga.com/news/Economy/article/all/20261222/135248185/1"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "공정위, 다우·CJ컨소시엄의 중앙일보 인수 승인",
+     "link": "https://www.yna.co.kr/view/AKR20261222147200002"
     }
    ],
    "_size": 4
@@ -163,7 +207,7 @@
    "more": [
     {
      "src": "매일경제",
-     "title": "세금까지 밑장 빼네 … 도박업자 705억 체납",
+     "title": "세금까지 밑장 빼네…도박업자 705억 체납",
      "link": "https://www.mk.co.kr/news/economy/12240581"
     },
     {
@@ -210,38 +254,6 @@
     }
    ],
    "_size": 4
-  },
-  {
-   "title": "공정위, 다우·CJ컨소시엄의 중앙일보 인수 최종 승인",
-   "link": "https://www.chosun.com/economy/economy_general/2026/12/22/2A6NNK5FJVHOVKI5SEOLGD4TVI/",
-   "src": "조선일보",
-   "pubDate": "2026-12-22T07:21:46.000Z",
-   "papers": [
-    "조선일보",
-    "연합뉴스"
-   ],
-   "n": 2,
-   "top": false,
-   "excl": true,
-   "score": 7,
-   "why": [
-    "2개 신문",
-    "단독",
-    "시장·정책"
-   ],
-   "more": [
-    {
-     "src": "조선일보",
-     "title": "[단독] 다우키움·CJ 중앙일보 인수, 공정위 문턱 넘었다… 연내 워크아웃 졸업 확실시",
-     "link": "https://www.chosun.com/economy/stock-finance/2026/12/22/MUYTEMTBGU3TKYRUHAZGCZBXMY/"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "공정위, 다우·CJ컨소시엄의 중앙일보 인수 승인",
-     "link": "https://www.yna.co.kr/view/AKR20261222147200002"
-    }
-   ],
-   "_size": 3
   },
   {
    "title": "월소득 1000만원 맞벌이 부부도 공공임대 입주할수 있다",
@@ -355,7 +367,7 @@
      "link": "https://www.joongang.co.kr/article/25489899",
      "pubDate": "2026-12-22T08:00:00.000Z",
      "n": 1,
-     "score": 0.8
+     "score": 2.8
     },
     {
      "title": "내년 발주량 꺾이고 中 추격까지…해양방산서 돌파구 찾는 K조선",
@@ -403,8 +415,8 @@
      "title": "김정관 “최고가격제 종료 타이밍 오고 있다…휘발유·경유 차별화 필요”",
      "link": "https://www.joongang.co.kr/article/25489860",
      "pubDate": "2026-12-22T06:46:25.000Z",
-     "n": 4,
-     "score": 11
+     "n": 5,
+     "score": 14
     },
     {
      "title": "메모리 100% vs 가전 12.5%……삼성 하반기 성과급 8배 격차",
@@ -432,7 +444,7 @@
      "link": "https://www.joongang.co.kr/article/25489808",
      "pubDate": "2026-12-22T04:38:11.000Z",
      "n": 1,
-     "score": 3.5
+     "score": 1.5
     },
     {
      "title": "튀르키예도 ‘메이드 인 유럽’서 빠지나…현대차 첫 해외공장 비상",
@@ -801,13 +813,6 @@
    ],
    "tops": [
     {
-     "title": "반도체 없는데 ‘증시 상승률 1위’…놀라운 성적 찍은 이 나라",
-     "link": "https://www.joongang.co.kr/article/25489808",
-     "pubDate": "2026-12-22T04:38:11.000Z",
-     "n": 1,
-     "score": 3.5
-    },
-    {
      "title": "개미는 안샀고, 상위 1% 쟁였다…폭락장에도 189% 번 종목",
      "link": "https://www.joongang.co.kr/article/25489929",
      "pubDate": "2026-12-22T10:01:07.000Z",
@@ -820,6 +825,13 @@
      "pubDate": "2026-12-22T08:03:47.000Z",
      "n": 2,
      "score": 5.8
+    },
+    {
+     "title": "엔진 켜진 줄도 몰랐다…1000㎞ 달리는 ’기름넣는 전기차’ 뷰익 E7 타보니",
+     "link": "https://www.joongang.co.kr/article/25489899",
+     "pubDate": "2026-12-22T08:00:00.000Z",
+     "n": 1,
+     "score": 2.8
     }
    ],
    "topsFrom": "page",
@@ -832,6 +844,13 @@
    "home": "https://www.mk.co.kr/news/economy/",
    "via": "rss",
    "items": [
+    {
+     "title": "\"석유 최고가격 할수만 있다면 빨리 종료할 것\"",
+     "link": "https://www.mk.co.kr/news/economy/12240680",
+     "pubDate": "2026-12-22T10:31:38.000Z",
+     "n": 5,
+     "score": 14
+    },
     {
      "title": "반도체로 번 돈, 50조 풀어 양극화 해소",
      "link": "https://www.mk.co.kr/news/economy/12240627",
@@ -854,11 +873,11 @@
      "score": 0
     },
     {
-     "title": "5년마다 전국민 역량개발비 … AI·금융교육까지 폭넓게 지원",
+     "title": "노인 일자리 130만개까지 늘린다…활동비 인상도 검토",
      "link": "https://www.mk.co.kr/news/economy/12240597",
      "pubDate": "2026-12-22T08:42:27.000Z",
-     "n": 1,
-     "score": 0.8
+     "n": 2,
+     "score": 5
     },
     {
      "title": "'주거 사다리' 공공임대 … 연소득 1억 부부도 입주 기회",
@@ -875,7 +894,7 @@
      "score": 0
     },
     {
-     "title": "세금까지 밑장 빼네 … 도박업자 705억 체납",
+     "title": "세금까지 밑장 빼네…도박업자 705억 체납",
      "link": "https://www.mk.co.kr/news/economy/12240581",
      "pubDate": "2026-12-22T08:39:16.000Z",
      "n": 3,
@@ -889,18 +908,18 @@
      "score": 0
     },
     {
-     "title": "금융 리더 한자리에 …\"생산적 금융으로 책임 다할것\"",
-     "link": "https://www.mk.co.kr/news/economy/12240579",
-     "pubDate": "2026-12-22T08:39:15.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
      "title": "\"AI비서로 금융 혁신\"",
      "link": "https://www.mk.co.kr/news/economy/12240580",
      "pubDate": "2026-12-22T08:39:15.000Z",
      "n": 1,
      "score": 0.8
+    },
+    {
+     "title": "금융 리더 한자리에 …\"생산적 금융으로 책임 다할것\"",
+     "link": "https://www.mk.co.kr/news/economy/12240579",
+     "pubDate": "2026-12-22T08:39:15.000Z",
+     "n": 1,
+     "score": 0
     },
     {
      "title": "산업용 전기료 깎는 대신…가정용 조정하나",
@@ -924,10 +943,10 @@
      "score": 0
     },
     {
-     "title": "로또 1등도 은행 안 가고 돈 받는다",
+     "title": "인터넷 로또 1등 당첨금도 온라인서 수령",
      "link": "https://www.mk.co.kr/news/economy/12240547",
      "pubDate": "2026-12-22T08:25:10.000Z",
-     "n": 1,
+     "n": 2,
      "score": 0
     },
     {
@@ -1145,14 +1164,14 @@
      "link": "https://www.mk.co.kr/news/economy/12239714",
      "pubDate": "2026-12-21T11:57:11.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "삼전닉스 보유 한국이 경제성과 2위…1위는 짐작도 못한 ‘이 나라’",
      "link": "https://www.mk.co.kr/news/world/12239667",
      "pubDate": "2026-12-21T11:01:44.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "‘민주적 정당’이라는 믿음의 동굴을 나오며 [논설실 Pick]",
@@ -1460,7 +1479,7 @@
    ],
    "topsFrom": "page",
    "added": 47,
-   "kept": 40
+   "kept": 41
   },
   {
    "id": "chosun",
@@ -1483,7 +1502,7 @@
      "score": 0
     },
     {
-     "title": "인터넷으로 산 로또 고액 당첨금, 은행 계좌로 받는다, 파워볼·스피드키노 등 7종 내년 폐지",
+     "title": "인터넷으로 산 로또 고액 당첨금, 은행 계좌로 받는다",
      "link": "https://www.chosun.com/economy/economy_general/2026/12/22/XPAJMOFMMVDE3LHHAIEVYQHIP4/",
      "pubDate": "2026-12-22T09:24:40.000Z",
      "n": 1,
@@ -1759,8 +1778,8 @@
      "title": "“석유 최고가격제는 毒, 빨리 쓰고 빨리 빼야”… 전문가들, 에너지 정책 정치화 경고",
      "link": "https://www.chosun.com/economy/industry-company/2026/12/22/7YQCQ4NO4NESTNBI2SP77ACK64/",
      "pubDate": "2026-12-22T07:03:26.000Z",
-     "n": 4,
-     "score": 11
+     "n": 5,
+     "score": 14
     },
     {
      "title": "정태영 현대카드 부회장, 현대카드 해킹 사고 공개 사과",
@@ -1836,8 +1855,8 @@
      "title": "[단독] 다우키움·CJ 중앙일보 인수, 공정위 문턱 넘었다… 연내 워크아웃 졸업 확실시",
      "link": "https://www.chosun.com/economy/stock-finance/2026/12/22/MUYTEMTBGU3TKYRUHAZGCZBXMY/",
      "pubDate": "2026-12-22T06:30:00.000Z",
-     "n": 2,
-     "score": 7
+     "n": 3,
+     "score": 10
     },
     {
      "title": "[비즈톡톡] 스페이스X, 우주·통신 기업서 AI 컴퓨팅 인프라 기업으로 재평가… JP모건 ‘500달러’ 목표주가의 근거",
@@ -2097,8 +2116,8 @@
      "title": "\"석유 최고가격제는 독 빨리 쓰고 빨리 빼야\"",
      "link": "https://www.chosun.com/economy/industry-company/2026/12/22/7YQCQ4NO4NESTNBI2SP77ACK64/",
      "pubDate": "2026-12-22T07:02:25.676Z",
-     "n": 4,
-     "score": 11
+     "n": 5,
+     "score": 14
     }
    ],
    "topsFrom": "page",
@@ -2111,6 +2130,13 @@
    "home": "https://www.donga.com/news/Economy",
    "via": "rss",
    "items": [
+    {
+     "title": "공정위, 다우-CJ 컨소시엄의 중앙일보 인수 승인",
+     "link": "https://www.donga.com/news/Economy/article/all/20261222/135248185/1",
+     "pubDate": "2026-12-22T11:18:00.000Z",
+     "n": 3,
+     "score": 10
+    },
     {
      "title": "국토부, 서울시 주장 정면 반박…“삼성역 지연 비용은 원인자 부담”",
      "link": "https://www.donga.com/news/Economy/article/all/20261222/135250511/1",
@@ -2535,8 +2561,8 @@
      "title": "정부, 전자복권 7종 폐지하고 ‘데일리볼’ 출시…로또 고액당첨금 온라인 수령",
      "link": "https://www.donga.com/news/Economy/article/all/20261222/135245667/1",
      "pubDate": "2026-12-22T03:13:21.000Z",
-     "n": 1,
-     "score": -3
+     "n": 2,
+     "score": 0
     },
     {
      "title": "청년 빚 줄었지만 집 있으면 1.76억…미보유자의 7.4배",
@@ -2719,13 +2745,6 @@
      "pubDate": "2026-12-22T00:49:53.000Z",
      "n": 1,
      "score": -1.5
-    },
-    {
-     "title": "‘바다의 반도체’가 된 K-김…동원F&B, 서경덕 교수와 김의 가치 알린다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135244476/1",
-     "pubDate": "2026-12-22T00:47:18.000Z",
-     "n": 1,
-     "score": 0.8
     }
    ],
    "tops": [
@@ -2779,8 +2798,8 @@
      "title": "김정관 \"석유 최고가격 가능한 빨리 종료\"",
      "link": "https://www.hankyung.com/article/2026122262241",
      "pubDate": "2026-12-22T09:14:22.000Z",
-     "n": 4,
-     "score": 11
+     "n": 5,
+     "score": 14
     },
     {
      "title": "'호남 팹' 전력·용수시설, 내년에 첫삽",
@@ -2807,8 +2826,8 @@
      "title": "노인일자리 130만개로 늘린다…청년구직수당은 월 65만원 지급",
      "link": "https://www.hankyung.com/article/2026122261801",
      "pubDate": "2026-12-22T09:04:03.000Z",
-     "n": 1,
-     "score": 2
+     "n": 2,
+     "score": 5
     },
     {
      "title": "애큐온캐피탈·은행, 에너지 약자 지원",
@@ -3025,7 +3044,7 @@
      "link": "https://www.hankyung.com/article/202612213623i",
      "pubDate": "2026-12-21T08:50:40.000Z",
      "n": 1,
-     "score": 0.8
+     "score": -0.7
     },
     {
      "title": "상장사협의회, 창립 53주년 기념 CI 새단장",
@@ -3362,8 +3381,8 @@
      "title": "노인일자리 130만개로 늘린다…청년구직수당은 월 65만원 지급",
      "link": "https://www.hankyung.com/article/2026122261801",
      "pubDate": "2026-12-22T09:04:03.000Z",
-     "n": 1,
-     "score": 2
+     "n": 2,
+     "score": 5
     },
     {
      "title": "반도체 업고 '4% 성장' 넘보지만…소비·건설투자 회복이 변수",
@@ -3779,8 +3798,8 @@
      "title": "김정관 “최고가격제 적절한 종료 시점 다가오는 중”",
      "link": "https://www.sedaily.com/article/20129580",
      "pubDate": "2026-12-22T01:12:00.000Z",
-     "n": 4,
-     "score": 11
+     "n": 5,
+     "score": 14
     },
     {
      "title": "iM증권, 연 5.0% 국고채 특판…주식 담보대출 연 4.5% 우대 행사",
@@ -3948,7 +3967,7 @@
      "link": "https://www.sedaily.com/article/20129453",
      "pubDate": "2026-12-21T10:19:27.000Z",
      "n": 1,
-     "score": -2.2
+     "score": -3.7
     },
     {
      "title": "‘디지털 금’이라더니…비트코인 5년 실질 수익률 마이너스",
@@ -4045,8 +4064,8 @@
     }
    ],
    "topsFrom": "page",
-   "added": 46,
-   "kept": 44
+   "added": 45,
+   "kept": 45
   },
   {
    "id": "yna",
@@ -4055,9 +4074,23 @@
    "via": "rss",
    "items": [
     {
+     "title": "고흥 육용오리 농장서 고병원성 AI 확진…이번 겨울 13번째",
+     "link": "https://www.yna.co.kr/view/AKR20261222176700030",
+     "pubDate": "2026-12-22T10:31:01.000Z",
+     "n": 1,
+     "score": 0.8
+    },
+    {
      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
      "link": "https://www.yna.co.kr/view/AKR20261222164700011",
      "pubDate": "2026-12-22T09:00:00.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "내년 공적채권 발행 확대 전망…정부 \"시기·물량 조율\"",
+     "link": "https://www.yna.co.kr/view/AKR20261222169100002",
+     "pubDate": "2026-12-22T08:50:03.000Z",
      "n": 1,
      "score": 0
     },
@@ -4142,8 +4175,8 @@
      "title": "공정위, 다우·CJ컨소시엄의 중앙일보 인수 승인",
      "link": "https://www.yna.co.kr/view/AKR20261222147200002",
      "pubDate": "2026-12-22T07:10:18.000Z",
-     "n": 2,
-     "score": 7
+     "n": 3,
+     "score": 10
     },
     {
      "title": "[경제스냅] IBK기업은행, '제28회 대한민국 브랜드대상' 산업통상부 장관상",
@@ -4613,16 +4646,16 @@
      "pubDate": "2026-12-22T02:28:52.000Z",
      "n": 2,
      "score": 3
-    },
-    {
-     "title": "李대통령, 공공부문 '364일 계약' 질타…\"아직도 그러고 있나\"",
-     "link": "https://www.yna.co.kr/view/AKR20261222087000001",
-     "pubDate": "2026-12-22T02:27:32.000Z",
-     "n": 1,
-     "score": 0
     }
    ],
    "tops": [
+    {
+     "title": "섹타나인, 개인정보 유출 확인…주민번호·카드번호 등 포함",
+     "link": "https://www.yna.co.kr/view/AKR20261222179000030?section=economy/all",
+     "pubDate": "2026-12-22T10:34:26.000Z",
+     "n": 1,
+     "score": 2
+    },
     {
      "title": "제논, 코스닥 신규 상장…24일 거래 개시",
      "link": "https://www.yna.co.kr/view/AKR20261222173700008?section=economy/all",
@@ -4636,13 +4669,6 @@
      "pubDate": "2026-12-22T08:59:36.000Z",
      "n": 1,
      "score": 4.5
-    },
-    {
-     "title": "내년 공적채권 발행 확대 전망…정부 \"시기·물량 조율\"",
-     "link": "https://www.yna.co.kr/view/AKR20261222169100002?section=economy/all",
-     "pubDate": "2026-12-22T08:50:03.000Z",
-     "n": 1,
-     "score": 2
     }
    ],
    "topsFrom": "page",
