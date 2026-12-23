@@ -1,95 +1,7 @@
 {
  "date": "2026-12-23",
- "generatedAt": "2026-12-23T09:29:11.215Z",
+ "generatedAt": "2026-12-23T10:01:24.044Z",
  "core": [
-  {
-   "title": "\"금리 0.75%P 오를땐 서울 집값 11% 뚝\"",
-   "link": "https://www.mk.co.kr/news/economy/12241478",
-   "src": "매일경제",
-   "pubDate": "2026-12-23T08:33:36.000Z",
-   "papers": [
-    "중앙일보",
-    "매일경제",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 4,
-   "top": true,
-   "excl": false,
-   "score": 13.5,
-   "why": [
-    "4개 신문",
-    "메인 1",
-    "거시"
-   ],
-   "more": [
-    {
-     "src": "중앙일보",
-     "title": "한은 “금리 0.75%p 올리면 서울 집값 11.3% 하락 효과”",
-     "link": "https://www.joongang.co.kr/article/25490165"
-    },
-    {
-     "src": "매일경제",
-     "title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
-     "link": "https://www.mk.co.kr/news/economy/12241099"
-    },
-    {
-     "src": "조선일보",
-     "title": "한은 “기준금리 0.75%포인트 올리면 2년 후 서울 아파트 가격 11%↓\"",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/5PUWSOAKJVD57OIPD3JJSYOAUM/"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"금리 세 번 인상, 서울 10억 아파트 1억 하락하는 효과\"",
-     "link": "https://www.hankyung.com/article/2026122388031"
-    }
-   ],
-   "_size": 5
-  },
-  {
-   "title": "엔비디아 신용등급 강등 젠슨 황 “비상경영팀 구성”",
-   "link": "https://www.sedaily.com/article/20130348",
-   "src": "서울경제",
-   "pubDate": "2026-12-23T07:36:16.000Z",
-   "papers": [
-    "중앙일보",
-    "동아일보",
-    "한국경제",
-    "서울경제"
-   ],
-   "n": 4,
-   "top": true,
-   "excl": false,
-   "score": 12.5,
-   "why": [
-    "4개 신문",
-    "메인 1",
-    "시장·정책"
-   ],
-   "more": [
-    {
-     "src": "중앙일보",
-     "title": "뉴욕증시, 반도체 통제법·엔비디아 강등에 하락…나스닥 1.1%↓",
-     "link": "https://www.joongang.co.kr/article/25490072"
-    },
-    {
-     "src": "동아일보",
-     "title": "엔비디아, 역대 최대 실적에도 신용등급 ‘AA-’로 강등…추가 하향 가능성도",
-     "link": "https://www.donga.com/news/Economy/article/all/20261223/135253185/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "美 반도체통제법에 엔비디아 신용등급 강등…나스닥 1.08%↓ [뉴욕증시 브리핑]",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xdE84ZEJXbUxrVzR3V2x1US1UWS1CaktQc2VxWHNZcHFDY3pZZFFBSnZ5ZlFIZjdfN0NWS2R1MzVaU0QzZmNtQmI2MGpsaG16elZqdGpfOV9NQQ?oc=5"
-    },
-    {
-     "src": "서울경제",
-     "title": "S&P, 엔비디아 신용등급 강등 “조사 결과 따라 더 내릴 수도”",
-     "link": "https://www.sedaily.com/article/20130000"
-    }
-   ],
-   "_size": 5
-  },
   {
    "title": "7600억 의약품 일감 몰아주기 공정위, 아주대병원 제재 착수",
    "link": "https://www.sedaily.com/article/20130335",
@@ -124,6 +36,44 @@
      "src": "연합뉴스",
      "title": "7천억대 의약품 거래 부당지원 혐의…대우학원 공정위 심판대에",
      "link": "https://www.yna.co.kr/view/AKR20261223089600002"
+    }
+   ],
+   "_size": 4
+  },
+  {
+   "title": "\"금리 0.75%P 오를땐 서울 집값 11% 뚝\"",
+   "link": "https://www.mk.co.kr/news/economy/12241478",
+   "src": "매일경제",
+   "pubDate": "2026-12-23T08:33:36.000Z",
+   "papers": [
+    "중앙일보",
+    "매일경제",
+    "한국경제"
+   ],
+   "n": 3,
+   "top": true,
+   "excl": false,
+   "score": 10.5,
+   "why": [
+    "3개 신문",
+    "메인 1",
+    "거시"
+   ],
+   "more": [
+    {
+     "src": "중앙일보",
+     "title": "한은 “금리 0.75%p 올리면 서울 집값 11.3% 하락 효과”",
+     "link": "https://www.joongang.co.kr/article/25490165"
+    },
+    {
+     "src": "매일경제",
+     "title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
+     "link": "https://www.mk.co.kr/news/economy/12241099"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"금리 세 번 인상, 서울 10억 아파트 1억 하락하는 효과\"",
+     "link": "https://www.hankyung.com/article/2026122388031"
     }
    ],
    "_size": 4
@@ -267,23 +217,55 @@
    "src": "한국경제",
    "pubDate": "2026-12-23T09:11:11.000Z",
    "papers": [
+    "동아일보",
     "한국경제",
+    "연합뉴스"
+   ],
+   "n": 3,
+   "top": false,
+   "excl": false,
+   "score": 6.8,
+   "why": [
+    "3개 신문",
+    "산업"
+   ],
+   "more": [
+    {
+     "src": "동아일보",
+     "title": "신한금융, ‘자본시장’ ‘정보보호’ 강화한다…KB증권-안랩 출신 파트장 선임",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135257997/1"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "신한금융, 자본시장·AI 보안 강화…전담 조직 신설",
+     "link": "https://www.yna.co.kr/view/AKR20261223157900002"
+    }
+   ],
+   "_size": 3
+  },
+  {
+   "title": "[속보] 농협금융 차기 회장에 이세훈 금감원 수석부원장 내정",
+   "link": "https://www.yna.co.kr/view/AKR20261223170500002?section=economy/all",
+   "src": "연합뉴스",
+   "pubDate": "2026-12-23T09:58:17.000Z",
+   "papers": [
+    "중앙일보",
     "연합뉴스"
    ],
    "n": 2,
    "top": true,
    "excl": false,
-   "score": 5.8,
+   "score": 6.5,
    "why": [
     "2개 신문",
     "메인 1",
-    "산업"
+    "시장·정책"
    ],
    "more": [
     {
-     "src": "연합뉴스",
-     "title": "신한금융, 자본시장·AI 보안 강화…전담 조직 신설",
-     "link": "https://www.yna.co.kr/view/AKR20261223157900002"
+     "src": "중앙일보",
+     "title": "[속보] 농협금융 차기 회장에 이세훈 금감원 수석부원장 내정",
+     "link": "https://www.joongang.co.kr/article/25490306"
     }
    ],
    "_size": 2
@@ -353,6 +335,13 @@
    "home": "https://www.joongang.co.kr/money",
    "via": "page",
    "items": [
+    {
+     "title": "[속보] 농협금융 차기 회장에 이세훈 금감원 수석부원장 내정",
+     "link": "https://www.joongang.co.kr/article/25490306",
+     "pubDate": "2026-12-23T09:59:36.000Z",
+     "n": 2,
+     "score": 6.5
+    },
     {
      "title": "이앤에스텍·미래이텍, ‘동결방지 제품’ 국제 FM 안전성 인증",
      "link": "https://www.joongang.co.kr/article/25490296",
@@ -448,8 +437,8 @@
      "title": "한은 “금리 0.75%p 올리면 서울 집값 11.3% 하락 효과”",
      "link": "https://www.joongang.co.kr/article/25490165",
      "pubDate": "2026-12-23T04:16:34.000Z",
-     "n": 4,
-     "score": 13.5
+     "n": 3,
+     "score": 10.5
     },
     {
      "title": "중고차도 ‘불황 소비’…1000만원대 車 인기, ‘카니발’ 최다거래",
@@ -504,8 +493,8 @@
      "title": "뉴욕증시, 반도체 통제법·엔비디아 강등에 하락…나스닥 1.1%↓",
      "link": "https://www.joongang.co.kr/article/25490072",
      "pubDate": "2026-12-22T22:38:25.000Z",
-     "n": 4,
-     "score": 12.5
+     "n": 2,
+     "score": 4.5
     },
     {
      "title": "월 1299만원 벌어도 공공임대 입주…내년부터 문턱 확 낮춘다",
@@ -603,7 +592,7 @@
      "link": "https://www.joongang.co.kr/article/25489929",
      "pubDate": "2026-12-22T10:01:07.000Z",
      "n": 1,
-     "score": 1.5
+     "score": 0
     },
     {
      "title": "AI 비서 피클, 1000억원 투자 유치…“서비스·보안 강화하겠다”",
@@ -652,7 +641,7 @@
    ],
    "topsFrom": "page",
    "added": 13,
-   "kept": 26
+   "kept": 27
   },
   {
    "id": "mk",
@@ -713,8 +702,8 @@
      "title": "\"금리 0.75%P 오를땐 서울 집값 11% 뚝\"",
      "link": "https://www.mk.co.kr/news/economy/12241478",
      "pubDate": "2026-12-23T08:33:36.000Z",
-     "n": 4,
-     "score": 13.5
+     "n": 3,
+     "score": 10.5
     },
     {
      "title": "사용후핵연료 포화 코앞 … 내년 새 방폐장 용지 공모",
@@ -1226,8 +1215,8 @@
      "title": "\"금리 0.75%P 오를땐 서울 집값 11% 뚝\"",
      "link": "https://www.mk.co.kr/news/economy/12241478",
      "pubDate": "2026-12-23T08:33:36.000Z",
-     "n": 4,
-     "score": 13.5
+     "n": 3,
+     "score": 10.5
     },
     {
      "title": "내년 車보험료 1%내리고 실손은 9% 오른다",
@@ -1254,6 +1243,27 @@
    "home": "https://www.chosun.com/economy/",
    "via": "rss",
    "items": [
+    {
+     "title": "SK, 미소 금융 800억원 출연...서민 금융 지원 확대",
+     "link": "https://www.chosun.com/economy/industry-company/2026/12/23/OW6Z5CUMRZAK3KOMPFOAX7UKAI/",
+     "pubDate": "2026-12-23T09:41:41.000Z",
+     "n": 2,
+     "score": 3
+    },
+    {
+     "title": "세무조사에 멈췄던 소노인터, 6개월 만에 코스피 예심 통과",
+     "link": "https://www.chosun.com/economy/stock-finance/2026/12/23/MU3TCYLDMQ2TAYJQMM3DMY3BMY/",
+     "pubDate": "2026-12-23T09:40:53.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "홈플러스, 개인정보 유출… 직원 8600여명 피해",
+     "link": "https://www.chosun.com/economy/market_trend/2026/12/23/MRRWEYJRHAZDMMZQGZSDMNDGGY/",
+     "pubDate": "2026-12-23T09:38:12.000Z",
+     "n": 1,
+     "score": 0
+    },
     {
      "title": "동아제약 ‘아일로’, 이너뷰티 소재 다변화…해외 판로 확대",
      "link": "https://www.chosun.com/economy/science/2026/12/23/MQ3TENZWGA2DQYLFHBQWKNDFGY/",
@@ -1416,6 +1426,13 @@
      "score": 1.5
     },
     {
+     "title": "누리호 5차 발사·AI 기본법 시행… 올해의 10대 과학기술 뉴스 선정",
+     "link": "https://www.chosun.com/economy/science/2026/12/23/HE3TQZDFMEYWGOLDGA4TOYRUHA/",
+     "pubDate": "2026-12-23T07:00:00.000Z",
+     "n": 1,
+     "score": 0.8
+    },
+    {
      "title": "농식품부 “2031년까지 AI 농업 기계 6000대 보급할 것”",
      "link": "https://www.chosun.com/economy/economy_general/2026/12/23/ME2TKM3CMI2TSMRUMQ4TOMJYGU/",
      "pubDate": "2026-12-23T07:00:00.000Z",
@@ -1428,13 +1445,6 @@
      "pubDate": "2026-12-23T07:00:00.000Z",
      "n": 1,
      "score": 0
-    },
-    {
-     "title": "누리호 5차 발사·AI 기본법 시행… 올해의 10대 과학기술 뉴스 선정",
-     "link": "https://www.chosun.com/economy/science/2026/12/23/HE3TQZDFMEYWGOLDGA4TOYRUHA/",
-     "pubDate": "2026-12-23T07:00:00.000Z",
-     "n": 1,
-     "score": 0.8
     },
     {
      "title": "LH, 국회·정부·건설업계와 상생협약… 불공정 관행 손질",
@@ -1834,27 +1844,6 @@
      "pubDate": "2026-12-23T03:36:07.000Z",
      "n": 1,
      "score": 2.5
-    },
-    {
-     "title": "결혼 석 달째 감소… 혼인지원금 발표 영향",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/I5O33PFV2BFLLMRHSMEEARH3HI/",
-     "pubDate": "2026-12-23T03:33:17.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "한은 “기준금리 0.75%포인트 올리면 2년 후 서울 아파트 가격 11%↓\"",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/5PUWSOAKJVD57OIPD3JJSYOAUM/",
-     "pubDate": "2026-12-23T03:19:29.000Z",
-     "n": 4,
-     "score": 13.5
-    },
-    {
-     "title": "원희룡 “86세대, 이제 넥타이 부대 될 때…청년들 세상 응원해야”",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/GRQTIOBXMIZTQODFGRSTSMBTGA/",
-     "pubDate": "2026-12-23T03:11:10.000Z",
-     "n": 1,
-     "score": 0
     }
    ],
    "tops": [
@@ -1891,6 +1880,13 @@
    "via": "rss",
    "items": [
     {
+     "title": "신한금융, ‘자본시장’ ‘정보보호’ 강화한다…KB증권-안랩 출신 파트장 선임",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135257997/1",
+     "pubDate": "2026-12-23T09:55:02.000Z",
+     "n": 3,
+     "score": 6.8
+    },
+    {
      "title": "의료용 대마, 국내 재배·생산하는 길 열리나…개정안 법사위 통과",
      "link": "https://www.donga.com/news/Economy/article/all/20261223/135255070/1",
      "pubDate": "2026-12-23T09:18:00.000Z",
@@ -1915,8 +1911,8 @@
      "title": "SK그룹, 서민금융 지원에 800억 원 출연…SK하이닉스 720억 원 부담",
      "link": "https://www.donga.com/news/Economy/article/all/20261223/135257273/1",
      "pubDate": "2026-12-23T08:42:19.000Z",
-     "n": 1,
-     "score": 0
+     "n": 2,
+     "score": 3
     },
     {
      "title": "美 반도체 제재법에 EU-日 등 동맹국 반발…중국은 보복 경고",
@@ -2314,8 +2310,8 @@
      "title": "엔비디아, 역대 최대 실적에도 신용등급 ‘AA-’로 강등…추가 하향 가능성도",
      "link": "https://www.donga.com/news/Economy/article/all/20261223/135253185/1",
      "pubDate": "2026-12-23T02:02:00.000Z",
-     "n": 4,
-     "score": 12.5
+     "n": 1,
+     "score": 0.8
     },
     {
      "title": "[네이버 커머스 승부수①]자체망 키운 쿠팡, 연대 넓힌 네이버…배송·물류판 두가지 해법",
@@ -2512,13 +2508,6 @@
      "pubDate": "2026-12-22T19:30:00.000Z",
      "n": 1,
      "score": 0
-    },
-    {
-     "title": "月1000만원 맞벌이 신혼도 공공임대 입주 가능",
-     "link": "https://www.donga.com/news/Economy/article/all/20261223/135251222/2",
-     "pubDate": "2026-12-22T19:30:00.000Z",
-     "n": 1,
-     "score": 0
     }
    ],
    "tops": [
@@ -2545,8 +2534,8 @@
     }
    ],
    "topsFrom": "page",
-   "added": 46,
-   "kept": 44
+   "added": 45,
+   "kept": 45
   },
   {
    "id": "hankyung",
@@ -2555,18 +2544,32 @@
    "via": "page",
    "items": [
     {
+     "title": "“생산적금융 쏠림현상 여전…지방 中企에 공급 늘려야”",
+     "link": "https://www.hankyung.com/article/202612238058i",
+     "pubDate": "2026-12-23T09:55:12.000Z",
+     "n": 1,
+     "score": 2
+    },
+    {
+     "title": "'노사 상생' CEO·노조 은탑산업훈장",
+     "link": "https://www.hankyung.com/article/2026122387091",
+     "pubDate": "2026-12-23T09:28:19.000Z",
+     "n": 1,
+     "score": 2
+    },
+    {
      "title": "자본시장·보안 힘주는 신한금융, KB증권-안랩 등 외부출신 전격 기용",
      "link": "https://www.hankyung.com/article/202612238837i",
      "pubDate": "2026-12-23T09:11:11.000Z",
-     "n": 2,
-     "score": 5.8
+     "n": 3,
+     "score": 6.8
     },
     {
      "title": "60대 여성, 17년간 보험료 냈는데…'年 18만원 더' 날벼락",
      "link": "https://www.hankyung.com/article/2026122387681",
      "pubDate": "2026-12-23T08:59:40.000Z",
      "n": 1,
-     "score": 2
+     "score": 0
     },
     {
      "title": "저장고 포화…내년 상반기 고준위 방폐장 부지 공모",
@@ -2588,6 +2591,13 @@
      "pubDate": "2026-12-23T08:54:50.000Z",
      "n": 1,
      "score": -0.5
+    },
+    {
+     "title": "1년에 1570만원…자영업자 '소득 60%' 이자로 낸다",
+     "link": "https://www.hankyung.com/article/2026122388021",
+     "pubDate": "2026-12-23T08:50:51.000Z",
+     "n": 1,
+     "score": 2
     },
     {
      "title": "빚내 빚 갚는 골목 사장들…기업은 5곳 중 1곳이 '좀비'",
@@ -2621,8 +2631,8 @@
      "title": "\"금리 세 번 인상, 서울 10억 아파트 1억 하락하는 효과\"",
      "link": "https://www.hankyung.com/article/2026122388031",
      "pubDate": "2026-12-23T08:42:50.000Z",
-     "n": 4,
-     "score": 13.5
+     "n": 3,
+     "score": 10.5
     },
     {
      "title": "\"잘 키운 곤충산업, 수익성 증명할 때…기능성 식품으로 유망\"",
@@ -2782,8 +2792,8 @@
      "title": "美 반도체통제법에 엔비디아 신용등급 강등…나스닥 1.08%↓ [뉴욕증시 브리핑]",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xdE84ZEJXbUxrVzR3V2x1US1UWS1CaktQc2VxWHNZcHFDY3pZZFFBSnZ5ZlFIZjdfN0NWS2R1MzVaU0QzZmNtQmI2MGpsaG16elZqdGpfOV9NQQ?oc=5",
      "pubDate": "2026-12-22T22:37:01.000Z",
-     "n": 4,
-     "score": 12.5
+     "n": 2,
+     "score": 4.5
     },
     {
      "title": "삼성·SK하이닉스도 긴장…반도체 가스조절기가 뭐길래",
@@ -2818,7 +2828,7 @@
      "link": "https://www.hankyung.com/article/202612213726i",
      "pubDate": "2026-12-22T21:00:07.000Z",
      "n": 1,
-     "score": 2
+     "score": 0
     },
     {
      "title": "얼굴 한 번 실렸을 뿐인데 주가가…개미들 소름 돋게 한 '저주'",
@@ -2867,7 +2877,7 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vdEZWTEtzRGxTUnhfeG1rWVVGOElISWo0M09WdHgwU1MyRnFCNzZoVVMzbGpMbFNCbGZEcTBtVjRMMi04Und6Y1NScnZiT0hReUVZbWhScFNiZw?oc=5",
      "pubDate": "2026-12-22T09:37:00.000Z",
      "n": 1,
-     "score": 2.5
+     "score": 1
     },
     {
      "title": "이재명 대통령 \"국가채무 늘더라도 가계빚 덜어줘야\"",
@@ -3162,61 +3172,39 @@
      "pubDate": "2026-12-21T09:21:53.000Z",
      "n": 1,
      "score": -4.5
-    },
-    {
-     "title": "천안·아산·서산·당진 일대, 충남경제자유구역으로 지정",
-     "link": "https://www.hankyung.com/article/2026122136261",
-     "pubDate": "2026-12-21T08:54:32.000Z",
-     "n": 1,
-     "score": -1.5
-    },
-    {
-     "title": "12월 수출 789억달러로 역대 최대",
-     "link": "https://www.hankyung.com/article/2026122136251",
-     "pubDate": "2026-12-21T08:54:23.000Z",
-     "n": 1,
-     "score": 1
-    },
-    {
-     "title": "서울 올라갔으면 인생 달라졌을까…8년째 '소득 0원' 눈물",
-     "link": "https://www.hankyung.com/article/2026122136371",
-     "pubDate": "2026-12-21T08:54:04.000Z",
-     "n": 1,
-     "score": -1.5
     }
    ],
    "tops": [
     {
-     "title": "\"2년 만에 해냈다\"…부산서 키운 연어, 동네 슈퍼에 풀린다 [프라이스&]",
-     "link": "https://www.hankyung.com/article/202612213726i",
-     "pubDate": "2026-12-22T21:00:07.000Z",
+     "title": "1년에 1570만원…자영업자 '소득 60%' 이자로 낸다",
+     "link": "https://www.hankyung.com/article/2026122388021",
+     "pubDate": "2026-12-23T08:50:51.000Z",
      "n": 1,
      "score": 2
     },
     {
-     "title": "자본시장·보안 힘주는 신한금융, KB증권-안랩 등 외부출신 전격 기용",
-     "link": "https://www.hankyung.com/article/202612238837i",
-     "pubDate": "2026-12-23T09:11:11.000Z",
-     "n": 2,
-     "score": 5.8
+     "title": "“생산적금융 쏠림현상 여전…지방 中企에 공급 늘려야”",
+     "link": "https://www.hankyung.com/article/202612238058i",
+     "pubDate": "2026-12-23T09:55:12.000Z",
+     "n": 1,
+     "score": 2
     },
     {
-     "title": "60대 여성, 17년간 보험료 냈는데…'年 18만원 더' 날벼락",
-     "link": "https://www.hankyung.com/article/2026122387681",
-     "pubDate": "2026-12-23T08:59:40.000Z",
+     "title": "'노사 상생' CEO·노조 은탑산업훈장",
+     "link": "https://www.hankyung.com/article/2026122387091",
+     "pubDate": "2026-12-23T09:28:19.000Z",
      "n": 1,
      "score": 2
     }
    ],
    "topsFrom": "page",
-   "added": 26,
-   "kept": 64
+   "added": 29,
+   "kept": 61
   },
   {
    "id": "sedaily",
    "name": "서울경제",
    "home": "https://www.sedaily.com/",
-   "via": "page",
    "items": [
     {
      "title": "“채권추심 수수료 체계 손질해야…채무조정 실적도 반영을”",
@@ -3271,8 +3259,8 @@
      "title": "엔비디아 신용등급 강등 젠슨 황 “비상경영팀 구성”",
      "link": "https://www.sedaily.com/article/20130348",
      "pubDate": "2026-12-23T07:36:16.000Z",
-     "n": 4,
-     "score": 12.5
+     "n": 1,
+     "score": 2
     },
     {
      "title": "코스피 5200 사수…미래대응기금·기관, 순환매 확산 유도",
@@ -3545,14 +3533,14 @@
      "link": "https://www.sedaily.com/article/20129840",
      "pubDate": "2026-12-22T10:00:00.000Z",
      "n": 1,
-     "score": 0.8
+     "score": -0.7
     },
     {
      "title": "경력 장벽에 막힌 청년…기업이 실무 디딤돌 놓는다",
      "link": "https://www.sedaily.com/article/20129947",
      "pubDate": "2026-12-22T09:40:32.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "“유치 경쟁 차별화”…미래에셋증권, 개인용 국채 예탁금이용료율 올린다",
@@ -3777,62 +3765,6 @@
      "pubDate": "2026-12-18T22:00:00.000Z",
      "n": 1,
      "score": 0
-    },
-    {
-     "title": "KAI, 매출 늘어도 현금흐름 5000억 적자…이자 부담은 2배",
-     "link": "https://www.sedaily.com/article/20127014",
-     "pubDate": "2026-12-15T07:57:58.000Z",
-     "n": 1,
-     "score": 1.3
-    },
-    {
-     "title": "적자 쌓이는 파크골프장…내년 이용료 줄인상",
-     "link": "https://www.pagol.kr/article/20125715",
-     "pubDate": "2026-12-11T07:59:29.000Z",
-     "n": 1,
-     "score": -1.5
-    },
-    {
-     "title": "유동성 확보 한다지만…금리 두배 감수하고 EB 재매입",
-     "link": "https://www.sedaily.com/article/20125341",
-     "pubDate": "2026-12-10T08:53:46.000Z",
-     "n": 1,
-     "score": 1
-    },
-    {
-     "title": "한독 투자손실, 영업익의 3.4배…부채비율 219%로 치솟아",
-     "link": "https://www.sedaily.com/article/20124332",
-     "pubDate": "2026-12-08T22:00:00.000Z",
-     "n": 1,
-     "score": -1.5
-    },
-    {
-     "title": "반도체는 월급 뛰는데 다른 산업은 제자리...해법은?",
-     "link": "https://www.sedaily.com/article/20115148",
-     "pubDate": "2026-11-16T21:30:09.000Z",
-     "n": 1,
-     "score": -0.7
-    },
-    {
-     "title": "‘지방지원금’서 소방재정 2조 돌린다…821조 총지출 방어",
-     "link": "https://www.sedaily.com/article/20115145",
-     "pubDate": "2026-11-16T21:00:00.000Z",
-     "n": 1,
-     "score": 1
-    },
-    {
-     "title": "35만 초단기 N잡러 품는다지만…사업주가 보험료 최소 20% 부담해야[전국민 고용보험 시동]",
-     "link": "https://www.lifejump.co.kr/article/20066389",
-     "pubDate": "2026-07-10T08:56:28.000Z",
-     "n": 1,
-     "score": 1
-    },
-    {
-     "title": "월 80만원 받는 알바도 실업급여 받는다",
-     "link": "https://www.lifejump.co.kr/article/20066369",
-     "pubDate": "2026-07-10T08:44:42.000Z",
-     "n": 1,
-     "score": 1
     }
    ],
    "tops": [
@@ -3840,8 +3772,8 @@
      "title": "엔비디아 신용등급 강등 젠슨 황 “비상경영팀 구성”",
      "link": "https://www.sedaily.com/article/20130348",
      "pubDate": "2026-12-23T07:36:16.000Z",
-     "n": 4,
-     "score": 12.5
+     "n": 1,
+     "score": 2
     },
     {
      "title": "구경하러 갔다가 취향 발견…매장이 ‘소비 놀이터’로",
@@ -3858,9 +3790,9 @@
      "score": 1.3
     }
    ],
-   "topsFrom": "page",
-   "added": 23,
-   "kept": 66
+   "topsFrom": "rss",
+   "added": 0,
+   "kept": 80
   },
   {
    "id": "yna",
@@ -3874,6 +3806,13 @@
      "pubDate": "2026-12-23T09:00:01.000Z",
      "n": 1,
      "score": 0
+    },
+    {
+     "title": "전직 금통위원·한은 동우회 \"한은, 금융 중심지에 있어야\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261223117851002",
+     "pubDate": "2026-12-23T08:56:53.000Z",
+     "n": 1,
+     "score": 2.5
     },
     {
      "title": "울산대공원·체육공원 전력 70%, 주차장 태양광 충당(종합)",
@@ -3900,8 +3839,8 @@
      "title": "신한금융, 자본시장·AI 보안 강화…전담 조직 신설",
      "link": "https://www.yna.co.kr/view/AKR20261223157900002",
      "pubDate": "2026-12-23T08:33:42.000Z",
-     "n": 2,
-     "score": 5.8
+     "n": 3,
+     "score": 6.8
     },
     {
      "title": "씨메스로보틱스, 50억원 제3자배정 유상증자",
@@ -4445,6 +4384,13 @@
    ],
    "tops": [
     {
+     "title": "[속보] 농협금융 차기 회장에 이세훈 금감원 수석부원장 내정",
+     "link": "https://www.yna.co.kr/view/AKR20261223170500002?section=economy/all",
+     "pubDate": "2026-12-23T09:58:17.000Z",
+     "n": 2,
+     "score": 6.5
+    },
+    {
      "title": "용인~광주고속화도로 건설 잰걸음…정부 민간투자심사 통과",
      "link": "https://www.yna.co.kr/view/AKR20261223163400061?section=economy/all",
      "pubDate": "2026-12-23T09:10:24.000Z",
@@ -4457,18 +4403,11 @@
      "pubDate": "2026-12-23T09:09:32.000Z",
      "n": 1,
      "score": 2
-    },
-    {
-     "title": "전직 금통위원·한은 동우회 \"한은, 금융 중심지에 있어야\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261223117851002?section=economy/all",
-     "pubDate": "2026-12-23T08:56:53.000Z",
-     "n": 1,
-     "score": 4.5
     }
    ],
    "topsFrom": "page",
    "added": 50,
-   "kept": 40
+   "kept": 39
   }
  ]
 }
