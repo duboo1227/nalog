@@ -1,21 +1,22 @@
 {
  "date": "2026-12-23",
- "generatedAt": "2026-12-23T03:26:49.559Z",
+ "generatedAt": "2026-12-23T05:27:36.025Z",
  "debates": [
   {
    "topic": [
     "반대",
-    "탄핵"
+    "탄핵",
+    "리더십"
    ],
    "both": true,
    "papers": 3,
    "sides": [
     {
-     "title": "규제-주민 반대 등에 데이터센터 39곳 철회… AI 속도전 될까",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261221/135242605/2",
-     "pubDate": "2026-12-21T14:27:00.000Z",
+     "title": "탄핵 반대 민심 외면하는 이 대통령의 선택적 리더십",
+     "link": "https://www.joongang.co.kr/article/25489622",
+     "pubDate": null,
      "kind": "사설",
-     "src": "동아일보",
+     "src": "중앙일보",
      "lean": "보수"
     },
     {
@@ -27,9 +28,25 @@
      "lean": "보수"
     },
     {
+     "title": "윤곽 드러낸 선택적 모병제, 군 구조개혁에도 박차 가해야",
+     "link": "https://www.khan.co.kr/article/202612211806001/",
+     "pubDate": "2026-12-21T09:06:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    },
+    {
      "title": "대법원장 탄핵 반대에 편승, 윤석열·박근혜 탄핵 문제 삼는 국힘",
      "link": "https://www.khan.co.kr/article/202612211832011/",
      "pubDate": "2026-12-21T09:32:01.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    },
+    {
+     "title": "민심 돌아서는데 성찰 없는 이 대통령 귀국 일성, 우려스럽다",
+     "link": "https://www.khan.co.kr/article/202612221904001/",
+     "pubDate": "2026-12-22T10:04:00.000Z",
      "kind": "사설",
      "src": "경향신문",
      "lean": "진보"
@@ -59,58 +76,6 @@
      "kind": "칼럼",
      "src": "한겨레",
      "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "연명의료",
-    "중단"
-   ],
-   "both": false,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "“연명의료 중단 기준 완화”… ‘임종난민’ 양산은 막아야",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135250961/2",
-     "pubDate": "2026-12-22T14:24:00.000Z",
-     "kind": "사설",
-     "src": "동아일보",
-     "lean": "보수"
-    },
-    {
-     "title": "연명의료 중단 '말기'로 확대, 의학적 안전장치 선행돼야",
-     "link": "https://www.hankookilbo.com/news/article/A2026122215580000652",
-     "pubDate": null,
-     "kind": "칼럼",
-     "src": "한국일보",
-     "lean": "중도"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "GTX",
-    "삼성역"
-   ],
-   "both": false,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "GTX 삼성역 철근 누락… 모르고 완공했으면 어쩔 뻔했나",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261221/135242603/2",
-     "pubDate": "2026-12-21T14:24:00.000Z",
-     "kind": "사설",
-     "src": "동아일보",
-     "lean": "보수"
-    },
-    {
-     "title": "설계 시공 감리 모두 부실했던 GTX 삼성역, 나아진 게 없다",
-     "link": "https://www.hankookilbo.com/news/article/A2026122112330004462",
-     "pubDate": null,
-     "kind": "칼럼",
-     "src": "한국일보",
-     "lean": "중도"
     }
    ]
   }
@@ -159,6 +124,12 @@
      "kind": "사설"
     },
     {
+     "title": "[선우정 칼럼] 고대생에겐 뭔가 특별한 것이 있다",
+     "link": "https://www.chosun.com/opinion/column/2026/12/22/UMOISGAQV5DSZNDX37KAMHNNUI/",
+     "pubDate": "2026-12-22T14:55:00.000Z",
+     "kind": "칼럼"
+    },
+    {
      "title": "대치동 학원 수업 이젠 안 통해… 사교육 지옥 끝났다",
      "link": "https://www.chosun.com/opinion/contribution/2026/12/22/M5OA4CEDIRBXRNKZBV27VHGLZE/",
      "pubDate": "2026-12-22T14:36:00.000Z",
@@ -168,12 +139,6 @@
      "title": "[유재덕의 공유주방] [50] 크리스마스에 ‘먹는’ 장작",
      "link": "https://www.chosun.com/opinion/specialist_column/2026/12/22/STT4ETGJU5CMRDROM3TRQTHSRU/",
      "pubDate": "2026-12-22T14:40:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[선우정 칼럼] 고대생에겐 뭔가 특별한 것이 있다",
-     "link": "https://www.chosun.com/opinion/column/2026/12/22/UMOISGAQV5DSZNDX37KAMHNNUI/",
-     "pubDate": "2026-12-22T14:55:00.000Z",
      "kind": "칼럼"
     },
     {
@@ -249,136 +214,136 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [],
-   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
+   "items": [
+    {
+     "title": "대학생들이 일깨운 민주주의와 삼권분립의 가치",
+     "link": "https://www.joongang.co.kr/article/25490014",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "폭주 여당 견제 못 하고 ‘흙탕물 싸움’, 이러고도 제1 야당인가",
+     "link": "https://www.joongang.co.kr/article/25490012",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "청년 일자리 근본 대책 없는 내년 경제정책 방향",
+     "link": "https://www.joongang.co.kr/article/25490009",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "탄핵 반대 민심 외면하는 이 대통령의 선택적 리더십",
+     "link": "https://www.joongang.co.kr/article/25489622",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "“위헌적 탄핵소추권 남용” 여부, 헌재는 신속히 판단해야",
+     "link": "https://www.joongang.co.kr/article/25489620",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "81년 만의 유엔 수장 공백…각자도생 시대, 자강력이 열쇠다",
+     "link": "https://www.joongang.co.kr/article/25489618",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "[한 컷] 꼬리에 꼬리를 물고",
+     "link": "https://www.joongang.co.kr/article/25489967",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "대신할 수 없는 시행착오",
+     "link": "https://www.joongang.co.kr/article/25490005",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "정신건강 적색 경보",
+     "link": "https://www.joongang.co.kr/article/25490002",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "“조희대, 대통령 뜻따라 움직이지 않으니 고초 겪어”",
+     "link": "https://www.joongang.co.kr/article/25489999",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "문형배의 ‘만장일치’와 대법원장 탄핵심판",
+     "link": "https://www.joongang.co.kr/article/25489998",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "외교 실패 부담 클 때 은밀한 정보 채널이 뜬다",
+     "link": "https://www.joongang.co.kr/article/25489997",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "나는 나를 편하게 해주는 사람이 좋다",
+     "link": "https://www.joongang.co.kr/article/25489996",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "우리가 아직 다 읽지 못한 예술가 이성자",
+     "link": "https://www.joongang.co.kr/article/25489994",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "거짓말이 필요 없는 세상",
+     "link": "https://www.joongang.co.kr/article/25489993",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "2027년 배터리 투자, 상처 넘어 희망을 본다",
+     "link": "https://www.joongang.co.kr/article/25489991",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "민주주의의 성장통",
+     "link": "https://www.joongang.co.kr/article/25489975",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
+     "link": "https://www.joongang.co.kr/article/25400758",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
+     "link": "https://www.joongang.co.kr/article/25394046",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "역할 애매한 중수청…이대로는 사건 피해자 부담만 증가한다",
+     "link": "https://www.joongang.co.kr/article/25387011",
+     "pubDate": null,
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "donga",
    "name": "동아일보",
    "lean": "보수",
    "home": "https://www.donga.com/news/Opinion",
-   "items": [
-    {
-     "title": "내년 공공 일자리 150만 개… 구조 개혁 없인 ‘일회성 진통제’",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135250959/2",
-     "pubDate": "2026-12-22T14:30:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "“연합 作計 방어 중심 수정”… 韓美동맹 ‘거대한 변화’ 준비됐나",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135250963/2",
-     "pubDate": "2026-12-22T14:27:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "“연명의료 중단 기준 완화”… ‘임종난민’ 양산은 막아야",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135250961/2",
-     "pubDate": "2026-12-22T14:24:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "알고리즘 지옥에 갇힌 10대… 중독성 ‘무한스크롤’ 규제해야",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261221/135242601/2",
-     "pubDate": "2026-12-21T14:30:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "규제-주민 반대 등에 데이터센터 39곳 철회… AI 속도전 될까",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261221/135242605/2",
-     "pubDate": "2026-12-21T14:27:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "GTX 삼성역 철근 누락… 모르고 완공했으면 어쩔 뻔했나",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261221/135242603/2",
-     "pubDate": "2026-12-21T14:24:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "[이진영 칼럼]‘민주 꼰대’ 참교육한 대학생들",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135251233/2",
-     "pubDate": "2026-12-22T14:21:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "AI 재앙과 올트먼의 ‘요새’[횡설수설/김창덕]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135251231/2",
-     "pubDate": "2026-12-22T14:18:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[오늘과 내일/이세형]네타냐후 없어도 ‘거친 이스라엘’은 계속된다",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135250966/2",
-     "pubDate": "2026-12-22T14:12:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[광화문에서/이상헌]중도층 외면 받는 野… 지지율 착시 믿으면 안된다",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135251235/2",
-     "pubDate": "2026-12-22T14:09:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "‘치이카와 빵’ 사러 90분 대기, 굿즈 구하러 일본행… ‘먼작귀’ 열풍[글로벌 현장을 가다/황인찬]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135250953/2",
-     "pubDate": "2026-12-22T14:06:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[고양이 눈]나갈까 말까",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135250879/2",
-     "pubDate": "2026-12-22T14:03:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "세상을 바꾸는 건[정덕현의 그 영화 이 대사]〈138〉",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135250956/2",
-     "pubDate": "2026-12-22T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "정부가 공짜 AI 나눠 주는 시대… 국민에게 필요한 건 ‘골라 쓸 자유’[맹성현의 AI시대 생존 가이드]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135250807/2",
-     "pubDate": "2026-12-22T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "미중 AI 양강 구도, 한국이 중견국 기술 협력 주도해야[기고/김라미]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135250809/2",
-     "pubDate": "2026-12-22T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "두 외래 송어의 엇갈린 운명[김창일의 갯마을 탐구]〈156〉",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135250813/2",
-     "pubDate": "2026-12-22T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "한국살이 23년, 성탄을 앞두고 마주한 두 개의 고향[폴 카버 한국 블로그]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135250817/2",
-     "pubDate": "2026-12-22T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[횡설수설/신광영]AI 공포에 ‘수술과’로 몰리는 전공의들",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261221/135242592/2",
-     "pubDate": "2026-12-21T14:18:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[한규섭 칼럼]이재명 정부와 거대 여당이 부른 20대의 ‘탈(脫)진보’",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261221/135242594/2",
-     "pubDate": "2026-12-21T14:15:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[오늘과 내일/신수정]숙련공 없는 AI 강국은 없다",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261221/135242608/2",
-     "pubDate": "2026-12-21T14:12:00.000Z",
-     "kind": "칼럼"
-    }
-   ]
+   "items": [],
+   "error": "https://rss.donga.com/editorials.xml… fetch failed"
   },
   {
    "id": "hankook",
@@ -453,8 +418,8 @@
      "kind": "칼럼"
     },
     {
-     "title": "군사쿠데타 덕(?)에 드러난 대륙 차원의 국가범죄",
-     "link": "https://www.hankookilbo.com/news/article/A2026122113160005292",
+     "title": "설계 시공 감리 모두 부실했던 GTX 삼성역, 나아진 게 없다",
+     "link": "https://www.hankookilbo.com/news/article/A2026122112330004462",
      "pubDate": null,
      "kind": "칼럼"
     },
@@ -477,8 +442,8 @@
      "kind": "칼럼"
     },
     {
-     "title": "설계 시공 감리 모두 부실했던 GTX 삼성역, 나아진 게 없다",
-     "link": "https://www.hankookilbo.com/news/article/A2026122112330004462",
+     "title": "군사쿠데타 덕(?)에 드러난 대륙 차원의 국가범죄",
+     "link": "https://www.hankookilbo.com/news/article/A2026122113160005292",
      "pubDate": null,
      "kind": "칼럼"
     },
