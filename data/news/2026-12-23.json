@@ -1,32 +1,32 @@
 {
  "date": "2026-12-23",
- "generatedAt": "2026-12-23T01:25:15.671Z",
+ "generatedAt": "2026-12-23T03:26:28.432Z",
  "core": [
   {
-   "title": "뉴욕증시, 반도체 통제법·엔비디아 강등에 하락…나스닥 1.1%↓",
-   "link": "https://www.joongang.co.kr/article/25490072",
-   "src": "중앙일보",
-   "pubDate": "2026-12-22T22:38:25.000Z",
+   "title": "엔비디아, 역대 최대 실적에도 신용등급 ‘AA-’로 강등…추가 하향 가능성도",
+   "link": "https://www.donga.com/news/Economy/article/all/20261223/135253185/1",
+   "src": "동아일보",
+   "pubDate": "2026-12-23T02:02:00.000Z",
    "papers": [
     "중앙일보",
-    "조선일보",
     "동아일보",
     "한국경제",
     "서울경제"
    ],
-   "n": 5,
-   "top": false,
+   "n": 4,
+   "top": true,
    "excl": false,
-   "score": 14.5,
+   "score": 13.5,
    "why": [
-    "5개 신문",
+    "4개 신문",
+    "메인 1",
     "거시"
    ],
    "more": [
     {
-     "src": "조선일보",
-     "title": "젠슨 황 스캔들에 엔비디아 신용등급 강등… 美 반도체 규제에 中·유럽까지 동시 반발",
-     "link": "https://www.chosun.com/economy/int_economy/2026/12/23/JVAKZVX5ZBEXLAHK4FK7LRZWCI/"
+     "src": "중앙일보",
+     "title": "뉴욕증시, 반도체 통제법·엔비디아 강등에 하락…나스닥 1.1%↓",
+     "link": "https://www.joongang.co.kr/article/25490072"
     },
     {
      "src": "동아일보",
@@ -47,137 +47,33 @@
    "_size": 5
   },
   {
-   "title": "내년 경제 화두는 ‘양극화 완화’...민생 프로젝트 50조 푼다",
-   "link": "https://www.sedaily.com/article/20129888",
-   "src": "서울경제",
-   "pubDate": "2026-12-22T20:30:00.000Z",
+   "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
+   "link": "https://www.yna.co.kr/view/AKR20261223044800002",
+   "src": "연합뉴스",
+   "pubDate": "2026-12-23T02:00:05.000Z",
    "papers": [
     "매일경제",
     "조선일보",
-    "동아일보",
-    "서울경제"
+    "연합뉴스"
    ],
-   "n": 4,
-   "top": true,
+   "n": 3,
+   "top": false,
    "excl": false,
-   "score": 11.8,
+   "score": 8.5,
    "why": [
-    "4개 신문",
-    "메인 1",
-    "산업"
+    "3개 신문",
+    "거시"
    ],
    "more": [
     {
      "src": "매일경제",
-     "title": "반도체로 번 돈, 50조 풀어 양극화 해소",
-     "link": "https://www.mk.co.kr/news/economy/12240627"
+     "title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
+     "link": "https://www.mk.co.kr/news/economy/12241099"
     },
     {
      "src": "조선일보",
-     "title": "새해 3대 민생 프로젝트에 50조 투입",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/UPZ46MOK25H5FLOJSXF3I24U7I/"
-    },
-    {
-     "src": "동아일보",
-     "title": "돈 풀어 양극화 해소… ‘3대 민생’ 50조 투입",
-     "link": "https://www.donga.com/news/Economy/article/all/20261223/135251375/2"
-    }
-   ],
-   "_size": 4
-  },
-  {
-   "title": "한은·농협 지방 간다…산은·금감원은 서울 잔류",
-   "link": "https://www.sedaily.com/article/20130071",
-   "src": "서울경제",
-   "pubDate": "2026-12-23T01:00:00.000Z",
-   "papers": [
-    "중앙일보",
-    "서울경제",
-    "연합뉴스"
-   ],
-   "n": 3,
-   "top": true,
-   "excl": false,
-   "score": 10.5,
-   "why": [
-    "3개 신문",
-    "메인 1",
-    "거시"
-   ],
-   "more": [
-    {
-     "src": "중앙일보",
-     "title": "[속보] ‘3대 국책은행’·금감원 서울 잔류…“한은 이전 범위는 협의”",
-     "link": "https://www.joongang.co.kr/article/25490091"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[속보] 산은·수은·기은 '3대 국책은행', 금감원 등 서울 잔류",
-     "link": "https://www.yna.co.kr/view/AKR20261223051100001"
-    }
-   ],
-   "_size": 3
-  },
-  {
-   "title": "국민소득 5만달러 시대 열리나…환율 1388.7원 밑돌면 돌파",
-   "link": "https://www.mk.co.kr/news/economy/12240877",
-   "src": "매일경제",
-   "pubDate": "2026-12-22T21:52:25.000Z",
-   "papers": [
-    "매일경제",
-    "한국경제",
-    "연합뉴스"
-   ],
-   "n": 3,
-   "top": false,
-   "excl": false,
-   "score": 8.5,
-   "why": [
-    "3개 신문",
-    "거시"
-   ],
-   "more": [
-    {
-     "src": "한국경제",
-     "title": "내년 1인당 GDP 5만달러 보인다…환율 1388.7원 밑돌면 달성",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xN05fVEU4bWNMLVJvZnpSMG1NRmFiTTB6U1ZOZy14TlUzbHZYSGIyTXhfTmxXSndmcnU1Ylh6R1JNY1JlWmVYb1hIOUV6Z1ZjSmJmQ3FRVnhhUQ?oc=5"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "내년 1인당 GDP 5만달러 보인다…환율 1,388.7원 밑돌면 달성",
-     "link": "https://www.yna.co.kr/view/AKR20261222163900002"
-    }
-   ],
-   "_size": 3
-  },
-  {
-   "title": "정부, 서민금융 지원 확대에 한은 발권력 활용도 검토",
-   "link": "https://www.yna.co.kr/view/AKR20261222168000002",
-   "src": "연합뉴스",
-   "pubDate": "2026-12-22T20:50:00.000Z",
-   "papers": [
-    "조선일보",
-    "한국경제",
-    "연합뉴스"
-   ],
-   "n": 3,
-   "top": false,
-   "excl": false,
-   "score": 8.5,
-   "why": [
-    "3개 신문",
-    "거시"
-   ],
-   "more": [
-    {
-     "src": "조선일보",
-     "title": "정부, 서민금융 지원에 한은 발권력 활용도 검토",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/EUCTWZMC6BBLHI7LGC6XWY2E2Q/"
-    },
-    {
-     "src": "한국경제",
-     "title": "정부, 한은 이익금 서민금융 지원요구 논란",
-     "link": "https://www.hankyung.com/article/2026122136581"
+     "title": "한은 “기준금리 0.75%포인트 올리면 2년 후 서울 아파트 가격 11%↓\"",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/5PUWSOAKJVD57OIPD3JJSYOAUM/"
     }
    ],
    "_size": 3
@@ -215,6 +111,38 @@
    "_size": 3
   },
   {
+   "title": "내년 공공기관 총인건비 3.9% 인상…통폐합 직원엔 최대 480만원",
+   "link": "https://www.sedaily.com/article/20130139",
+   "src": "서울경제",
+   "pubDate": "2026-12-23T01:51:30.000Z",
+   "papers": [
+    "조선일보",
+    "서울경제",
+    "연합뉴스"
+   ],
+   "n": 3,
+   "top": false,
+   "excl": false,
+   "score": 7.5,
+   "why": [
+    "3개 신문",
+    "시장·정책"
+   ],
+   "more": [
+    {
+     "src": "조선일보",
+     "title": "내년 공공기관 인건비 3.9% 인상… 통폐합 기관 직원 최대 480만원 수당",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/MY4DKNDBGI2TEY3BMM3WGOJZG4/"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "내년 공공기관 총인건비 3.9%↑…통폐합 직원 최대 480만원 수당",
+     "link": "https://www.yna.co.kr/view/AKR20261223040000002"
+    }
+   ],
+   "_size": 3
+  },
+  {
    "title": "[특징주] 삼전·닉스, 美반도체 급락에도 장초반 2%대 강세",
    "link": "https://www.yna.co.kr/view/AKR20261223037600008",
    "src": "연합뉴스",
@@ -247,6 +175,91 @@
    "_size": 3
   },
   {
+   "title": "국민소득 5만달러 시대 열리나 … 환율 1388.7원 밑돌면 돌파",
+   "link": "https://www.mk.co.kr/news/economy/12240877",
+   "src": "매일경제",
+   "pubDate": "2026-12-22T21:52:25.000Z",
+   "papers": [
+    "매일경제",
+    "한국경제"
+   ],
+   "n": 2,
+   "top": true,
+   "excl": false,
+   "score": 7.5,
+   "why": [
+    "2개 신문",
+    "메인 1",
+    "거시"
+   ],
+   "more": [
+    {
+     "src": "한국경제",
+     "title": "내년 1인당 GDP 5만달러 보인다…환율 1388.7원 밑돌면 달성",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xN05fVEU4bWNMLVJvZnpSMG1NRmFiTTB6U1ZOZy14TlUzbHZYSGIyTXhfTmxXSndmcnU1Ylh6R1JNY1JlWmVYb1hIOUV6Z1ZjSmJmQ3FRVnhhUQ?oc=5"
+    }
+   ],
+   "_size": 2
+  },
+  {
+   "title": "한은 세종, 농협 전북 간다…공공기관 174곳 지방 이전",
+   "link": "https://www.donga.com/news/Politics/article/all/20261223/135252942/1",
+   "src": "동아일보",
+   "pubDate": null,
+   "papers": [
+    "조선일보",
+    "동아일보"
+   ],
+   "n": 2,
+   "top": true,
+   "excl": false,
+   "score": 7.5,
+   "why": [
+    "2개 신문",
+    "메인 1",
+    "거시"
+   ],
+   "more": [
+    {
+     "src": "조선일보",
+     "title": "공공기관 174곳 지방 가는데…정부 “주택 특별공급은 검토 안 해”",
+     "link": "https://www.chosun.com/economy/real_estate/2026/12/23/J3N25LMYDNCLDJEL67PXXHZNUM/"
+    },
+    {
+     "src": "조선일보",
+     "title": "한은 세종 이전, 농협중앙회 전북行 ... 공공기관 174곳 지방 간다",
+     "link": "https://www.chosun.com/economy/real_estate/2026/12/23/EVPD6K2NZNDOBGNFKYLJ7FGGW4/"
+    }
+   ],
+   "_size": 3
+  },
+  {
+   "title": "한은 이전 발표에 ‘경제수도 서울’ 또 언급한 정부…“한은과 긴밀히 협의” 단서",
+   "link": "https://www.chosun.com/economy/economy_general/2026/12/23/FL23LIRJEFFSBG2V3RSTCZPEZ4/",
+   "src": "조선일보",
+   "pubDate": "2026-12-23T01:56:24.000Z",
+   "papers": [
+    "조선일보",
+    "연합뉴스"
+   ],
+   "n": 2,
+   "top": false,
+   "excl": false,
+   "score": 5.5,
+   "why": [
+    "2개 신문",
+    "거시"
+   ],
+   "more": [
+    {
+     "src": "연합뉴스",
+     "title": "[속보] 정부 \"한은 이전 시기·범위 등 한은과 긴밀히 협의\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223052000001"
+    }
+   ],
+   "_size": 2
+  },
+  {
    "title": "美 '반도체 中수출 통제법' 통과에…中 강력 반발",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxSzBFVmpBWnpWb0hpTTFIVWVKNXZxZ2hxS0RCTlF1ckJ2eldISm9tWDRlUlpBbVI5Q1BDTW8xXzFuMWNwLV91NHdUQ0k1SkRjUVh0UFZxMUExZw?oc=5",
    "src": "한국경제",
@@ -273,53 +286,27 @@
    "_size": 2
   },
   {
-   "title": "내년 4월 산업 전기료 차등…남부권 최대 17.4원 내린다",
-   "link": "https://www.hankyung.com/article/2026122262211",
-   "src": "한국경제",
-   "pubDate": "2026-12-22T09:14:52.000Z",
+   "title": "한은·농협 지방 간다…산은·금감원은 서울 잔류",
+   "link": "https://www.sedaily.com/article/20130071",
+   "src": "서울경제",
+   "pubDate": "2026-12-23T01:00:00.000Z",
    "papers": [
-    "매일경제",
-    "한국경제"
-   ],
-   "n": 2,
-   "top": true,
-   "excl": false,
-   "score": 5,
-   "why": [
-    "2개 신문",
-    "메인 1"
-   ],
-   "more": [
-    {
-     "src": "매일경제",
-     "title": "[속보] 내년 4월 산업용 전기요금 지역별 차등…남부권 kWh당 최대 16.4원↓",
-     "link": "https://www.mk.co.kr/news/economy/12240196"
-    }
-   ],
-   "_size": 2
-  },
-  {
-   "title": "공정위, 다우-CJ 컨소시엄의 중앙일보 인수 승인",
-   "link": "https://www.donga.com/news/Economy/article/all/20261223/135251008/2",
-   "src": "동아일보",
-   "pubDate": "2026-12-22T19:30:00.000Z",
-   "papers": [
-    "동아일보",
+    "서울경제",
     "연합뉴스"
    ],
    "n": 2,
    "top": false,
    "excl": false,
-   "score": 4.5,
+   "score": 5.5,
    "why": [
     "2개 신문",
-    "시장·정책"
+    "거시"
    ],
    "more": [
     {
      "src": "연합뉴스",
-     "title": "공정위, 다우·CJ컨소시엄의 중앙일보 인수 승인",
-     "link": "https://www.yna.co.kr/view/AKR20261222147200002"
+     "title": "[속보] 산은·수은·기은 '3대 국책은행', 금감원 등 서울 잔류",
+     "link": "https://www.yna.co.kr/view/AKR20261223051100001"
     }
    ],
    "_size": 2
@@ -333,6 +320,20 @@
    "via": "page",
    "items": [
     {
+     "title": "아틀라스 다음 주인공은? 현대차그룹, CES서 로보택시 앞세운다",
+     "link": "https://www.joongang.co.kr/article/25490152",
+     "pubDate": "2026-12-23T03:24:19.000Z",
+     "n": 2,
+     "score": 3
+    },
+    {
+     "title": "이재용 주식 39조, 올해만 14조 늘었다…방시혁은 반토막",
+     "link": "https://www.joongang.co.kr/article/25490099",
+     "pubDate": "2026-12-23T01:27:31.000Z",
+     "n": 1,
+     "score": 2
+    },
+    {
      "title": "반도체 큰손 돌아올까…세계 돈 13% 관리하는 곳이 찍은 ‘이 신호’",
      "link": "https://www.joongang.co.kr/article/25490093",
      "pubDate": "2026-12-23T01:04:11.000Z",
@@ -340,18 +341,18 @@
      "score": 0.8
     },
     {
-     "title": "[속보] ‘3대 국책은행’·금감원 서울 잔류…“한은 이전 범위는 협의”",
+     "title": "‘경제수도’ 위해 산은·금감원 서울 잔류한다…108곳 수도권에",
      "link": "https://www.joongang.co.kr/article/25490091",
      "pubDate": "2026-12-23T01:02:09.000Z",
-     "n": 3,
-     "score": 10.5
+     "n": 1,
+     "score": 1.5
     },
     {
      "title": "뉴욕증시, 반도체 통제법·엔비디아 강등에 하락…나스닥 1.1%↓",
      "link": "https://www.joongang.co.kr/article/25490072",
      "pubDate": "2026-12-22T22:38:25.000Z",
-     "n": 5,
-     "score": 14.5
+     "n": 4,
+     "score": 13.5
     },
     {
      "title": "월 1299만원 벌어도 공공임대 입주…내년부터 문턱 확 낮춘다",
@@ -449,7 +450,7 @@
      "link": "https://www.joongang.co.kr/article/25489929",
      "pubDate": "2026-12-22T10:01:07.000Z",
      "n": 1,
-     "score": 3.5
+     "score": 1.5
     },
     {
      "title": "AI 비서 피클, 1000억원 투자 유치…“서비스·보안 강화하겠다”",
@@ -470,7 +471,7 @@
      "link": "https://www.joongang.co.kr/article/25489793",
      "pubDate": "2026-12-22T02:44:56.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     }
    ],
    "tops": [
@@ -489,16 +490,16 @@
      "score": 2.8
     },
     {
-     "title": "개미는 안샀고, 상위 1% 쟁였다…폭락장에도 189% 번 종목",
-     "link": "https://www.joongang.co.kr/article/25489929",
-     "pubDate": "2026-12-22T10:01:07.000Z",
+     "title": "이재용 주식 39조, 올해만 14조 늘었다…방시혁은 반토막",
+     "link": "https://www.joongang.co.kr/article/25490099",
+     "pubDate": "2026-12-23T01:27:31.000Z",
      "n": 1,
-     "score": 3.5
+     "score": 2
     }
    ],
    "topsFrom": "page",
    "added": 16,
-   "kept": 4
+   "kept": 6
   },
   {
    "id": "mk",
@@ -506,6 +507,48 @@
    "home": "https://www.mk.co.kr/news/economy/",
    "via": "rss",
    "items": [
+    {
+     "title": "“배당금으로 노후 월세 번다”…직장인 울리는 ETF 등 광고 ‘확’ 뜯어고친다",
+     "link": "https://www.mk.co.kr/news/economy/12241142",
+     "pubDate": "2026-12-23T03:25:40.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "[속보] 미래기금 39조원 투자 개시…내년 말 여유자금 129조원 전망",
+     "link": "https://www.mk.co.kr/news/economy/12241134",
+     "pubDate": "2026-12-23T02:57:07.000Z",
+     "n": 2,
+     "score": 3
+    },
+    {
+     "title": "청년만 빌릴 수 있는 새희망홀씨 나왔다…청년 대출 문턱 낮춘 KB",
+     "link": "https://www.mk.co.kr/news/economy/12241124",
+     "pubDate": "2026-12-23T02:35:32.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
+     "link": "https://www.mk.co.kr/news/economy/12241099",
+     "pubDate": "2026-12-23T02:11:51.000Z",
+     "n": 3,
+     "score": 8.5
+    },
+    {
+     "title": "명패 바닥에 내던진 한은 직원들…“정부의 꼼수, 이제 전쟁이다”",
+     "link": "https://www.mk.co.kr/news/economy/12241081",
+     "pubDate": "2026-12-23T02:04:28.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "“한 푼도 안 낸다고?”…서금원 찾은 청년에 ‘무료 실손보험’",
+     "link": "https://www.mk.co.kr/news/economy/12241059",
+     "pubDate": "2026-12-23T01:42:44.000Z",
+     "n": 1,
+     "score": 0
+    },
     {
      "title": "[속보] 새마을금고→대구·마사회→경북·공항공사→충북",
      "link": "https://www.mk.co.kr/news/economy/12241027",
@@ -524,8 +567,8 @@
      "title": "국민소득 5만달러 시대 열리나…환율 1388.7원 밑돌면 돌파",
      "link": "https://www.mk.co.kr/news/economy/12240877",
      "pubDate": "2026-12-22T21:52:25.000Z",
-     "n": 3,
-     "score": 8.5
+     "n": 2,
+     "score": 7.5
     },
     {
      "title": "“로또 1등 됐는데 은행 가기 무섭네요”…이제 온라인 수령도 가능해진다",
@@ -549,15 +592,15 @@
      "score": 0
     },
     {
-     "title": "“알바보다 못 번다” 위기의 자영업자들 … 이달에 꼭 챙겨야 할 혜택은",
-     "link": "https://www.mk.co.kr/news/economy/12240440",
+     "title": "신탁 전문가가 뜯어본 버핏의 유언장 … “한국선 절대 안 되는 게 있네” [버핏의 유언장②]",
+     "link": "https://www.mk.co.kr/news/economy/12240488",
      "pubDate": "2026-12-22T20:00:00.000Z",
      "n": 1,
      "score": 0
     },
     {
-     "title": "신탁 전문가가 뜯어본 버핏의 유언장 … “한국선 절대 안 되는 게 있네” [버핏의 유언장②]",
-     "link": "https://www.mk.co.kr/news/economy/12240488",
+     "title": "“알바보다 못 번다” 위기의 자영업자들 … 이달에 꼭 챙겨야 할 혜택은",
+     "link": "https://www.mk.co.kr/news/economy/12240440",
      "pubDate": "2026-12-22T20:00:00.000Z",
      "n": 1,
      "score": 0
@@ -580,8 +623,8 @@
      "title": "반도체로 번 돈, 50조 풀어 양극화 해소",
      "link": "https://www.mk.co.kr/news/economy/12240627",
      "pubDate": "2026-12-22T08:45:54.000Z",
-     "n": 4,
-     "score": 11.8
+     "n": 2,
+     "score": 3.8
     },
     {
      "title": "\"소비·고용 늘어날 것\"… 성장률 전망치 높였다",
@@ -602,7 +645,7 @@
      "link": "https://www.mk.co.kr/news/economy/12240597",
      "pubDate": "2026-12-22T08:42:27.000Z",
      "n": 2,
-     "score": 3
+     "score": 5
     },
     {
      "title": "'주거 사다리' 공공임대 … 연소득 1억 부부도 입주 기회",
@@ -770,84 +813,84 @@
      "link": "https://www.mk.co.kr/news/economy/12240196",
      "pubDate": "2026-12-22T03:33:55.000Z",
      "n": 2,
-     "score": 5
+     "score": 3
     },
     {
      "title": "내리막에서 턴하지 못하는 한국기업 [김인수칼럼]",
      "link": "https://www.mk.co.kr/news/columnists/12240185",
      "pubDate": "2026-12-22T03:08:26.000Z",
      "n": 1,
-     "score": 0.8
+     "score": -0.7
     },
     {
      "title": "북한보다도 ‘일할 사람’ 없다...인구 2배 대한민국의 현주소",
      "link": "https://www.mk.co.kr/news/economy/12240119",
      "pubDate": "2026-12-22T03:00:00.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "신진작가 키우고 갤러리 열고…예술에 공들이는 은행들",
      "link": "https://www.mk.co.kr/news/economy/12240127",
      "pubDate": "2026-12-22T02:20:15.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "“국가시책 흔들지 말라” 대통령 이어 靑도 압박…한은 지방이전, 23일 분수령",
      "link": "https://www.mk.co.kr/news/economy/12240116",
      "pubDate": "2026-12-22T02:11:42.000Z",
      "n": 1,
-     "score": 2.5
+     "score": 1
     },
     {
      "title": "“돈 준다는데도 싫다” 이유가…김민석 꺼낸 ‘국민배당’에 등 돌린 2030",
      "link": "https://www.mk.co.kr/news/politics/12240113",
      "pubDate": "2026-12-22T02:08:09.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "정부, 올해 3.8%·내년 3.9% 성장 제시…민생 회복에 50조원 투입",
      "link": "https://www.mk.co.kr/news/economy/12240100",
      "pubDate": "2026-12-22T02:01:20.000Z",
      "n": 2,
-     "score": 3
+     "score": 1.5
     },
     {
      "title": "월세 117만원까지 세액공제...내년 주거지원 문턱 확 낮춘다",
      "link": "https://www.mk.co.kr/news/economy/12240081",
      "pubDate": "2026-12-22T01:38:40.000Z",
      "n": 1,
-     "score": 1.5
+     "score": 0
     },
     {
      "title": "[속보] 정부, 내년 성장률 3.9% 전망…1.7%포인트 상향",
      "link": "https://www.mk.co.kr/news/economy/12240076",
      "pubDate": "2026-12-22T01:34:29.000Z",
      "n": 1,
-     "score": 2.5
+     "score": 1
     },
     {
      "title": "급할 때 100만원 빌리세요…10년 나눠 갚는 ‘민생지킴크레딧’ 나온다 [2027년 경제정책방향]",
      "link": "https://www.mk.co.kr/news/economy/12240073",
      "pubDate": "2026-12-22T01:33:44.000Z",
      "n": 1,
-     "score": 1.5
+     "score": 0
     },
     {
      "title": "공공기관 청년채용 확대하고 ‘역량개발 크레딧’ 5년마다 지급…239만명 일자리 대책 [2027년 경제정책방향]",
      "link": "https://www.mk.co.kr/news/economy/12240072",
      "pubDate": "2026-12-22T01:33:32.000Z",
      "n": 1,
-     "score": 1.5
+     "score": 0
     },
     {
      "title": "‘한국판 뉴럴링크’에 4056억 투자…반도체·AI에 2.5조 보증 [2027년 경제정책방향]",
      "link": "https://www.mk.co.kr/news/economy/12240068",
      "pubDate": "2026-12-22T01:33:10.000Z",
      "n": 1,
-     "score": 1.5
+     "score": 0
     },
     {
      "title": "가산금리 내린 만큼 우대금리 깎았다…웃지 못한 대출자",
@@ -887,11 +930,18 @@
    ],
    "tops": [
     {
-     "title": "“뭐가 삼다수야?”…편의점서 파는 무라벨 생수병, 소비자들 ‘혼란’",
-     "link": "https://www.mk.co.kr/news/business/12240742",
-     "pubDate": "2026-12-22T12:58:33.000Z",
-     "n": 1,
-     "score": 2
+     "title": "국민소득 5만달러 시대 열리나 … 환율 1388.7원 밑돌면 돌파",
+     "link": "https://www.mk.co.kr/news/economy/12240877",
+     "pubDate": "2026-12-22T21:52:25.000Z",
+     "n": 2,
+     "score": 7.5
+    },
+    {
+     "title": "노인 일자리 130만개까지 늘린다 … 활동비 인상도 검토",
+     "link": "https://www.mk.co.kr/news/economy/12240597",
+     "pubDate": "2026-12-22T08:42:27.000Z",
+     "n": 2,
+     "score": 5
     },
     {
      "title": "산업용 전기료 깎는 대신…가정용 조정하나",
@@ -899,18 +949,11 @@
      "pubDate": "2026-12-22T08:39:14.000Z",
      "n": 1,
      "score": 2
-    },
-    {
-     "title": "소비재도 K전략품목…중기 수출 18% 견인",
-     "link": "https://www.mk.co.kr/news/business/12240518",
-     "pubDate": "2026-12-22T08:18:42.000Z",
-     "n": 1,
-     "score": 4.5
     }
    ],
    "topsFrom": "page",
    "added": 47,
-   "kept": 8
+   "kept": 14
   },
   {
    "id": "chosun",
@@ -918,6 +961,300 @@
    "home": "https://www.chosun.com/economy/",
    "via": "rss",
    "items": [
+    {
+     "title": "한은 “기준금리 0.75%포인트 올리면 2년 후 서울 아파트 가격 11%↓\"",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/5PUWSOAKJVD57OIPD3JJSYOAUM/",
+     "pubDate": "2026-12-23T03:19:29.000Z",
+     "n": 3,
+     "score": 8.5
+    },
+    {
+     "title": "원희룡 “86세대, 이제 넥타이 부대 될 때…청년들 세상 응원해야”",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/GRQTIOBXMIZTQODFGRSTSMBTGA/",
+     "pubDate": "2026-12-23T03:11:10.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "‘균형성장’ 내세운 2차 공공기관 이전…1차 뒤 수도권·지방 격차 더 커져",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/GM3DENRUMU4TENBUGU2GKYRVGE/",
+     "pubDate": "2026-12-23T03:01:40.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "주산연 “내년 상반기 서울 집값, 0.5% 하락” 전망… 전세는 年 3.7% 상승",
+     "link": "https://www.chosun.com/economy/real_estate/2026/12/23/XJXPZIKTP5EK3O5J7AOPQ2MQ6I/",
+     "pubDate": "2026-12-23T03:00:00.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "신규 ETF 유튜브 광고도 사전심사…당국, 금융투자업계 ‘뒷광고’ 관리 강화",
+     "link": "https://www.chosun.com/economy/stock-finance/2026/12/23/GA3TGODGG4ZTIMJTMQZGKNBYMU/",
+     "pubDate": "2026-12-23T03:00:00.000Z",
+     "n": 2,
+     "score": 3
+    },
+    {
+     "title": "내년 바이오·의료 R&D에 8736억원… 전년比 15% 확대",
+     "link": "https://www.chosun.com/economy/science/2026/12/23/MJRTOMBXGU2DIYLGHBTDMM3CMY/",
+     "pubDate": "2026-12-23T03:00:00.000Z",
+     "n": 1,
+     "score": 0.8
+    },
+    {
+     "title": "고준위 방폐물 관리 기본계획 확정… 5년간 2조5149억원 이상 투입",
+     "link": "https://www.chosun.com/economy/science/2026/12/23/HBTGMOLFGA2TMYJTGAYGEZRVGE/",
+     "pubDate": "2026-12-23T03:00:00.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "의료용 마약류 처방 때 의약품안전사용정보시스템 확인 의무화…24일부터",
+     "link": "https://www.chosun.com/economy/science/2026/12/23/G5SGMNBXG5QTCMBYGFTDMZJQHA/",
+     "pubDate": "2026-12-23T03:00:00.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "공정위, ‘부당지원 혐의’ 대우학원·트리메디칼 제재키로",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/MJQTKMZXGEZTSNJTGY3WCNBYGU/",
+     "pubDate": "2026-12-23T03:00:00.000Z",
+     "n": 2,
+     "score": 4.5
+    },
+    {
+     "title": "대한항공·에어부산 운항 신뢰성 ‘매우 우수’… 트리니티 국내선은 한 단계 하락",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/HFRDIMLEGZQTQMBUMRRWIMJXGU/",
+     "pubDate": "2026-12-23T02:52:51.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "국힘, 본회의 안건 8건 모두 필리버스터…연말까지 여야 대치 지속",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/MEYDGZRZGUZDSYZVGEYWEZBUGY/",
+     "pubDate": "2026-12-23T02:51:29.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "공공기관 떠난 수도권 땅에는 주택 공급... “내년 2분기 계획 마련”",
+     "link": "https://www.chosun.com/economy/real_estate/2026/12/23/3MZFHVTP7FC5XKYEPUVQQQGII4/",
+     "pubDate": "2026-12-23T02:39:45.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "마사회 본사만 경북行…과천 9800가구 공급, 경마장 이전에 달려",
+     "link": "https://www.chosun.com/economy/real_estate/2026/12/23/AZINQDDB7VBOXKPMISHWB6TAGM/",
+     "pubDate": "2026-12-23T02:37:29.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "[단독] 정부, AI 기업 자체 축적 데이터도 ‘회계상 자산’ 인정 추진",
+     "link": "https://www.chosun.com/economy/industry-company/2026/12/23/MU2DANRSMFSDGYTDMU3GGYRSGE/",
+     "pubDate": "2026-12-23T02:30:00.000Z",
+     "n": 1,
+     "score": 3.3
+    },
+    {
+     "title": "철도 시공 넘어 운영까지… 한국 인프라 역사 함께한 두산건설",
+     "link": "https://www.chosun.com/economy/real_estate/2026/12/23/HA4DIODDHBSDOMJVG5SDSM3FMY/",
+     "pubDate": "2026-12-23T02:22:10.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "美의회 반도체 수출통제 후폭풍... EU·日 반발, 中 보복 경고…트럼프 ‘고심’",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/23/UEDG2PVMTRC7DC2E4IUI3O5GUY/",
+     "pubDate": "2026-12-23T02:18:13.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "노션·오픈AI “2027년 기업 AI 경쟁력, 업무 맥락 관리가 관건”",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/23/GU2TGMJZMZTGGZJYHE3WMNLGGI/",
+     "pubDate": "2026-12-23T02:13:01.000Z",
+     "n": 1,
+     "score": -2.2
+    },
+    {
+     "title": "피클 1000억 투자 유치했지만...“수익성 입증이 관건”",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/23/S25CAD26JRH2ZMXJLBCJQWFS3Y/",
+     "pubDate": "2026-12-23T02:12:22.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "[일문일답] 국토장관 “한은, 公이전 의견 제출…지방이전 인지해”",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/GJRWGM3GG43TANBZGYZGENDFGY/",
+     "pubDate": "2026-12-23T02:11:27.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "中 조선소 증설 러시… 설 자리 좁아지는 韓",
+     "link": "https://www.chosun.com/economy/industry-company/2026/12/23/ME3DGZLDGM4DAOJYHBSWIZLCMM/",
+     "pubDate": "2026-12-23T02:09:36.000Z",
+     "n": 1,
+     "score": 0.8
+    },
+    {
+     "title": "[2026 증시 결산] ② 한 눈에 보는 ’롤러코스피’ 기록",
+     "link": "https://www.chosun.com/economy/stock-finance/2026/12/23/GRSWCNZRG4ZGCNLEGNQWIY3EGY/",
+     "pubDate": "2026-12-23T02:08:31.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "공공기관 이전 직원에 月 최대 90만원… 특공 빠지고 전용 임대주택 공급",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/GM4TCMRRGEZWENRRMIZGIZRTGI/",
+     "pubDate": "2026-12-23T02:07:57.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "내년 공공기관 인건비 3.9% 인상… 통폐합 기관 직원 최대 480만원 수당",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/MY4DKNDBGI2TEY3BMM3WGOJZG4/",
+     "pubDate": "2026-12-23T02:07:15.000Z",
+     "n": 3,
+     "score": 7.5
+    },
+    {
+     "title": "AI스페라, 정보보호 국제표준 ‘ISO 27001’ 인증 획득…“해외 사업 확대 속도”",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/23/GZRDENBQGIYTGMBRGYZWKNBUME/",
+     "pubDate": "2026-12-23T02:05:18.000Z",
+     "n": 1,
+     "score": 0.8
+    },
+    {
+     "title": "시흥 4구역, 최고 30층 2530가구 대단지로 공공 재개발",
+     "link": "https://www.chosun.com/economy/real_estate/2026/12/23/GZQTGZDEGNSGCMLCME2GIYJRMQ/",
+     "pubDate": "2026-12-23T02:04:38.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "3개월 이상 공실인 공공임대주택, 무주택자 누구에게나 입주 기회 열린다",
+     "link": "https://www.chosun.com/economy/real_estate/2026/12/23/EP6VBPP2QRC3HJMOWKDEJA44EM/",
+     "pubDate": "2026-12-23T02:00:00.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "서울 전월세 1년 만에 8.7% 올라... 금리 인상에 매매가 상승폭은 둔화",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/GJQTIMJYGVSTQMZYMNSDEYLDGY/",
+     "pubDate": "2026-12-23T02:00:00.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "정부, 2035년까지 물류산업 AI 활용률 25.1%→70%로 높인다",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/GJQWIOBWHFRWEZRZHBRWKN3DHA/",
+     "pubDate": "2026-12-23T02:00:00.000Z",
+     "n": 1,
+     "score": 0.8
+    },
+    {
+     "title": "김진일 금통위원 “이자 부담 커진 취약계층에 재정으로 선별 지원해야”",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/GNRDQMLBG4YTKMLGHAYGCZJSGY/",
+     "pubDate": "2026-12-23T02:00:00.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "반도체 호황에도 ‘3년 연속 이자 감당 못한 기업’ 비중 역대 최고",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/GJQWEYZXGNTGMZBWMEYTSMLDGY/",
+     "pubDate": "2026-12-23T02:00:00.000Z",
+     "n": 1,
+     "score": 0.8
+    },
+    {
+     "title": "한은 “글로벌 국채금리, 내년에도 높을 전망... 주가 급등락 가능성”",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/G5RGMMDBGJSTGYJZGJSDOYRXGU/",
+     "pubDate": "2026-12-23T02:00:00.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "한은 “자영업자 이자부담 年 150만원 증가... 다중채무 등 부실 위험”",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/MU4TSZRRGZQTEMJXMEZTCM3GG4/",
+     "pubDate": "2026-12-23T02:00:00.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "한은 “AI 해킹, 다수 금융기관 공격 가능... 신뢰 저하·자금 유출 우려”",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/MU3DQZRUHEZWKMLGGZSWKYRZGA/",
+     "pubDate": "2026-12-23T02:00:00.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "SKT, 싱텔과 6G 기술 협력 3년 연장… 자율 네트워크 실증·신규 서비스 발굴",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/23/MIYTGY3GGA3DSNRWMU3DSZJQGE/",
+     "pubDate": "2026-12-23T01:58:37.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "한은 이전 발표에 ‘경제수도 서울’ 또 언급한 정부…“한은과 긴밀히 협의” 단서",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/FL23LIRJEFFSBG2V3RSTCZPEZ4/",
+     "pubDate": "2026-12-23T01:56:24.000Z",
+     "n": 2,
+     "score": 5.5
+    },
+    {
+     "title": "대한항공, 내년 2월부터 인천~기타큐슈 매일 운항",
+     "link": "https://www.chosun.com/economy/industry-company/2026/12/23/GIYWKZDBHBRGKYLFHE3TQNBVGU/",
+     "pubDate": "2026-12-23T01:51:34.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "서울보증보험, 부산 간다…공공기관 이전 유탄 맞은 금융기관",
+     "link": "https://www.chosun.com/economy/realty/realestate_news/2026/12/23/GI2DMMZSGM2DAMTEMRSDCYRSGM/",
+     "pubDate": "2026-12-23T01:48:10.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "중기부 산하 5개 기관 지방 이전…한국벤처투자 대전, 한유원·공영홈쇼핑 진주로",
+     "link": "https://www.chosun.com/economy/smb-venture/2026/12/23/GU4DAYLEGE4DGZTBMRSWMMRTGQ/",
+     "pubDate": "2026-12-23T01:47:34.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "KIC·공제회 노조, 전북 이전 결정 반발… “원점서 재검토해야”",
+     "link": "https://www.chosun.com/economy/stock-finance/2026/12/23/GVQWMNJWMNRDONZYMJQTEZRSMY/",
+     "pubDate": "2026-12-23T01:45:10.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "최민희 명패 뺀 與 최고위…친청계 “김민석은 더 무거운 징계해야”",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/GJRDSOBZMQYTAYTDGRRTKZBWGY/",
+     "pubDate": "2026-12-23T01:44:58.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "엔씨, 북미서 ‘아이온’ 17년 만에 서비스 종료",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/23/GI2GINLEGMYTOYRRMU2DCMLEGM/",
+     "pubDate": "2026-12-23T01:43:29.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "증권사 마음대로 계약 해지, 마일리지 일방 종료 막는다...공정위, 금융투자 36개 불공정 약관 시정요청",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/ZDEEBD62HJDXDAXAHG5ZMCJ2ME/",
+     "pubDate": "2026-12-23T01:39:35.000Z",
+     "n": 2,
+     "score": 4.5
+    },
     {
      "title": "사소한 오류에 ‘폭주’하는 AI 에이전트…신상 털기까지 나섰다",
      "link": "https://www.chosun.com/economy/science/2026/12/23/AMQ5I2NW3VF2RATGLQT5TOOPXU/",
@@ -950,8 +1287,8 @@
      "title": "한은 세종 이전, 농협중앙회 전북行 ... 공공기관 174곳 지방 간다",
      "link": "https://www.chosun.com/economy/real_estate/2026/12/23/EVPD6K2NZNDOBGNFKYLJ7FGGW4/",
      "pubDate": "2026-12-23T01:00:00.000Z",
-     "n": 1,
-     "score": 2.5
+     "n": 2,
+     "score": 7.5
     },
     {
      "title": "GA협회, 당국 ‘수수료 상한’ 규제 공정위에 민원 제기 검토",
@@ -1104,8 +1441,8 @@
      "title": "롯데웰푸드, ‘노사공동협의체’ 출범… “노사 소통 강화”",
      "link": "https://www.chosun.com/economy/market_trend/2026/12/23/GNRGMZLBMQ4DSMZSHA2GCMBWGQ/",
      "pubDate": "2026-12-23T00:26:38.000Z",
-     "n": 1,
-     "score": 0
+     "n": 2,
+     "score": 3
     },
     {
      "title": "'부동산 투자왕' 된 K뷰티 신화...영리치의 결혼과 투자",
@@ -1167,8 +1504,8 @@
      "title": "아틀라스가 배웅하는 로보택시… 현대차그룹, CES 전 모셔널 알린다",
      "link": "https://www.chosun.com/economy/industry-company/2026/12/23/MVSGCMJUGFSDON3DMFRTKNRXG4/",
      "pubDate": "2026-12-23T00:18:26.000Z",
-     "n": 1,
-     "score": 0
+     "n": 2,
+     "score": 3
     },
     {
      "title": "바디프랜드, 최근 10년간 의료기기 특허 1172건 출원",
@@ -1216,8 +1553,8 @@
      "title": "[특징주] 식품 제조사 엠디에스코리아, 코스닥 입성 첫날 ‘따블’",
      "link": "https://www.chosun.com/economy/stock-finance/2026/12/23/GQ3TKMJUGM3WKYZYMU2DGYZYGY/",
      "pubDate": "2026-12-23T00:08:15.000Z",
-     "n": 1,
-     "score": 1.5
+     "n": 2,
+     "score": 4.5
     },
     {
      "title": "삼성바이오로직스, 유럽 제약사 위탁생산 계약 282억원 증액",
@@ -1232,317 +1569,9 @@
      "pubDate": "2026-12-23T00:02:01.000Z",
      "n": 1,
      "score": 0.8
-    },
-    {
-     "title": "삼성전자 서울 R&D 캠퍼스, 국내 첫 스마트빌딩 최고 등급 획득",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/23/HE4DANJXMMZDOMBTGAYTSMLCME/",
-     "pubDate": "2026-12-22T23:59:44.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "비트코인, 美 증시 하락에도 6% 급등… 4만8000달러선 근접",
-     "link": "https://www.chosun.com/economy/stock-finance/2026/12/23/GFRWEZDDGBSWKZLBMNTDSNBTMU/",
-     "pubDate": "2026-12-22T23:59:05.000Z",
-     "n": 1,
-     "score": 2.5
-    },
-    {
-     "title": "연말 급전 수요는 느는데… 마이너스통장 금리 연 8% 육박",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/KRZ45OAAQBFAHJRBY2W3IEIGTA/",
-     "pubDate": "2026-12-22T23:58:31.000Z",
-     "n": 1,
-     "score": 2.5
-    },
-    {
-     "title": "유럽 전기 밴 1위 찍은 PV5, 글로벌 누적 판매량 7만대 돌파",
-     "link": "https://www.chosun.com/economy/industry-company/2026/12/23/GVTGEOBRMJSTGMRUHEYDGY3DGU/",
-     "pubDate": "2026-12-22T23:55:53.000Z",
-     "n": 2,
-     "score": 3
-    },
-    {
-     "title": "리브스메드 수술로봇 ‘스타크’ 허가 지연…“임상자료 확보해 재신청\"",
-     "link": "https://www.chosun.com/economy/science/2026/12/23/GJSGCYLBGQZTENZXGMYGEZTEGQ/",
-     "pubDate": "2026-12-22T23:55:49.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "호반그룹, 육군 3군단에 후원물품 전달",
-     "link": "https://www.chosun.com/economy/real_estate/2026/12/23/MQ3TMMRWMVRWINZZGJQWMNRVMI/",
-     "pubDate": "2026-12-22T23:55:22.000Z",
-     "n": 2,
-     "score": 3
-    },
-    {
-     "title": "오리온, K-스낵에 ‘찍먹’ 문화 접목… 현지 맞춤 소스 확대",
-     "link": "https://www.chosun.com/economy/market_trend/2026/12/23/GQZGMNTGGM2TKN3CGVSTQNJZMI/",
-     "pubDate": "2026-12-22T23:53:11.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "식약처, 첨단 바이오의약품 가이드라인 16종 마련…개발·허가 기준 구체화",
-     "link": "https://www.chosun.com/economy/science/2026/12/23/MM4TQOBZGFRGEYJSMVSTOOJUMQ/",
-     "pubDate": "2026-12-22T23:49:24.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
-     "title": "유진투자證 “삼성중공업, 고선가 수주 효과 2028년까지…FLNG·FDC로 성장 동력 확보”",
-     "link": "https://www.chosun.com/economy/stock-finance/2026/12/23/MUYTAYJUHFSTMNRQHEZTSZRXGQ/",
-     "pubDate": "2026-12-22T23:47:48.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "반도체 호황에 내년 1인당 GDP 5만달러 가능성… 원화 강세 전제",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/D36KUIGYNFA2LCHLCES4ZHN32M/",
-     "pubDate": "2026-12-22T23:45:52.000Z",
-     "n": 1,
-     "score": 2.5
-    },
-    {
-     "title": "국장 약세에 미장으로 몰려가는 개미들...변동성 피해 ‘파킹형 ETF’도 인기",
-     "link": "https://www.chosun.com/economy/money/2026/12/23/TTJ2FNTPPBFGJD72UXCWIIZTRU/",
-     "pubDate": "2026-12-22T23:42:00.000Z",
-     "n": 1,
-     "score": 1.5
-    },
-    {
-     "title": "유안타證 “LG, 실적 성장과 주주환원 재원 확보… 목표가 12만6000원으로 상향”",
-     "link": "https://www.chosun.com/economy/stock-finance/2026/12/23/HA4GCOJZMFSWKNLEGJSTMYRQHE/",
-     "pubDate": "2026-12-22T23:40:56.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
-     "title": "정부, 보건의료 유망기술 30개 선정…내년 R&D 2.5兆 투입",
-     "link": "https://www.chosun.com/economy/science/2026/12/23/GUYDSNJTGY2DCODEGBSDIMZZGA/",
-     "pubDate": "2026-12-22T23:36:56.000Z",
-     "n": 1,
-     "score": -3
-    },
-    {
-     "title": "“사흘 뒤면 서버비 떨어집니다. 일감 좀 없나요”… 철학자에게 구직 메일 보낸 AI",
-     "link": "https://www.chosun.com/economy/int_economy/2026/12/23/FJFL3PNHOBEKBO3SL2WWTQJDI4/",
-     "pubDate": "2026-12-22T23:35:25.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
-     "title": "현대차證 “한국타이어앤테크놀로지, EU 상계관세 확정… 목표가 8만3000원으로 상향”",
-     "link": "https://www.chosun.com/economy/stock-finance/2026/12/23/HA3DIYTEHAYWKMRYMFTGINJXMU/",
-     "pubDate": "2026-12-22T23:33:07.000Z",
-     "n": 1,
-     "score": 1.5
-    },
-    {
-     "title": "스페이스X, 사상 첫 1·2단 로켓 ‘더블 캐치’ 성공…완전 재사용 시대 성큼",
-     "link": "https://www.chosun.com/economy/science/2026/12/23/GZRC3SYLY5CNZL2ZFYOXSOEBQY/",
-     "pubDate": "2026-12-22T23:23:10.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "명품 시계 롤렉스마저… 韓고객 이름·생년월일·주소 유출",
-     "link": "https://www.chosun.com/economy/market_trend/2026/12/23/GM2TSYZZMU3TENRYMY2DIYTDHE/",
-     "pubDate": "2026-12-22T23:22:44.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "다방, 월세 카드 결제 서비스… 집주인 동의 없어도 최대 6개월 무이자 할부 가능",
-     "link": "https://www.chosun.com/economy/real_estate/2026/12/23/HBTGIY3FGBRGINBRMVSWKYTDGE/",
-     "pubDate": "2026-12-22T23:21:33.000Z",
-     "n": 1,
-     "score": 1.5
-    },
-    {
-     "title": "연말 주식 매매 전략… 배당·대주주 마감은 28일, 해외주식은 손익 합산 과세",
-     "link": "https://www.chosun.com/economy/stock-finance/2026/12/23/ZUL3DCKDUZA6XLQOQFMBAUR6UQ/",
-     "pubDate": "2026-12-22T23:20:00.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "정부, 서민금융 지원에 한은 발권력 활용도 검토",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/EUCTWZMC6BBLHI7LGC6XWY2E2Q/",
-     "pubDate": "2026-12-22T23:14:46.000Z",
-     "n": 3,
-     "score": 8.5
-    },
-    {
-     "title": "아이텍, 넥스플렉스 인수 위한 유상증자 ‘난항’... 대출 카드까지 만지작",
-     "link": "https://www.chosun.com/economy/stock-finance/2026/12/23/GYZTQN3GHBTGGMTGMY4TGODCGE/",
-     "pubDate": "2026-12-22T23:00:00.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
-     "title": "코스맥스, 내년 연 42억개 생산체제 구축… 국내외 공장 증설",
-     "link": "https://www.chosun.com/economy/market_trend/2026/12/23/GJSDMNRZMQ4GMOBQGE4GGYJXG4/",
-     "pubDate": "2026-12-22T23:00:00.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "하나證 “아시아나 품은 대한항공, 내년 영업익 53% 증가 전망…목표가 상향”",
-     "link": "https://www.chosun.com/economy/stock-finance/2026/12/23/GE2TQZRRMQYTGZLBMRRDCOBZGA/",
-     "pubDate": "2026-12-22T22:54:53.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "살림살이 걱정은 커졌는데 크리스마스 선물은 더 샀다… 美 소비의 두 얼굴",
-     "link": "https://www.chosun.com/economy/int_economy/2026/12/23/GBUTTRQ7OJDURNQV4PSJHDAE2E/",
-     "pubDate": "2026-12-22T22:48:28.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "젠슨 황 스캔들에 엔비디아 신용등급 강등… 美 반도체 규제에 中·유럽까지 동시 반발",
-     "link": "https://www.chosun.com/economy/int_economy/2026/12/23/JVAKZVX5ZBEXLAHK4FK7LRZWCI/",
-     "pubDate": "2026-12-22T22:26:11.000Z",
-     "n": 5,
-     "score": 14.5
-    },
-    {
-     "title": "[사이언스카페] 흰꼬리사슴도 밝으니, 루돌프 일자리 잃겠네",
-     "link": "https://www.chosun.com/economy/science/2026/12/23/GFQTEYZXHA4TGOLGHAZGCYZSMI/",
-     "pubDate": "2026-12-22T21:12:35.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "“첫 야간 거래 정점은 아시아 한낮, 기술적 문제 없었다”",
-     "link": "https://www.chosun.com/economy/stock-finance/2026/12/23/7HU4OABPRRFMHL6CKDXWM3GNGA/",
-     "pubDate": "2026-12-22T21:00:01.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "전자종이, 전자책 넘어 마트 가격표·자동차·옷까지… 돈 되는 ‘느린 화면’",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/23/6P4ERK7NLNAQTGHBJUGBPZG4OE/",
-     "pubDate": "2026-12-22T21:00:01.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
-     "title": "K바이오, 兆단위 계약 쏟아냈지만 기술수출 23조로 감소",
-     "link": "https://www.chosun.com/economy/science/2026/12/23/GKPYSMRDDRD3VKXNRWC3EHUKNA/",
-     "pubDate": "2026-12-22T21:00:01.000Z",
-     "n": 1,
-     "score": 4.5
-    },
-    {
-     "title": "AI 창작물에 저작권 있을까? 국회서 ‘머무르법’ 발의...AI 저작권 논란 지속",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/23/RTXXGYZXUNHHNKHP3YMSYETEWU/",
-     "pubDate": "2026-12-22T21:00:01.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
-     "title": "삼성전자, 12년 만에 헤드폰 출시 준비… 클립형·귀걸이형 이어폰까지 라인업 확대",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/23/GM2WENTCGJQTOZJWGVTDIMJYME/",
-     "pubDate": "2026-12-22T21:00:01.000Z",
-     "n": 1,
-     "score": -3
-    },
-    {
-     "title": "의료계 다시 부글부글…특사경 이어 비대면진료 놓고 정부와 대립",
-     "link": "https://www.chosun.com/economy/science/2026/12/23/HFSGCZBQGE3DSMRZMIYGGOBWHA/",
-     "pubDate": "2026-12-22T21:00:01.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "\"잠실까지 80분→45분\" 8호선 연장에 의정부역·고산·민락 들썩",
-     "link": "https://www.chosun.com/economy/realty/investment_trends/2026/12/23/MVSTCYRUGE3WKOLGGAYDINDGHA/",
-     "pubDate": "2026-12-22T21:00:00.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "대구서 0.6대 1 청약 참사, 포스코이앤씨 공사비 2천억도 못 받을 위기",
-     "link": "https://www.chosun.com/economy/realty/realestate_industry/2026/12/23/HEYDMZRZMZRGMOBWMIZTIYJUGU/",
-     "pubDate": "2026-12-22T21:00:00.000Z",
-     "n": 1,
-     "score": 1.5
-    },
-    {
-     "title": "반포124, 83억 주고도 분양 또 연기…서초구 '깜깜이' 보완에 주민들 분통",
-     "link": "https://www.chosun.com/economy/realty/apartment_sales/2026/12/23/GQ3TMMBQGM3GMZTDMU3WCMZXME/",
-     "pubDate": "2026-12-22T21:00:00.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "'1000억 교비 횡령' 사학 재벌의 말로…5만평 대학 캠퍼스가 흉물로",
-     "link": "https://www.chosun.com/economy/realty/realestate_news/2026/12/23/MRQTEZBQMRRTKYRVMIYGENBTGE/",
-     "pubDate": "2026-12-22T21:00:00.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "[단독] '6000억 매각 신화' 스타일난다 김소희, 성수동 빌딩 470억에 사들였다",
-     "link": "https://www.chosun.com/economy/realty/realestate_news/2026/12/23/MQ4DENJWME2TMMJYMI3TKYLCMY/",
-     "pubDate": "2026-12-22T21:00:00.000Z",
-     "n": 1,
-     "score": 2.5
-    },
-    {
-     "title": "한국인 전문직 비자 법안, 13년째 표류… 이번에도 폐기 수순",
-     "link": "https://www.chosun.com/international/us/2026/12/23/GGXYGTEIORHNRHLILP3LREMRXU/",
-     "pubDate": "2026-12-22T20:58:25.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "[단독] 에이닷올 -31%, 이음큐브 -75% ‘모두의 AI’ 이용자 수 큰 폭 감소",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/23/RY7YW2NSVVFYDOCRFLLHJVJFQE/",
-     "pubDate": "2026-12-22T20:00:00.000Z",
-     "n": 1,
-     "score": 3.3
-    },
-    {
-     "title": "[단독] 하이닉스, 실리콘밸리에 AI용 반도체 검증 시설 구축한다",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/23/FGJDDVIMDJHA7NNDFTCQY43ISI/",
-     "pubDate": "2026-12-22T20:00:00.000Z",
-     "n": 1,
-     "score": 3.3
-    },
-    {
-     "title": "가정용 전기요금, 내년 상반기 인상 추진",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/SRYTNXGK25ALVIT3VXHBN6BMNQ/",
-     "pubDate": "2026-12-22T15:45:00.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "새해 3대 민생 프로젝트에 50조 투입",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/UPZ46MOK25H5FLOJSXF3I24U7I/",
-     "pubDate": "2026-12-22T15:45:00.000Z",
-     "n": 4,
-     "score": 11.8
-    },
-    {
-     "title": "수천억 낸 특권층에만 미공개 첨단 AI 서비스… ‘AI 계급 사회’ 열린다",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/23/GAWACRNKYJGA5A7ZVSMB4U3PVI/",
-     "pubDate": "2026-12-22T15:43:00.000Z",
-     "n": 1,
-     "score": 0.8
     }
    ],
    "tops": [
-    {
-     "title": "兆단위 계약 쏟아낸 K바이오 기술수출 23조로 16% 감소",
-     "link": "https://www.chosun.com/economy/science/2026/12/23/GKPYSMRDDRD3VKXNRWC3EHUKNA/",
-     "pubDate": "2026-12-22T05:36:13.673Z",
-     "n": 1,
-     "score": 4.5
-    },
     {
      "title": "\"AI 버블 아직은 이르다 내년에도 반도체가 주도\"",
      "link": "https://www.chosun.com/economy/money/2026/12/22/BQZWCCTUKBDC5ITGBHHRGJAH7Q/",
@@ -1566,16 +1595,227 @@
    "id": "donga",
    "name": "동아일보",
    "home": "https://www.donga.com/news/Economy",
+   "via": "rss",
    "items": [
+    {
+     "title": "차량용 부품 다듬어 우주 찍었다…LG이노텍, 지구 촬영 첫 성공",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135253957/1",
+     "pubDate": "2026-12-23T03:16:26.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "청사진 넘어 실제 차량 구현으로… 현대차그룹, ‘Pleos 27’ 참가자 모집",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135253945/1",
+     "pubDate": "2026-12-23T03:14:24.000Z",
+     "n": 1,
+     "score": -3
+    },
+    {
+     "title": "한은 노조 “중앙은행 욕보였다, 꼼수 정부와 전면전”…세종이전 반발",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135253706/1",
+     "pubDate": "2026-12-23T02:59:00.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "GS건설, 사회공헌 20주년 맞아 아동·복지기관 관계자 초청 공연",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135253885/1",
+     "pubDate": "2026-12-23T02:44:20.000Z",
+     "n": 2,
+     "score": 3.5
+    },
+    {
+     "title": "우리자산신탁, 부산 해운대2구역 통합재건축 예비사업시행자 지정",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135253863/1",
+     "pubDate": "2026-12-23T02:42:45.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "술·담배 살때 나이 확인 어떻게? 모바일 신분증-휴대폰 인증",
+     "link": "https://www.donga.com/news/Society/article/all/20261223/135253450/1",
+     "pubDate": "2026-12-23T02:15:00.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "LG전자 플래그십 D5, 새해 입주·이사 고객 대상 리빙페어 개최",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135253289/1",
+     "pubDate": "2026-12-23T02:09:00.000Z",
+     "n": 1,
+     "score": -3
+    },
+    {
+     "title": "HK이노엔, 中서 기술도입한 비만치료제 신속심사 대상 지정…2027년 허가 신청 목표",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135253658/1",
+     "pubDate": "2026-12-23T02:07:44.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "엔비디아, 역대 최대 실적에도 신용등급 ‘AA-’로 강등…추가 하향 가능성도",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135253185/1",
+     "pubDate": "2026-12-23T02:02:00.000Z",
+     "n": 4,
+     "score": 13.5
+    },
+    {
+     "title": "[네이버 커머스 승부수①]자체망 키운 쿠팡, 연대 넓힌 네이버…배송·물류판 두가지 해법",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135253456/1",
+     "pubDate": "2026-12-23T01:55:00.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "집·차 사겠다는 미국인 줄었다…중간선거 후 살아난 소비심리 ‘급랭’",
+     "link": "https://www.donga.com/news/Inter/article/all/20261223/135253411/1",
+     "pubDate": "2026-12-23T01:52:41.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "신한은행, 방위산업 ‘수출 경쟁력’ 돕는다…2040억 규모 특별보증 지원",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135253387/1",
+     "pubDate": "2026-12-23T01:52:27.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "해외직구 화장품 5개 중 1개꼴 안전기준 미달…흑채서 미생물 기준치 2만 배 검출",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135253239/2",
+     "pubDate": "2026-12-23T01:51:09.000Z",
+     "n": 1,
+     "score": 2
+    },
+    {
+     "title": "“손님 오면 정돈부터 한다”…한국인, 31개국중 1위",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135253346/1",
+     "pubDate": "2026-12-23T01:51:02.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "홍대서 ‘옆집’ 된 올리브영·무신사…입점 신경전, 양측 입장은?",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135252780/2",
+     "pubDate": "2026-12-23T01:50:58.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "아임웹, 오픈AI ‘닷츠’ 협력사 참여…자사몰 상품 탐색 지원",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135253244/1",
+     "pubDate": "2026-12-23T01:48:00.000Z",
+     "n": 1,
+     "score": -2.2
+    },
+    {
+     "title": "로봇 400대가 24시간 설거지 연습…한 대의 실수를 모두가 배운다",
+     "link": "https://www.donga.com/news/Physical AI/article/all/20261223/135253117/2",
+     "pubDate": "2026-12-23T01:34:00.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "‘광교 자연앤 센트레빌’ 전용 84㎡ 오늘(23일)까지 정당계약…59㎡는 내년 1월 25~27일",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135252955/1",
+     "pubDate": "2026-12-23T01:18:00.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "한은 세종, 농협 전북 간다…공공기관 174곳 지방 이전",
+     "link": "https://www.donga.com/news/Politics/article/all/20261223/135252942/1",
+     "pubDate": "2026-12-23T01:14:00.000Z",
+     "n": 2,
+     "score": 7.5
+    },
+    {
+     "title": "포스코인터내셔널, 인니 해상 가스전 3곳 품는다…英 하버에너지 보유 광구 지분 1600억 원에 인수",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135252990/1",
+     "pubDate": "2026-12-23T01:09:19.000Z",
+     "n": 1,
+     "score": 0.8
+    },
+    {
+     "title": "50세 이상 ‘고참’ 2030년까지 250만명 일터 떠난다…“후임 서둘러 키워야”",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135252973/1",
+     "pubDate": "2026-12-23T01:07:04.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "“퇴직금 대신 퇴직연금으로”…15년 만에 퇴직급여제도 개편 속도",
+     "link": "https://www.donga.com/news/Society/article/all/20261223/135252958/1",
+     "pubDate": "2026-12-23T01:06:36.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "담소, 겨울 신메뉴 ‘얼큰 순대국’ 출시…직영점서 우선 판매",
+     "link": "https://www.donga.com/news/Economy/article/all/20261222/135248717/1",
+     "pubDate": "2026-12-23T01:00:00.000Z",
+     "n": 1,
+     "score": -3
+    },
+    {
+     "title": "600㎏ 들고 두발로 걷는다…‘키 290㎝’ 슈퍼로봇 공개",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135252869/1",
+     "pubDate": "2026-12-23T00:59:02.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "엔젤스헤이븐, 우간다 종자·염소 관리 교육…현지 조합원 첫 강사 참여",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135252774/1",
+     "pubDate": "2026-12-23T00:52:37.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "SNS 가입 제한, 부모 ‘만 16세’ vs 청소년 ‘만 13세’…시각차 뚜렷",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135252583/1",
+     "pubDate": "2026-12-23T00:32:49.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "강남 급매물 늘어도 ‘그림의 떡’…“강남불패 무너졌다 보긴 일러”",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135252571/1",
+     "pubDate": "2026-12-23T00:32:17.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "편의점 상비약 최대 20종으로…알레르기약·제산제 추가 추진",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135252473/1",
+     "pubDate": "2026-12-23T00:24:38.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "버넘 英총리 “아이에게 스마트폰 주는건 담배사주는 것과 같아”",
+     "link": "https://www.donga.com/news/Inter/article/all/20261223/135252435/1",
+     "pubDate": "2026-12-23T00:22:18.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "직장인 AI 활용은 일상화됐지만…기업 업무체계 도입은 ‘걸음마’",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135252421/1",
+     "pubDate": "2026-12-23T00:21:12.000Z",
+     "n": 1,
+     "score": 0.8
+    },
     {
      "title": "기아 PV5, 글로벌 판매 7만대 돌파…유럽 전기 밴 1위 ‘질주’",
      "link": "https://www.donga.com/news/Economy/article/all/20261223/135252364/1",
      "pubDate": "2026-12-23T00:16:44.000Z",
-     "n": 2,
-     "score": 3
+     "n": 1,
+     "score": 0
     },
     {
-     "title": "펜타시큐리티·크립토랩, 양자내성암호 상용화 협력…서울·도쿄에 전환 센터 개소 예정",
+     "title": "펜타시큐리티·크립토랩, 양자내성암호 상용화 협력…서울·도쿄에 전환 센터 개소",
      "link": "https://www.donga.com/news/Economy/article/all/20261222/135248415/1",
      "pubDate": "2026-12-23T00:00:00.000Z",
      "n": 1,
@@ -1603,18 +1843,11 @@
      "score": 2.5
     },
     {
-     "title": "뉴욕증시, 美반도체 수출규제-엔비디아 신용등급 강등에 하락",
-     "link": "https://www.donga.com/news/Inter/article/all/20261223/135251724/1",
-     "pubDate": "2026-12-22T21:47:00.000Z",
-     "n": 5,
-     "score": 14.5
-    },
-    {
      "title": "돈 풀어 양극화 해소… ‘3대 민생’ 50조 투입",
      "link": "https://www.donga.com/news/Economy/article/all/20261223/135251375/2",
      "pubDate": "2026-12-22T19:30:00.000Z",
-     "n": 4,
-     "score": 11.8
+     "n": 2,
+     "score": 3.8
     },
     {
      "title": "‘月 1만원 상환’ 저소득층 100만원 대출 신설",
@@ -1628,14 +1861,14 @@
      "link": "https://www.donga.com/news/Economy/article/all/20261223/135251222/2",
      "pubDate": "2026-12-22T19:30:00.000Z",
      "n": 1,
-     "score": 2
+     "score": 0
     },
     {
      "title": "공정위, 다우-CJ 컨소시엄의 중앙일보 인수 승인",
      "link": "https://www.donga.com/news/Economy/article/all/20261223/135251008/2",
      "pubDate": "2026-12-22T19:30:00.000Z",
-     "n": 2,
-     "score": 4.5
+     "n": 1,
+     "score": 1.5
     },
     {
      "title": "머스크, 美아동 920만명에 스페이스X 2주씩 선물",
@@ -1936,7 +2169,7 @@
      "link": "https://www.donga.com/news/Economy/article/all/20261222/135249690/2",
      "pubDate": "2026-12-22T15:30:00.000Z",
      "n": 1,
-     "score": 2.8
+     "score": 0.8
     },
     {
      "title": "SK바이오팜, 방사선 항암신약 임상시험",
@@ -1986,251 +2219,69 @@
      "pubDate": "2026-12-22T15:30:00.000Z",
      "n": 1,
      "score": 0
-    },
-    {
-     "title": "KT, AI비서 스타트업 피클과 업무협약",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135250001/2",
-     "pubDate": "2026-12-22T15:30:00.000Z",
-     "n": 1,
-     "score": -2.2
-    },
-    {
-     "title": "[지표로 보는 경제]12월 23일",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135250011/2",
-     "pubDate": "2026-12-22T15:30:00.000Z",
-     "n": 2,
-     "score": 4.5
-    },
-    {
-     "title": "AI 코딩 도구 도입했더니… 글로벌기업 초급 개발자 채용 40% 줄었다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135250005/2",
-     "pubDate": "2026-12-22T15:30:00.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
-     "title": "R&D 세제 지원, 적자 중기는 혜택 못 받아",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135249999/2",
-     "pubDate": "2026-12-22T15:30:00.000Z",
-     "n": 1,
-     "score": 1.5
-    },
-    {
-     "title": "암참 이사회 의장에 마크 리 선임",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135250019/2",
-     "pubDate": "2026-12-22T15:30:00.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "[경제계 인사]신협중앙회",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135250017/2",
-     "pubDate": "2026-12-22T15:30:00.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "[프리미엄뷰]9900원 김부터 명품 한우까지 900여 종… 설 선물 고민 끝",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135248691/2",
-     "pubDate": "2026-12-22T15:30:00.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "샴푸 넘어 앰풀-선크림까지… 두피도 ‘스킨케어 시대’",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135248779/2",
-     "pubDate": "2026-12-22T15:30:00.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "산타마을에서 카운트다운… 새해맞이 명소로 변신한 호텔들",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135248774/2",
-     "pubDate": "2026-12-22T15:30:00.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "고객 불만부터 민원까지… 대표가 매달 직접 챙긴다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135248235/2",
-     "pubDate": "2026-12-22T15:30:00.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "육중한 차체 섬세한 감성… 달리는 안식처 링컨 ‘노틸러스’",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135248230/2",
-     "pubDate": "2026-12-22T15:30:00.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "피지컬AI 경쟁력은 데이터에서 시작한다[기고/김형철]",
-     "link": "https://www.donga.com/news/Physical AI/article/all/20261222/135248227/2",
-     "pubDate": "2026-12-22T15:30:00.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
-     "title": "삼성증권, 발행어음형 CMA 고객 대상 현금 혜택",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135248232/2",
-     "pubDate": "2026-12-22T15:30:00.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "수도권 집주인들 내년 집값 상승 전망",
-     "link": "https://www.donga.com/news/list/article/all/20261222/135250895/2",
-     "pubDate": "2026-12-22T12:04:47.000Z",
-     "n": 1,
-     "score": 1.5
-    },
-    {
-     "title": "국토부, 서울시 주장 정면 반박…“삼성역 지연 비용은 원인자 부담”",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135250511/1",
-     "pubDate": "2026-12-22T10:11:12.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "KB국민은행, 직원 업무상 배임 혐의로 36억 ‘금융 사고’",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135249729/1",
-     "pubDate": "2026-12-22T09:19:38.000Z",
-     "n": 2,
-     "score": 3
-    },
-    {
-     "title": "케이비지, AI 반도체용 고순도 실리콘 사업 확대",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135249180/1",
-     "pubDate": "2026-12-22T09:04:43.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
-     "title": "KT&G, 차기 사장 인선 본격 돌입…내년 2월 최종 후보 선정",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135249212/1",
-     "pubDate": "2026-12-22T08:47:36.000Z",
-     "n": 2,
-     "score": 0
-    },
-    {
-     "title": "농협 최고경영진 감시할 외부 독립기구 출범…초대 위원장에 안철상 전 대법관",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135249190/1",
-     "pubDate": "2026-12-22T08:42:31.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "“3년 만에 가치 70% 뚝”…구찌 모회사, 발렌티노 투자에 실적 빨간불",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135248254/2",
-     "pubDate": "2026-12-22T08:29:31.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
-     "title": "페르노리카코리아, 로얄살루트 신제품 공개…“동·서양 전통문화 존중담아 제작”",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135248811/1",
-     "pubDate": "2026-12-22T08:23:47.000Z",
-     "n": 1,
-     "score": -3
-    },
-    {
-     "title": "엔비디아 주주들, 젠슨황 겨냥…“이사 해임 정족수 낮춰야”",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135247710/1",
-     "pubDate": "2026-12-22T08:07:00.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "“서학개미 돌아와요”…정부, 내년 국내주식 배당 분리과세 검토",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135247292/1",
-     "pubDate": "2026-12-22T08:07:00.000Z",
-     "n": 1,
-     "score": 1.5
-    },
-    {
-     "title": "“엔진 있다고?” 사실상 전기차 뷰익 ‘엘렉트라 E7’…1200㎞ 주행",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135248465/1",
-     "pubDate": "2026-12-22T08:06:58.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
-     "title": "유니콘만으론 부족하다…‘기업가치 1조 달러’ 스타트업 찾아 나선 투자자들",
-     "link": "https://www.donga.com/news/Inter/article/all/20261222/135247640/2",
-     "pubDate": "2026-12-22T08:04:53.000Z",
-     "n": 1,
-     "score": 2.5
-    },
-    {
-     "title": "하나투어 이끌던 송미선, 잡코리아 운영사 대표로…AI 채용시장 공략",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135247245/2",
-     "pubDate": "2026-12-22T08:04:49.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
-     "title": "AI가 대신 건 면접 문의 전화…Z세대 구직자 42% “괜찮다” 35% “부적절”",
-     "link": "https://www.donga.com/news/It/article/all/20261222/135247146/2",
-     "pubDate": "2026-12-22T08:04:44.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
-     "title": "“내게 의식이 있는지 모르겠습니다”…철학자에게 이메일 보낸 AI들",
-     "link": "https://www.donga.com/news/It/article/all/20261222/135247007/2",
-     "pubDate": "2026-12-22T08:04:38.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
-     "title": "호실적에 곳간 채운 기업들…“금리 올라도 예금 이자로 부담 상쇄”",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135246059/1",
-     "pubDate": "2026-12-22T08:04:00.000Z",
-     "n": 1,
-     "score": 2.5
-    },
-    {
-     "title": "삼성전자, 협력사 직원-가족들 6만명 초청 상영회…둠스데이-듄3 본다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135247968/1",
-     "pubDate": "2026-12-22T08:00:00.000Z",
-     "n": 2,
-     "score": 3
     }
    ],
    "tops": [
     {
-     "title": "직장인 AI 활용은 일상화됐지만…기업 업무체계 도입은 ‘걸음마’",
-     "link": "https://www.donga.com/news/Economy/article/all/20261223/135252421/1",
-     "pubDate": "2026-12-23T00:21:12.000Z",
-     "n": 1,
-     "score": 2.8
+     "title": "한은 세종, 농협 전북 간다…공공기관 174곳 지방 이전",
+     "link": "https://www.donga.com/news/Politics/article/all/20261223/135252942/1",
+     "pubDate": null,
+     "n": 2,
+     "score": 7.5
     },
     {
-     "title": "月1000만원 맞벌이 신혼도 공공임대 입주 가능",
-     "link": "https://www.donga.com/news/Economy/article/all/20261223/135251222/2",
-     "pubDate": "2026-12-22T19:30:00.000Z",
+     "title": "엔비디아, 역대 최대 실적에도 신용등급 ‘AA-’로 강등…추가 하향 가능성도",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135253185/1",
+     "pubDate": "2026-12-23T02:02:00.000Z",
+     "n": 4,
+     "score": 13.5
+    },
+    {
+     "title": "해외직구 화장품 5개 중 1개꼴 안전기준 미달…흑채서 미생물 기준치 2만 배 검출",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135253239/2",
+     "pubDate": "2026-12-23T01:51:09.000Z",
      "n": 1,
      "score": 2
-    },
-    {
-     "title": "AI칩 中유출 ‘안보 의혹’에 주주들은 ‘이사해임 기준 완화’ 압박… 잇단 악재에 흔들리는 엔비디아",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135249690/2",
-     "pubDate": "2026-12-22T15:30:00.000Z",
-     "n": 1,
-     "score": 2.8
     }
    ],
    "topsFrom": "page",
-   "added": 0,
-   "kept": 90
+   "added": 46,
+   "kept": 44
   },
   {
    "id": "hankyung",
    "name": "한국경제",
    "home": "https://www.hankyung.com/economy",
-   "via": "google",
+   "via": "page",
    "items": [
+    {
+     "title": "공정위, 대우학원 제재 착수…아주대병원에 의약품 고가 납품 혐의",
+     "link": "https://www.hankyung.com/article/202612237650i",
+     "pubDate": "2026-12-23T03:08:15.000Z",
+     "n": 1,
+     "score": 3.5
+    },
+    {
+     "title": "안전모 안 쓴 근로자 신고하면 '5만원'…내년 1월 포상금제 시행",
+     "link": "https://www.hankyung.com/article/202612237654i",
+     "pubDate": "2026-12-23T03:04:47.000Z",
+     "n": 2,
+     "score": 5
+    },
+    {
+     "title": "한은, 정부 세종 이전 발표에 \"법 개정 과정서 입장 설명\"",
+     "link": "https://www.hankyung.com/article/2026122374647",
+     "pubDate": "2026-12-23T02:04:07.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "정부, 한은 발권력으로 서민금융 지원 검토…한은 난색",
+     "link": "https://www.hankyung.com/article/202612237186H",
+     "pubDate": "2026-12-23T01:28:40.000Z",
+     "n": 1,
+     "score": 2.5
+    },
     {
      "title": "분양형 시니어하우스 ‘남판교 더힐’ 연내 분양 무산",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54aUg1WGJfQ21IWllQbV9iZjlwQkVzRVlkeUU2Q2pFSEMzZktFLVE5dXJucm1IQUtjR2pNTkJrVmt5bUFQYkNUY29IUnAwWHNQempJVUpNd2lxUQ?oc=5",
@@ -2312,8 +2363,8 @@
      "title": "[마켓라이브] 12월 23일 증시",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wOWI3Z05wQktiWmNZTUEzVEJpVTc1aDl5b3MwZVBMLU93WlNJenNnTWlPWF9HY1ZRVmxkLVQwV3A1ejZ1T3FWeGh4Tkp2bzlxV0tZWlBweVZyQQ?oc=5",
      "pubDate": "2026-12-22T23:17:47.000Z",
-     "n": 2,
-     "score": 4.5
+     "n": 1,
+     "score": 1.5
     },
     {
      "title": "삼전닉스는 파랗게 질렸는데…산타가 유독 후했던 '이곳' [분석+]",
@@ -2326,8 +2377,8 @@
      "title": "美 반도체통제법에 엔비디아 신용등급 강등…나스닥 1.08%↓ [뉴욕증시 브리핑]",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xdE84ZEJXbUxrVzR3V2x1US1UWS1CaktQc2VxWHNZcHFDY3pZZFFBSnZ5ZlFIZjdfN0NWS2R1MzVaU0QzZmNtQmI2MGpsaG16elZqdGpfOV9NQQ?oc=5",
      "pubDate": "2026-12-22T22:37:01.000Z",
-     "n": 5,
-     "score": 14.5
+     "n": 4,
+     "score": 13.5
     },
     {
      "title": "삼성·SK하이닉스도 긴장…반도체 가스조절기가 뭐길래",
@@ -2358,6 +2409,13 @@
      "score": 1.5
     },
     {
+     "title": "\"2년 만에 해냈다\"…부산서 키운 연어, 동네 슈퍼에 풀린다 [프라이스&]",
+     "link": "https://www.hankyung.com/article/202612213726i",
+     "pubDate": "2026-12-22T21:00:07.000Z",
+     "n": 1,
+     "score": 2
+    },
+    {
      "title": "얼굴 한 번 실렸을 뿐인데 주가가…개미들 소름 돋게 한 '저주'",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aSkFudUwzcm4tc3VfR1J3dDJtY0gtTHRYb1Z3bGo0QS04U1dfcWZzY0NnMUo0dUVOYUU0OEZhdTBjYUdYeDY3c19JNDhtcExGV1UtQUFoUGtPdw?oc=5",
      "pubDate": "2026-12-22T21:00:07.000Z",
@@ -2368,8 +2426,8 @@
      "title": "내년 1인당 GDP 5만달러 보인다…환율 1388.7원 밑돌면 달성",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xN05fVEU4bWNMLVJvZnpSMG1NRmFiTTB6U1ZOZy14TlUzbHZYSGIyTXhfTmxXSndmcnU1Ylh6R1JNY1JlWmVYb1hIOUV6Z1ZjSmJmQ3FRVnhhUQ?oc=5",
      "pubDate": "2026-12-22T20:45:01.000Z",
-     "n": 3,
-     "score": 8.5
+     "n": 2,
+     "score": 7.5
     },
     {
      "title": "데스틴파워(273940)::한경유레카 NO.1 AI투자서비스 - 한경유레카",
@@ -2407,11 +2465,18 @@
      "score": 2.5
     },
     {
+     "title": "이재명 대통령 \"국가채무 늘더라도 가계빚 덜어줘야\"",
+     "link": "https://www.hankyung.com/article/2026122262251",
+     "pubDate": "2026-12-22T09:16:00.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
      "title": "내년 4월 산업 전기료 차등…남부권 최대 17.4원 내린다",
      "link": "https://www.hankyung.com/article/2026122262211",
      "pubDate": "2026-12-22T09:14:52.000Z",
      "n": 2,
-     "score": 5
+     "score": 3
     },
     {
      "title": "김정관 \"석유 최고가격 가능한 빨리 종료\"",
@@ -2436,7 +2501,7 @@
     },
     {
      "title": "반도체 업고 '4% 성장' 넘보지만…소비·건설투자 회복이 변수",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kUWVSenFNN3lGRUxabGd5VzFkdVFaVkdRTThhTlBNVDlEZkRHcm5wRXlRTlBEY2E4RWxhVWN5U0d5VzNxRjlEdVo5MXVRdE9MSXdmWnh6T1I2UQ?oc=5",
+     "link": "https://www.hankyung.com/article/2026122261861",
      "pubDate": "2026-12-22T09:05:13.000Z",
      "n": 1,
      "score": 0.8
@@ -2446,7 +2511,7 @@
      "link": "https://www.hankyung.com/article/2026122261801",
      "pubDate": "2026-12-22T09:04:03.000Z",
      "n": 2,
-     "score": 3
+     "score": 5
     },
     {
      "title": "애큐온캐피탈·은행, 에너지 약자 지원",
@@ -2550,8 +2615,8 @@
      "title": "외국인 부동산 위법 의심 543건 적발",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnTXYwXzQ1TWdEX3o4Zmx3VU9ORmxoeU1XQURsVDhBeE9aUGlkdWIyX2syR1Z6dndyTnNxUXU2dFBjNUJra1U5alZ4MkEzNUVNUFRabnZrZm1mZw?oc=5",
      "pubDate": "2026-12-22T08:30:25.000Z",
-     "n": 2,
-     "score": 4.5
+     "n": 1,
+     "score": 1.5
     },
     {
      "title": "\"2030년까지 슈퍼사이클 지속…향후 5년이 K반도체 운명 가른다\"",
@@ -2670,21 +2735,21 @@
      "link": "https://www.hankyung.com/article/202612225174i",
      "pubDate": "2026-12-22T03:16:08.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "[12.22] 종목별 증권사 투자의견 요약 정리 - 한경유레카",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ScFdqN0Jodlpxc1lQOEx0YmtuUXlyN0xpNjdKZVZudXViazVYTGpVZWRzSXF1X1FGNTBFU190RXN0VU16UzRfTVZobG9IY0Q2NmR2dFJONHNjRW8?oc=5",
      "pubDate": "2026-12-22T02:36:07.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "정부, 민생 회복에 50조 투입…일자리 50만개 늘린다",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XMEFZRnV2TlFqNFAxM1FNbUplWHdCazhWNXBsY0c3ZVhDejVmYVV0MDk0ZGdmRjZSUk9RZS1Xd0h0bjVNa0dnUGlQMmtDUTZhall0aC1ueUdrQQ?oc=5",
      "pubDate": "2026-12-22T01:47:50.000Z",
      "n": 2,
-     "score": 3
+     "score": 1.5
     },
     {
      "title": "이억원 '사람 살리는 금융' 캠페인 참여",
@@ -2739,8 +2804,8 @@
      "title": "정부, 한은 이익금 서민금융 지원요구 논란",
      "link": "https://www.hankyung.com/article/2026122136581",
      "pubDate": "2026-12-21T08:43:37.000Z",
-     "n": 3,
-     "score": 8.5
+     "n": 1,
+     "score": 1
     },
     {
      "title": "\"답 없는 실업급여를 어찌할꼬\"…수급자 3명 중 1명 60세 이상",
@@ -2752,23 +2817,30 @@
    ],
    "tops": [
     {
-     "title": "이재명 대통령 \"국가채무 늘더라도 가계빚 덜어줘야\"",
-     "link": "https://www.hankyung.com/article/2026122262251",
-     "pubDate": "2026-12-22T09:16:00.000Z",
+     "title": "\"2년 만에 해냈다\"…부산서 키운 연어, 동네 슈퍼에 풀린다 [프라이스&]",
+     "link": "https://www.hankyung.com/article/202612213726i",
+     "pubDate": "2026-12-22T21:00:07.000Z",
      "n": 1,
      "score": 2
     },
     {
-     "title": "내년 4월 산업 전기료 차등…남부권 최대 17.4원 내린다",
-     "link": "https://www.hankyung.com/article/2026122262211",
-     "pubDate": "2026-12-22T09:14:52.000Z",
+     "title": "공정위, 대우학원 제재 착수…아주대병원에 의약품 고가 납품 혐의",
+     "link": "https://www.hankyung.com/article/202612237650i",
+     "pubDate": "2026-12-23T03:08:15.000Z",
+     "n": 1,
+     "score": 3.5
+    },
+    {
+     "title": "안전모 안 쓴 근로자 신고하면 '5만원'…내년 1월 포상금제 시행",
+     "link": "https://www.hankyung.com/article/202612237654i",
+     "pubDate": "2026-12-23T03:04:47.000Z",
      "n": 2,
      "score": 5
     }
    ],
-   "topsFrom": "rss",
-   "added": 50,
-   "kept": 28
+   "topsFrom": "page",
+   "added": 32,
+   "kept": 49
   },
   {
    "id": "sedaily",
@@ -2776,6 +2848,55 @@
    "home": "https://www.sedaily.com/",
    "via": "page",
    "items": [
+    {
+     "title": "홍지선 장관, 한은 몰랐단 주장 일축…작년 전수조사 때 의견 받았다",
+     "link": "https://www.sedaily.com/article/20130183",
+     "pubDate": "2026-12-23T03:19:26.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "신규 ETF 광고 사전심사 확대…유튜버 광고도 3단계 점검",
+     "link": "https://www.sedaily.com/article/20130135",
+     "pubDate": "2026-12-23T03:00:00.000Z",
+     "n": 2,
+     "score": 3
+    },
+    {
+     "title": "배터리서 리튬 분리… 도레이첨단소재, 산업용 나노여과막 3종 출시",
+     "link": "https://www.sedaily.com/article/20130173",
+     "pubDate": "2026-12-23T02:50:08.000Z",
+     "n": 1,
+     "score": -2.2
+    },
+    {
+     "title": "공공기관 지방이전에 수주 기대감…계룡건설 10%대 급등",
+     "link": "https://www.sedaily.com/article/20130165",
+     "pubDate": "2026-12-23T02:19:25.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "AI 자격증명 노린 ‘토큰 도둑’…200달러 계정이 3달러",
+     "link": "https://www.sedaily.com/article/20130162",
+     "pubDate": "2026-12-23T02:16:19.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "현대차그룹, ‘플레오스 27’서 자율주행 개발 성과 공유",
+     "link": "https://www.sedaily.com/article/20130154",
+     "pubDate": "2026-12-23T02:06:38.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "내년 공공기관 총인건비 3.9% 인상…통폐합 직원엔 최대 480만원",
+     "link": "https://www.sedaily.com/article/20130139",
+     "pubDate": "2026-12-23T01:51:30.000Z",
+     "n": 3,
+     "score": 7.5
+    },
     {
      "title": "기아 PV5, 글로벌 누적 7만 대 판매…“PV7으로 개인화 모빌리티 확장”",
      "link": "https://www.sedaily.com/article/20130091",
@@ -2787,8 +2908,8 @@
      "title": "한은·농협 지방 간다…산은·금감원은 서울 잔류",
      "link": "https://www.sedaily.com/article/20130071",
      "pubDate": "2026-12-23T01:00:00.000Z",
-     "n": 3,
-     "score": 10.5
+     "n": 2,
+     "score": 5.5
     },
     {
      "title": "美 대중 수출통제 韓에도 불똥 튀는 건 아닌지",
@@ -2823,14 +2944,14 @@
      "link": "https://www.sedaily.com/article/20129757",
      "pubDate": "2026-12-22T22:30:00.000Z",
      "n": 1,
-     "score": 0
+     "score": 2
     },
     {
      "title": "S&P, 엔비디아 신용등급 강등 “조사 결과 따라 더 내릴 수도”",
      "link": "https://www.sedaily.com/article/20130000",
      "pubDate": "2026-12-22T22:13:19.000Z",
-     "n": 5,
-     "score": 14.5
+     "n": 4,
+     "score": 13.5
     },
     {
      "title": "中, 세계 장비시장 35% 차지 '美수출통제'에 韓 업계 긴장",
@@ -2896,16 +3017,23 @@
      "score": 0
     },
     {
-     "title": "내년 경제 화두는 ‘양극화 완화’...민생 프로젝트 50조 푼다",
+     "title": "내년 경제 화두는 ‘양극화 완화’ 민생 프로젝트 50조 푼다",
      "link": "https://www.sedaily.com/article/20129888",
      "pubDate": "2026-12-22T20:30:00.000Z",
-     "n": 4,
-     "score": 11.8
+     "n": 1,
+     "score": 2
     },
     {
      "title": "노태문 “모든 완제품에 AI 에이전트 적용”…위기 돌파 승부수",
      "link": "https://www.sedaily.com/article/20129959",
      "pubDate": "2026-12-22T10:09:34.000Z",
+     "n": 1,
+     "score": 0.8
+    },
+    {
+     "title": "또 갈린 삼성전자 하반기 성과급…메모리 100%·가전 12.5%",
+     "link": "https://www.sedaily.com/article/20129958",
+     "pubDate": "2026-12-22T10:07:38.000Z",
      "n": 1,
      "score": 0.8
     },
@@ -2955,8 +3083,8 @@
      "title": "“협력업체 노고에 감사”... 삼성전자, 협력사 가족 6만명 ‘영화 선물’",
      "link": "https://www.sedaily.com/article/20129927",
      "pubDate": "2026-12-22T09:06:34.000Z",
-     "n": 2,
-     "score": 3
+     "n": 1,
+     "score": 0
     },
     {
      "title": "제임스 김 암참 회장 연임...“한·미 경제 파트너십 새로운 도약”",
@@ -3096,21 +3224,21 @@
      "link": "https://www.sedaily.com/article/20129605",
      "pubDate": "2026-12-22T03:00:00.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "설비 매각손실도 영업익에 반영…내년부터 분기마다 신·구 기준 차이 공시",
      "link": "https://www.sedaily.com/article/20129645",
      "pubDate": "2026-12-22T03:00:00.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "GPU 담보 채권 58조→301조…AI 자금줄 바뀐다",
      "link": "https://www.sedaily.com/article/20129640",
      "pubDate": "2026-12-22T02:06:22.000Z",
      "n": 1,
-     "score": 0.8
+     "score": -0.7
     },
     {
      "title": "내년 3.9% 성장 전망 일자리·금융·주거에 50조 투입",
@@ -3206,18 +3334,11 @@
    ],
    "tops": [
     {
-     "title": "한은·농협 지방 간다…산은·금감원은 서울 잔류",
-     "link": "https://www.sedaily.com/article/20130071",
-     "pubDate": "2026-12-23T01:00:00.000Z",
-     "n": 3,
-     "score": 10.5
-    },
-    {
-     "title": "내년 경제 화두는 ‘양극화 완화’...민생 프로젝트 50조 푼다",
+     "title": "내년 경제 화두는 ‘양극화 완화’ 민생 프로젝트 50조 푼다",
      "link": "https://www.sedaily.com/article/20129888",
      "pubDate": "2026-12-22T20:30:00.000Z",
-     "n": 4,
-     "score": 11.8
+     "n": 1,
+     "score": 2
     },
     {
      "title": "美 대중 수출통제 韓에도 불똥 튀는 건 아닌지",
@@ -3225,11 +3346,18 @@
      "pubDate": "2026-12-23T00:33:52.000Z",
      "n": 1,
      "score": 4.5
+    },
+    {
+     "title": "“러시아, 韓 기업에 우호적 ‘메이드 위드 코리아’ 준비할 때”",
+     "link": "https://www.sedaily.com/article/20129757",
+     "pubDate": "2026-12-22T22:30:00.000Z",
+     "n": 1,
+     "score": 2
     }
    ],
    "topsFrom": "page",
-   "added": 37,
-   "kept": 24
+   "added": 38,
+   "kept": 31
   },
   {
    "id": "yna",
@@ -3238,11 +3366,340 @@
    "via": "rss",
    "items": [
     {
+     "title": "'중대재해 위험' 신고하면 5만∼500만원 포상금…내년 1월 시행",
+     "link": "https://www.yna.co.kr/view/AKR20261222170300530",
+     "pubDate": "2026-12-23T03:00:18.000Z",
+     "n": 2,
+     "score": 5
+    },
+    {
+     "title": "소비자원 \"내셔널지오그래픽·K2 구스다운 보온성 우수\"",
+     "link": "https://www.yna.co.kr/view/AKR20261222126400030",
+     "pubDate": "2026-12-23T03:00:16.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "\"내년 집값 상저하고…전국 하락 전환하고 서울은 소폭 상승\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223051300003",
+     "pubDate": "2026-12-23T03:00:14.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "중소기업 취업 청년 소득세 90% 감면…월세도 최대 17% 공제",
+     "link": "https://www.yna.co.kr/view/AKR20261223062300002",
+     "pubDate": "2026-12-23T03:00:13.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "청년 여성 경력유지 지원 강화…직장 내 스토킹 대응체계 개선",
+     "link": "https://www.yna.co.kr/view/AKR20261223042200530",
+     "pubDate": "2026-12-23T03:00:12.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "출생아 1∼10월 24만3천명, 7년 만에 최다…증가율 역대 최고",
+     "link": "https://www.yna.co.kr/view/AKR20261223067800002",
+     "pubDate": "2026-12-23T03:00:07.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "올해 가을배추 26%·무 16% 증가…사과·배·콩도 늘어",
+     "link": "https://www.yna.co.kr/view/AKR20261223069300002",
+     "pubDate": "2026-12-23T03:00:06.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "생애주기 맞춤형 상품 쉽게 찾는다…상품공시시스템 개선",
+     "link": "https://www.yna.co.kr/view/AKR20261223072200002",
+     "pubDate": "2026-12-23T03:00:06.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "내년 창업지원 4조6천943억 역대 최대…사업화 예산 87.6% 증액",
+     "link": "https://www.yna.co.kr/view/AKR20261223063600030",
+     "pubDate": "2026-12-23T03:00:05.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "대기업 공시 위반 212건 '역대 최다'…과태료 절반은 태영",
+     "link": "https://www.yna.co.kr/view/AKR20261223080100002",
+     "pubDate": "2026-12-23T03:00:04.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "금감원 \"올해 결산부터 자금부정통제 의무공시 확대\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223081700002",
+     "pubDate": "2026-12-23T03:00:03.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "11월 국내 이동자 43만4천명…반년 넘게 40만명대 수준",
+     "link": "https://www.yna.co.kr/view/AKR20261223080300002",
+     "pubDate": "2026-12-23T03:00:03.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "7천억대 의약품 거래 부당지원 혐의…대우학원 공정위 심판대에",
+     "link": "https://www.yna.co.kr/view/AKR20261223089600002",
+     "pubDate": "2026-12-23T03:00:01.000Z",
+     "n": 2,
+     "score": 4.5
+    },
+    {
+     "title": "내달부터 신규 ETF·고위험 상품 자체 광고도 금투협 심사",
+     "link": "https://www.yna.co.kr/view/AKR20261223089800002",
+     "pubDate": "2026-12-23T03:00:00.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "한은 \"지방이전 가능성 들은바 없어\"…정부 발표 반박",
+     "link": "https://www.yna.co.kr/view/AKR20261223088700002",
+     "pubDate": "2026-12-23T02:53:32.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "미래기금 39조원 투자 개시…내년 말 여유자금 129조원 전망",
+     "link": "https://www.yna.co.kr/view/AKR20261223088000002",
+     "pubDate": "2026-12-23T02:52:42.000Z",
+     "n": 2,
+     "score": 3
+    },
+    {
+     "title": "공공기관 15곳 전북 이전 확정…지자체·정치권 \"환영\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223086400055",
+     "pubDate": "2026-12-23T02:50:07.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "국고채 금리 대체로 상승…3년물 장중 연 3.483%",
+     "link": "https://www.yna.co.kr/view/AKR20261223086200008",
+     "pubDate": "2026-12-23T02:48:48.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "與, 공공건설 불공정 관행 개선 협약…공사대금 30일 내 지급",
+     "link": "https://www.yna.co.kr/view/AKR20261223085400001",
+     "pubDate": "2026-12-23T02:48:40.000Z",
+     "n": 1,
+     "score": -3
+    },
+    {
+     "title": "'오디' 하려 마약류 의약품 5천정 밀수한 10·20대 적발",
+     "link": "https://www.yna.co.kr/view/AKR20261223086600002",
+     "pubDate": "2026-12-23T02:45:37.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "\"내년 반도체 수출 6천690억달러…하반기엔 증가세 1%대로 둔화\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223086100003",
+     "pubDate": "2026-12-23T02:45:33.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "새마을금고·신복위 노조, 지방이전 반발…\"공공기관 아닌데\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223085200002",
+     "pubDate": "2026-12-23T02:42:09.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "밀양시, 올해 13개 기업과 2천546억 투자협약…379명 채용 기대",
+     "link": "https://www.yna.co.kr/view/AKR20261223085300052",
+     "pubDate": "2026-12-23T02:40:57.000Z",
+     "n": 1,
+     "score": -3
+    },
+    {
+     "title": "국가유산청, 오세훈 세운4구역 개발관철 입장에 \"영향평가 먼저\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223074800005",
+     "pubDate": "2026-12-23T02:37:52.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "LH, 수도권 민간택지도 미분양 확약…내년 상반기까지 접수",
+     "link": "https://www.yna.co.kr/view/AKR20261223083300003",
+     "pubDate": "2026-12-23T02:35:42.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "농협·수협 노조, 공공기관 이전 포함에 반발…\"계획 철회하라\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223080900030",
+     "pubDate": "2026-12-23T02:29:13.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "세종, 한은·예보 등 공공기관 이전 환영…\"행정수도 완성 동력\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223081000063",
+     "pubDate": "2026-12-23T02:29:10.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "[특징주] 엠디에스코리아, 코스닥 상장 첫날 70%대 상승",
+     "link": "https://www.yna.co.kr/view/AKR20261223079800008",
+     "pubDate": "2026-12-23T02:23:25.000Z",
+     "n": 2,
+     "score": 4.5
+    },
+    {
+     "title": "[경제스냅] 카카오뱅크 \"제휴 증권사 금융상품 연간 판매액 1조원 넘겨\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223078300002",
+     "pubDate": "2026-12-23T02:22:12.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "활기 띠는 서울의 밤…한강·DDP 등 야간 지하철 이용 4.9%↑",
+     "link": "https://www.yna.co.kr/view/AKR20261223051700004",
+     "pubDate": "2026-12-23T02:15:02.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "동부화물터미널 부지 620세대 공급…고덕강일지구엔 시니어시설",
+     "link": "https://www.yna.co.kr/view/AKR20261223055200004",
+     "pubDate": "2026-12-23T02:15:01.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "서울시, 건설현장 동영상 기록관리에 AI·디지털트윈 도입",
+     "link": "https://www.yna.co.kr/view/AKR20261223059900004",
+     "pubDate": "2026-12-23T02:15:01.000Z",
+     "n": 1,
+     "score": 0.8
+    },
+    {
+     "title": "서울시, 내년 매력일자리 3천800명 선발…AI 직무교육 의무화",
+     "link": "https://www.yna.co.kr/view/AKR20261223063800004",
+     "pubDate": "2026-12-23T02:15:00.000Z",
+     "n": 1,
+     "score": 0.8
+    },
+    {
+     "title": "서울 겨울축제에 도심상권 활기…광화문·청계천 야간매출 19%↑",
+     "link": "https://www.yna.co.kr/view/AKR20261223064900004",
+     "pubDate": "2026-12-23T02:15:00.000Z",
+     "n": 1,
+     "score": 0.8
+    },
+    {
+     "title": "롯데웰푸드, '노사공동협의체' 출범…근무환경 개선·상생 강화",
+     "link": "https://www.yna.co.kr/view/AKR20261223064200030",
+     "pubDate": "2026-12-23T02:04:18.000Z",
+     "n": 2,
+     "score": 3
+    },
+    {
+     "title": "부산시 \"산은 제외 아쉽지만, 해양·관광·무역 강화 환영\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223068200051",
+     "pubDate": "2026-12-23T02:03:46.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "BBQ, 광운대와 AI·로봇 기술 공동 연구…외식 전문 인재 양성",
+     "link": "https://www.yna.co.kr/view/AKR20261223071000030",
+     "pubDate": "2026-12-23T02:02:25.000Z",
+     "n": 1,
+     "score": 0.8
+    },
+    {
+     "title": "울산대공원·체육공원 전력 70%, 주차장 태양광 충당",
+     "link": "https://www.yna.co.kr/view/AKR20261223067300057",
+     "pubDate": "2026-12-23T02:01:24.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "'해양수산정책 쉽고 재밌게'…해수부, 영상 제작 유튜버 모집",
+     "link": "https://www.yna.co.kr/view/AKR20261223025200051",
+     "pubDate": "2026-12-23T02:00:12.000Z",
+     "n": 1,
+     "score": -1.5
+    },
+    {
+     "title": "해수부, 국립해양박물관 등 4개 해양문화기관 통합 추진",
+     "link": "https://www.yna.co.kr/view/AKR20261223028600051",
+     "pubDate": "2026-12-23T02:00:11.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "국립해양조사원, '바다 갈라짐' 시간대 안내 서비스",
+     "link": "https://www.yna.co.kr/view/AKR20261223046800051",
+     "pubDate": "2026-12-23T02:00:10.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "반도체 호황에 기업실적 개선…업종 양극화·한계기업 증가",
+     "link": "https://www.yna.co.kr/view/AKR20261223039900002",
+     "pubDate": "2026-12-23T02:00:09.000Z",
+     "n": 1,
+     "score": 0.8
+    },
+    {
+     "title": "3개월 빈 공적임대주택, 소득·자산 안 따지고 무주택자에 공급",
+     "link": "https://www.yna.co.kr/view/AKR20261223037200003",
+     "pubDate": "2026-12-23T02:00:08.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "자영업자 연간 이자만 1천700만원…취약차주 연체율 12.5%",
+     "link": "https://www.yna.co.kr/view/AKR20261223045100002",
+     "pubDate": "2026-12-23T02:00:06.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "한은 \"AI 투자 불확실성·취약차주 부실 위험…금융안정 유의\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223047500002",
+     "pubDate": "2026-12-23T02:00:06.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "한은 \"AI 사이버 위협 급증…금융권 전반으로 확산 우려\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223053100002",
+     "pubDate": "2026-12-23T02:00:06.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223044800002",
+     "pubDate": "2026-12-23T02:00:05.000Z",
+     "n": 3,
+     "score": 8.5
+    },
+    {
      "title": "호반그룹, 강원도 육군 3군단에 세탁기 60대 지원",
      "link": "https://www.yna.co.kr/view/AKR20261223057100003",
      "pubDate": "2026-12-23T01:15:31.000Z",
-     "n": 2,
-     "score": 3
+     "n": 1,
+     "score": 0
     },
     {
      "title": "퇴직금 체불 막는다…2030년까지 모든 사업장 사외적립 추진",
@@ -3269,8 +3726,8 @@
      "title": "[속보] 정부 \"한은 이전 시기·범위 등 한은과 긴밀히 협의\"",
      "link": "https://www.yna.co.kr/view/AKR20261223052000001",
      "pubDate": "2026-12-23T01:01:14.000Z",
-     "n": 1,
-     "score": 2.5
+     "n": 2,
+     "score": 5.5
     },
     {
      "title": "KB국민은행, 경제적 자립 돕는 'KB 청년 새희망홀씨II' 출시",
@@ -3283,8 +3740,8 @@
      "title": "[속보] 산은·수은·기은 '3대 국책은행', 금감원 등 서울 잔류",
      "link": "https://www.yna.co.kr/view/AKR20261223051100001",
      "pubDate": "2026-12-23T01:00:57.000Z",
-     "n": 3,
-     "score": 10.5
+     "n": 2,
+     "score": 5.5
     },
     {
      "title": "전남광주 4대 성장산업 전략 수립…8조1천억원 투자수요 발굴",
@@ -3304,15 +3761,15 @@
      "title": "내년 공공기관 총인건비 3.9%↑…통폐합 직원 최대 480만원 수당",
      "link": "https://www.yna.co.kr/view/AKR20261223040000002",
      "pubDate": "2026-12-23T01:00:02.000Z",
-     "n": 1,
-     "score": 1.5
+     "n": 3,
+     "score": 7.5
     },
     {
      "title": "증권사 맘대로 계약 해지·마일리지 소멸…불공정 약관 적발",
      "link": "https://www.yna.co.kr/view/AKR20261223040300002",
      "pubDate": "2026-12-23T01:00:01.000Z",
-     "n": 1,
-     "score": 0
+     "n": 2,
+     "score": 4.5
     },
     {
      "title": "국세청 체납관리단, 233만명 실태 확인…1만2천가구 복지 연계",
@@ -3516,365 +3973,29 @@
      "pubDate": "2026-12-22T23:00:03.000Z",
      "n": 1,
      "score": 0.8
-    },
-    {
-     "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
-     "link": "https://www.yna.co.kr/view/AKR20261223016200011",
-     "pubDate": "2026-12-22T22:30:01.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "[2027전망] '65세까지 일하는 시대' 오나…정년연장 입법 분수령",
-     "link": "https://www.yna.co.kr/view/AKR20261221130100530",
-     "pubDate": "2026-12-22T22:11:16.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "[2027전망] 4%대 성장 바라보는 한국 경제…민생 회복이 관건",
-     "link": "https://www.yna.co.kr/view/AKR20261221135100002",
-     "pubDate": "2026-12-22T22:11:11.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "[글로컬] '만보기로 100원씩 모아…한달 식비 3만원'",
-     "link": "https://www.yna.co.kr/view/AKR20261222174400546",
-     "pubDate": "2026-12-22T22:07:00.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "코이카, 세네갈 AI 전환센터 만든다…서아프리카 '디지털 거점'",
-     "link": "https://www.yna.co.kr/view/AKR20261222166100371",
-     "pubDate": "2026-12-22T22:00:02.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
-     "title": "국제유가, 중동 무력충돌 격화에 3%대↑…브렌트유 5일연속 상승",
-     "link": "https://www.yna.co.kr/view/AKR20261223008800072",
-     "pubDate": "2026-12-22T21:08:59.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "내년 증시 전망은…증권사들, 코스피 상단 '7,500∼9,000' 제시",
-     "link": "https://www.yna.co.kr/view/AKR20261222137600008",
-     "pubDate": "2026-12-22T21:00:05.000Z",
-     "n": 1,
-     "score": 1.5
-    },
-    {
-     "title": "한-에콰도르 경제협력협정, 28일 발효…대국민 설명회",
-     "link": "https://www.yna.co.kr/view/AKR20261222157700003",
-     "pubDate": "2026-12-22T21:00:05.000Z",
-     "n": 1,
-     "score": -3
-    },
-    {
-     "title": "서울 청년취업사관학교 취업률 77.3%…올해 2천3명 취업",
-     "link": "https://www.yna.co.kr/view/AKR20261222169700004",
-     "pubDate": "2026-12-22T21:00:03.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "서울시, 자활 맞춤지원 매뉴얼 전국 최초 개발…AI 상담 지원도",
-     "link": "https://www.yna.co.kr/view/AKR20261222171400004",
-     "pubDate": "2026-12-22T21:00:03.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
-     "title": "정부, 서민금융 지원 확대에 한은 발권력 활용도 검토",
-     "link": "https://www.yna.co.kr/view/AKR20261222168000002",
-     "pubDate": "2026-12-22T20:50:00.000Z",
-     "n": 3,
-     "score": 8.5
-    },
-    {
-     "title": "내년 1인당 GDP 5만달러 보인다…환율 1,388.7원 밑돌면 달성",
-     "link": "https://www.yna.co.kr/view/AKR20261222163900002",
-     "pubDate": "2026-12-22T20:15:25.000Z",
-     "n": 3,
-     "score": 8.5
-    },
-    {
-     "title": "섹타나인, 개인정보 유출 확인…주민번호·카드번호 등 포함",
-     "link": "https://www.yna.co.kr/view/AKR20261222179000030",
-     "pubDate": "2026-12-22T10:34:26.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "고흥 육용오리 농장서 고병원성 AI 확진…이번 겨울 13번째",
-     "link": "https://www.yna.co.kr/view/AKR20261222176700030",
-     "pubDate": "2026-12-22T10:31:01.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
-     "title": "제논, 코스닥 신규 상장…24일 거래 개시",
-     "link": "https://www.yna.co.kr/view/AKR20261222173700008",
-     "pubDate": "2026-12-22T09:48:24.000Z",
-     "n": 1,
-     "score": 1.5
-    },
-    {
-     "title": "4개 특별자치시도 \"광역행정통합에 준하는 재정 지원을\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261221149151062",
-     "pubDate": "2026-12-22T08:59:36.000Z",
-     "n": 1,
-     "score": 2.5
-    },
-    {
-     "title": "내년 공적채권 발행 확대 전망…정부 \"시기·물량 조율\"",
-     "link": "https://www.yna.co.kr/view/AKR20261222169100002",
-     "pubDate": "2026-12-22T08:50:03.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "춘천시 바이오 육성펀드 결성 3개월 만에 첫 투자 확약",
-     "link": "https://www.yna.co.kr/view/AKR20261222164500062",
-     "pubDate": "2026-12-22T08:34:13.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
-     "title": "\"내년 경제정책, 성장·민생 동시제고…현장애로 해소도 속도를\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261222137001003",
-     "pubDate": "2026-12-22T08:25:05.000Z",
-     "n": 1,
-     "score": 1.5
-    },
-    {
-     "title": "여수시, 2027 세계대표자대회 수출상담회 참가 기업 모집",
-     "link": "https://www.yna.co.kr/view/AKR20261222159000054",
-     "pubDate": "2026-12-22T08:08:34.000Z",
-     "n": 1,
-     "score": -0.5
-    },
-    {
-     "title": "KT&G, 차기 사장 선임 절차 착수…내년 2월 말 최종 후보 선정",
-     "link": "https://www.yna.co.kr/view/AKR20261222157600030",
-     "pubDate": "2026-12-22T07:51:51.000Z",
-     "n": 2,
-     "score": 0
-    },
-    {
-     "title": "증시 약세에 국고채 금리 일제히 하락…3년물 연 3.475%(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261222156051008",
-     "pubDate": "2026-12-22T07:48:33.000Z",
-     "n": 1,
-     "score": 2.5
-    },
-    {
-     "title": "AK홀딩스 \"자회사 에이케이아이에스 주식 303억원에 추가취득\"",
-     "link": "https://www.yna.co.kr/view/AKR20261222156100008",
-     "pubDate": "2026-12-22T07:47:23.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "[경제스냅] 에잇퍼센트, 3개월 연속 흑자…RWA 등 신사업 확장",
-     "link": "https://www.yna.co.kr/view/AKR20261222155600002",
-     "pubDate": "2026-12-22T07:40:02.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "충남도, 2천434억원 규모 벤처펀드 조성…도내 기업 성장 지원",
-     "link": "https://www.yna.co.kr/view/AKR20261222152200063",
-     "pubDate": "2026-12-22T07:31:47.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "상상인, 보유 자사주 전량 소각…\"발행주식 총수의 7.3%\"",
-     "link": "https://www.yna.co.kr/view/AKR20261222152900008",
-     "pubDate": "2026-12-22T07:30:40.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "KB국민은행서 36억원 금융사고…직원 업무상 배임",
-     "link": "https://www.yna.co.kr/view/AKR20261222149200002",
-     "pubDate": "2026-12-22T07:17:08.000Z",
-     "n": 2,
-     "score": 3
-    },
-    {
-     "title": "경남진보연합 \"BNK금융지주, 약속파기 합병검토 철회해야\"",
-     "link": "https://www.yna.co.kr/view/AKR20261222147600052",
-     "pubDate": "2026-12-22T07:10:55.000Z",
-     "n": 1,
-     "score": 0.8
-    },
-    {
-     "title": "공정위, 다우·CJ컨소시엄의 중앙일보 인수 승인",
-     "link": "https://www.yna.co.kr/view/AKR20261222147200002",
-     "pubDate": "2026-12-22T07:10:18.000Z",
-     "n": 2,
-     "score": 4.5
-    },
-    {
-     "title": "[경제스냅] IBK기업은행, '제28회 대한민국 브랜드대상' 산업통상부 장관상",
-     "link": "https://www.yna.co.kr/view/AKR20261222141600002",
-     "pubDate": "2026-12-22T07:08:23.000Z",
-     "n": 1,
-     "score": -1.5
-    },
-    {
-     "title": "태백시 올해 10대 뉴스 선정…탄탄페이 20% 캐시백 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261222143700062",
-     "pubDate": "2026-12-22T07:05:56.000Z",
-     "n": 1,
-     "score": -3
-    },
-    {
-     "title": "한국첨단솔루션, 20억원 유상증자…한국첨단소재에 제3자배정",
-     "link": "https://www.yna.co.kr/view/AKR20261222145200008",
-     "pubDate": "2026-12-22T07:04:44.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "현대차그룹주 연일 강세…현대차 0.6% 오르고 기아 3.7% 급등(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261222059251008",
-     "pubDate": "2026-12-22T07:01:40.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "경총 \"낡은 규제 없애야\"…규제 개선 6건 공개",
-     "link": "https://www.yna.co.kr/view/AKR20261222094600003",
-     "pubDate": "2026-12-22T07:00:03.000Z",
-     "n": 1,
-     "score": 1.5
-    },
-    {
-     "title": "부친에 18.7억 빌려 집 매수…외국인 부동산위법의심 543건 적발",
-     "link": "https://www.yna.co.kr/view/AKR20261222122800001",
-     "pubDate": "2026-12-22T07:00:01.000Z",
-     "n": 2,
-     "score": 4.5
-    },
-    {
-     "title": "중기중앙회 서포터즈 참여 대학생 77% \"진로 결정에 도움\"",
-     "link": "https://www.yna.co.kr/view/AKR20261222111600030",
-     "pubDate": "2026-12-22T07:00:00.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "자본시장硏 신임 부원장에 백인석 선임연구위원",
-     "link": "https://www.yna.co.kr/view/AKR20261222143200008",
-     "pubDate": "2026-12-22T06:57:23.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "코스피 약세 속 원/달러 환율 올라…1,330원대 후반",
-     "link": "https://www.yna.co.kr/view/AKR20261222141000002",
-     "pubDate": "2026-12-22T06:49:37.000Z",
-     "n": 1,
-     "score": 2.5
-    },
-    {
-     "title": "[특징주] 데스틴파워, 코스닥 입성 첫날 44% 상승(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261222045751008",
-     "pubDate": "2026-12-22T06:47:17.000Z",
-     "n": 1,
-     "score": 1.5
-    },
-    {
-     "title": "日, 은행·증권 통합영업 허용 검토…규제완화로 자금공급 확대",
-     "link": "https://www.yna.co.kr/view/AKR20261222138800009",
-     "pubDate": "2026-12-22T06:43:42.000Z",
-     "n": 1,
-     "score": 1.5
-    },
-    {
-     "title": "정부, 재정사업 '일률적 15% 감액' 손질…성과 따라 차등 삭감",
-     "link": "https://www.yna.co.kr/view/AKR20261222131800002",
-     "pubDate": "2026-12-22T06:39:48.000Z",
-     "n": 1,
-     "score": 2.5
-    },
-    {
-     "title": "iM뱅크, 인천 남동·충북 진천 기업센터지점 잇달아 개점",
-     "link": "https://www.yna.co.kr/view/AKR20261222137100053",
-     "pubDate": "2026-12-22T06:38:50.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "이형일 \"가난 대물림 끊었듯 격차 대물림 끊겠다\"",
-     "link": "https://www.yna.co.kr/view/AKR20261222130700002",
-     "pubDate": "2026-12-22T06:37:50.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "외국환시세(12월22일·15:30 기준가)",
-     "link": "https://www.yna.co.kr/view/AKR20261222138300002",
-     "pubDate": "2026-12-22T06:36:02.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
-     "title": "[외환] 원/달러 환율 6.9원 오른 1,339.3원(15:30 기준가)",
-     "link": "https://www.yna.co.kr/view/AKR20261222136500002",
-     "pubDate": "2026-12-22T06:34:54.000Z",
-     "n": 1,
-     "score": 2.5
-    },
-    {
-     "title": "[속보] 코스피, 2.2% 하락해 5,173 마감…코스닥도 2.0%↓",
-     "link": "https://www.yna.co.kr/view/AKR20261222137300008",
-     "pubDate": "2026-12-22T06:33:52.000Z",
-     "n": 1,
-     "score": 1.5
-    },
-    {
-     "title": "울산 한국노총, 석유화학산업 고용위기 대응방안 논의",
-     "link": "https://www.yna.co.kr/view/AKR20261222135100057",
-     "pubDate": "2026-12-22T06:31:21.000Z",
-     "n": 1,
-     "score": 2.5
-    },
-    {
-     "title": "국가계약분쟁조정 53% 증가…\"중소기업 권리구제 수단 자리매김\"",
-     "link": "https://www.yna.co.kr/view/AKR20261222125700002",
-     "pubDate": "2026-12-22T06:30:01.000Z",
-     "n": 1,
-     "score": 0
     }
    ],
    "tops": [
     {
-     "title": "삼성패션연구소 \"내년 패션 화두 STRIDE…장인정신·개성 부상\"",
-     "link": "https://www.yna.co.kr/view/AKR20261223037500030?section=economy/all",
-     "pubDate": "2026-12-23T01:21:40.000Z",
+     "title": "[바이오스냅] 식품의약품안전평가원, 첨단 바이오의약 가이드라인 마련",
+     "link": "https://www.yna.co.kr/view/AKR20261223085600017?section=economy/all",
+     "pubDate": "2026-12-23T03:15:55.000Z",
+     "n": 1,
+     "score": 2.8
+    },
+    {
+     "title": "쏘카 \"자회사 나인투원 주식 250억원에 추가취득…지분율 100%\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223090900008?section=economy/all",
+     "pubDate": "2026-12-23T03:11:10.000Z",
      "n": 1,
      "score": 2
     },
     {
-     "title": "CJ, 이웃사랑 성금 20억원 기탁…식품·외식업계, 나눔 행렬",
-     "link": "https://www.yna.co.kr/view/AKR20261223048800030?section=economy/all",
-     "pubDate": "2026-12-23T01:19:39.000Z",
-     "n": 1,
-     "score": 2
-    },
-    {
-     "title": "해외직구 화장품 18%, 국내 안전기준 부적합…중국산이 90%",
-     "link": "https://www.yna.co.kr/view/AKR20261223052300017?section=economy/all",
-     "pubDate": "2026-12-23T01:17:53.000Z",
-     "n": 1,
-     "score": 2
+     "title": "GS건설, 사회공헌활동 20주년 기념 아동들과 크리스마스 공연",
+     "link": "https://www.yna.co.kr/view/AKR20261223088800003?section=economy/all",
+     "pubDate": "2026-12-23T03:00:35.000Z",
+     "n": 2,
+     "score": 3.5
     }
    ],
    "topsFrom": "page",
