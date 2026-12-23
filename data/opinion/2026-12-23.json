@@ -1,7 +1,50 @@
 {
  "date": "2026-12-23",
- "generatedAt": "2026-12-23T07:28:24.187Z",
+ "generatedAt": "2026-12-23T09:29:13.702Z",
  "debates": [
+  {
+   "topic": [
+    "헌재",
+    "남용",
+    "신속히"
+   ],
+   "both": true,
+   "papers": 4,
+   "sides": [
+    {
+     "title": "“위헌적 탄핵소추권 남용” 여부, 헌재는 신속히 판단해야",
+     "link": "https://www.joongang.co.kr/article/25489620",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
+     "title": "“탄핵은 소추권 남용”, 헌재도 과다한 탄핵소추 문제 지적했었다",
+     "link": "https://www.chosun.com/opinion/editorial/2026/12/22/FVW35JJHRRD6NBWRUVH6NWHW2U/",
+     "pubDate": "2026-12-21T15:10:00.000Z",
+     "kind": "사설",
+     "src": "조선일보",
+     "lean": "보수"
+    },
+    {
+     "title": "[사설 중] 헌재 첫 재판소원 인용, 기본권 보호 의미 살리되 보완책 강구해야",
+     "link": "https://www.khan.co.kr/article/202612231810011/",
+     "pubDate": "2026-12-23T09:10:01.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    },
+    {
+     "title": "헌재 ‘재판소원 2건’ 첫 인용, 대법원은 신속히 이행해야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1293406.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
   {
    "topic": [
     "반대",
@@ -26,14 +69,6 @@
      "kind": "사설",
      "src": "조선일보",
      "lean": "보수"
-    },
-    {
-     "title": "윤곽 드러낸 선택적 모병제, 군 구조개혁에도 박차 가해야",
-     "link": "https://www.khan.co.kr/article/202612211806001/",
-     "pubDate": "2026-12-21T09:06:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
     },
     {
      "title": "대법원장 탄핵 반대에 편승, 윤석열·박근혜 탄핵 문제 삼는 국힘",
@@ -572,12 +607,6 @@
      "kind": "칼럼"
     },
     {
-     "title": "AI 시대 배드 블러드",
-     "link": "https://www.hankookilbo.com/news/article/A2026122210210000382",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
      "title": "제1야당을 사당으로 만든 장동혁의 독선",
      "link": "https://www.hankookilbo.com/news/article/A2026122116210004038",
      "pubDate": null,
@@ -608,6 +637,12 @@
      "kind": "칼럼"
     },
     {
+     "title": "AI 시대 배드 블러드",
+     "link": "https://www.hankookilbo.com/news/article/A2026122210210000382",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
      "title": "군사쿠데타 덕(?)에 드러난 대륙 차원의 국가범죄",
      "link": "https://www.hankookilbo.com/news/article/A2026122113160005292",
      "pubDate": null,
@@ -633,6 +668,12 @@
    "lean": "진보",
    "home": "https://www.hani.co.kr/arti/opinion",
    "items": [
+    {
+     "title": "헌재 ‘재판소원 2건’ 첫 인용, 대법원은 신속히 이행해야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1293406.html",
+     "pubDate": null,
+     "kind": "사설"
+    },
     {
      "title": "불법 성착취 사이트 ‘돈줄’ 끊는 법안 조속히 처리해야",
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1293219.html",
@@ -664,10 +705,10 @@
      "kind": "사설"
     },
     {
-     "title": "표적감사·수사 용인한 ‘사드 기밀 유출’ 판결",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1292998.html",
+     "title": "미국의 두 대법원장 탄핵소추가 남긴 질문 [박용현 칼럼]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1293385.html",
      "pubDate": null,
-     "kind": "사설"
+     "kind": "칼럼"
     },
     {
      "title": "동아일보가 택한 ‘선 실력양성, 후 독립운동’…사회주의 노선과 충돌",
@@ -676,7 +717,7 @@
      "kind": "칼럼"
     },
     {
-     "title": "‘대단한 사람들’의 정권에 민심이 떠난다 [조형근의 낮은 목소리]",
+     "title": "‘이순채’ 묵묵한 토스트 철판과 한준호의 요란한 경력 [조형근의 낮은 목소리]",
      "link": "https://www.hani.co.kr/arti/opinion/column/1293255.html",
      "pubDate": null,
      "kind": "칼럼"
@@ -746,12 +787,6 @@
      "link": "https://www.hani.co.kr/arti/opinion/column/1293028.html",
      "pubDate": null,
      "kind": "칼럼"
-    },
-    {
-     "title": "연말마다 ‘공사 중’…예산 몰아쓰기 관행 바꾸려면 [왜냐면]",
-     "link": "https://www.hani.co.kr/arti/opinion/because/1293026.html",
-     "pubDate": null,
-     "kind": "칼럼"
     }
    ]
   },
@@ -761,6 +796,18 @@
    "lean": "진보",
    "home": "https://www.khan.co.kr/opinion",
    "items": [
+    {
+     "title": "[사설 중] 헌재 첫 재판소원 인용, 기본권 보호 의미 살리되 보완책 강구해야",
+     "link": "https://www.khan.co.kr/article/202612231810011/",
+     "pubDate": "2026-12-23T09:10:01.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "공공기관 2차 이전, 지역 성장 생태계 조성이 관건",
+     "link": "https://www.khan.co.kr/article/202612231810001/",
+     "pubDate": "2026-12-23T09:10:00.000Z",
+     "kind": "사설"
+    },
     {
      "title": "민심 돌아서는데 성찰 없는 이 대통령 귀국 일성, 우려스럽다",
      "link": "https://www.khan.co.kr/article/202612221904001/",
@@ -786,16 +833,10 @@
      "kind": "사설"
     },
     {
-     "title": "엄한 처벌·교육적 해결 함께 담은 학폭 개선안, 피해자 보호가 관건",
-     "link": "https://www.khan.co.kr/article/202612211810011/",
-     "pubDate": "2026-12-21T09:10:01.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "윤곽 드러낸 선택적 모병제, 군 구조개혁에도 박차 가해야",
-     "link": "https://www.khan.co.kr/article/202612211806001/",
-     "pubDate": "2026-12-21T09:06:00.000Z",
-     "kind": "사설"
+     "title": "[여적]클린트 이스트우드 별세",
+     "link": "https://www.khan.co.kr/article/202612231810021/",
+     "pubDate": "2026-12-23T09:10:02.000Z",
+     "kind": "칼럼"
     },
     {
      "title": "[기고]성장의 온기 민생으로 퍼져야…민생프로젝트의 길",
@@ -873,12 +914,6 @@
      "title": "[고규홍의 큰 나무 이야기]팔려 갈 뻔했다 마을 상징이 된 나무",
      "link": "https://www.khan.co.kr/article/202612212002015/",
      "pubDate": "2026-12-21T11:02:01.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[기자칼럼]자산 5000만~2억원 ‘데스밸리’",
-     "link": "https://www.khan.co.kr/article/202612212002005/",
-     "pubDate": "2026-12-21T11:02:00.000Z",
      "kind": "칼럼"
     }
    ]
