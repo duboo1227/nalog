@@ -1,15 +1,40 @@
 {
  "date": "2026-12-24",
- "generatedAt": "2026-12-24T03:30:38.453Z",
+ "generatedAt": "2026-12-24T05:31:22.001Z",
  "debates": [
   {
    "topic": [
-    "해법",
-    "양극화"
+    "이전",
+    "공공기관",
+    "2차"
    ],
    "both": true,
-   "papers": 3,
+   "papers": 5,
    "sides": [
+    {
+     "title": "“연명의료 중단 기준 완화”… ‘임종난민’ 양산은 막아야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135250961/2",
+     "pubDate": "2026-12-22T14:24:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "공기관 174곳 2차 지방行… 기업·일자리 함께 가야 성공",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258678/2",
+     "pubDate": "2026-12-23T14:24:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "한은 보내고 산은 남고…‘공공기관’ 이전 기준은 뭔가",
+     "link": "https://www.joongang.co.kr/article/25490395",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
     {
      "title": "‘1차 이전’도 20년째 미완인데 또 174곳 지방으로, 해법 맞나",
      "link": "https://www.chosun.com/opinion/editorial/2026/12/24/4C4KACPIEZDI5DNZAJXW7LJ7I4/",
@@ -27,8 +52,24 @@
      "lean": "진보"
     },
     {
+     "title": "공공기관 2차 이전, 지역 성장 생태계 조성이 관건",
+     "link": "https://www.khan.co.kr/article/202612231810001/",
+     "pubDate": "2026-12-23T09:10:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    },
+    {
      "title": "“양극화 대응에 50조”, 속도 높이고 근본대책도 마련을",
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1293199.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    },
+    {
+     "title": "2차 공공기관 이전, 빈틈없는 추진으로 성과 내길",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1293409.html",
      "pubDate": null,
      "kind": "사설",
      "src": "한겨레",
@@ -38,32 +79,40 @@
   },
   {
    "topic": [
-    "공공기관",
-    "이전",
-    "2차"
+    "재판소원",
+    "인용",
+    "헌재"
    ],
    "both": true,
-   "papers": 3,
+   "papers": 4,
    "sides": [
     {
-     "title": "한은 보내고 산은 남고…‘공공기관’ 이전 기준은 뭔가",
-     "link": "https://www.joongang.co.kr/article/25490395",
-     "pubDate": null,
+     "title": "재판소원 첫 인용… 헌재에서 뒤집힌 대법 판결",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258680/2",
+     "pubDate": "2026-12-23T14:27:00.000Z",
      "kind": "사설",
-     "src": "중앙일보",
+     "src": "동아일보",
      "lean": "보수"
     },
     {
-     "title": "공공기관 2차 이전, 지역 성장 생태계 조성이 관건",
-     "link": "https://www.khan.co.kr/article/202612231810001/",
-     "pubDate": "2026-12-23T09:10:00.000Z",
+     "title": "헌재 첫 재판소원 인용, 잘못된 사법관행 바꾸는 계기로",
+     "link": "https://www.hankookilbo.com/news/article/A2026122317000001253",
+     "pubDate": null,
+     "kind": "칼럼",
+     "src": "한국일보",
+     "lean": "중도"
+    },
+    {
+     "title": "헌재 첫 재판소원 인용, 기본권 보호 의미 살리되 보완책 강구해야",
+     "link": "https://www.khan.co.kr/article/202612231810011/",
+     "pubDate": "2026-12-23T09:10:01.000Z",
      "kind": "사설",
      "src": "경향신문",
      "lean": "진보"
     },
     {
-     "title": "2차 공공기관 이전, 빈틈없는 추진으로 성과 내길",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1293409.html",
+     "title": "헌재 ‘재판소원 2건’ 첫 인용, 대법원은 신속히 이행해야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1293406.html",
      "pubDate": null,
      "kind": "사설",
      "src": "한겨레",
@@ -154,41 +203,6 @@
      "pubDate": "2026-12-23T09:32:00.000Z",
      "kind": "사설",
      "src": "경향신문",
-     "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "재판소원",
-    "인용",
-    "헌재"
-   ],
-   "both": false,
-   "papers": 3,
-   "sides": [
-    {
-     "title": "헌재 첫 재판소원 인용, 잘못된 사법관행 바꾸는 계기로",
-     "link": "https://www.hankookilbo.com/news/article/A2026122317000001253",
-     "pubDate": null,
-     "kind": "칼럼",
-     "src": "한국일보",
-     "lean": "중도"
-    },
-    {
-     "title": "헌재 첫 재판소원 인용, 기본권 보호 의미 살리되 보완책 강구해야",
-     "link": "https://www.khan.co.kr/article/202612231810011/",
-     "pubDate": "2026-12-23T09:10:01.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    },
-    {
-     "title": "헌재 ‘재판소원 2건’ 첫 인용, 대법원은 신속히 이행해야",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1293406.html",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
      "lean": "진보"
     }
    ]
@@ -482,8 +496,128 @@
    "name": "동아일보",
    "lean": "보수",
    "home": "https://www.donga.com/news/Opinion",
-   "items": [],
-   "error": "https://rss.donga.com/editorials.xml… fetch failed"
+   "items": [
+    {
+     "title": "“민주주의는 그런 게 아니다”… 與 자성과 변화로 답하라",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258676/2",
+     "pubDate": "2026-12-23T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "재판소원 첫 인용… 헌재에서 뒤집힌 대법 판결",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258680/2",
+     "pubDate": "2026-12-23T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "공기관 174곳 2차 지방行… 기업·일자리 함께 가야 성공",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258678/2",
+     "pubDate": "2026-12-23T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "내년 공공 일자리 150만 개… 구조 개혁 없인 ‘일회성 진통제’",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135250959/2",
+     "pubDate": "2026-12-22T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "“연합 作計 방어 중심 수정”… 韓美동맹 ‘거대한 변화’ 준비됐나",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135250963/2",
+     "pubDate": "2026-12-22T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "“연명의료 중단 기준 완화”… ‘임종난민’ 양산은 막아야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135250961/2",
+     "pubDate": "2026-12-22T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "[횡설수설/이진영]알고리즘서 벗어날 자유를",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258663/2",
+     "pubDate": "2026-12-23T14:18:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[동아광장/정소연]‘비숙련’ 노동은 없다",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258667/2",
+     "pubDate": "2026-12-23T14:15:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[오늘과 내일/이헌재]‘딸깍’의 시대, 야구선수들은 왜 손편지를 쓸까",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258683/2",
+     "pubDate": "2026-12-23T14:12:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[광화문에서/박선희]문화계 전방에 침투한 AI… 창작 윤리는 여전히 뒷전",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258669/2",
+     "pubDate": "2026-12-23T14:09:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "고요한 지혜와 화려한 명예 사이에서[김민의 영감 한 스푼]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258416/2",
+     "pubDate": "2026-12-23T14:06:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[고양이 눈]“지나가셔도 돼요”",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258660/2",
+     "pubDate": "2026-12-23T14:03:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "구세주도 아기였다[이은화의 미술시간]〈454〉",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258673/2",
+     "pubDate": "2026-12-23T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "건축에 보존 기술을, 나무상자에 유물 내력을… 간송의 ‘문화보국’[김대균의 건축의 미래]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258426/2",
+     "pubDate": "2026-12-23T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "우리가 크리스마스에 기적을 만날 확률은?[고영건의 행복 견문록]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258423/2",
+     "pubDate": "2026-12-23T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[이진영 칼럼]‘민주 꼰대’ 참교육한 대학생들",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135251233/2",
+     "pubDate": "2026-12-22T14:21:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "AI 재앙과 올트먼의 ‘요새’[횡설수설/김창덕]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135251231/2",
+     "pubDate": "2026-12-22T14:18:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[오늘과 내일/이세형]네타냐후 없어도 ‘거친 이스라엘’은 계속된다",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135250966/2",
+     "pubDate": "2026-12-22T14:12:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[광화문에서/이상헌]중도층 외면 받는 野… 지지율 착시 믿으면 안된다",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135251235/2",
+     "pubDate": "2026-12-22T14:09:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "‘치이카와 빵’ 사러 90분 대기, 굿즈 구하러 일본행… ‘먼작귀’ 열풍[글로벌 현장을 가다/황인찬]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261222/135250953/2",
+     "pubDate": "2026-12-22T14:06:00.000Z",
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "hankook",
@@ -540,12 +674,6 @@
      "kind": "칼럼"
     },
     {
-     "title": "편향성 논란 검찰미래위 권고, 대통령 공소취소 빌드업인가",
-     "link": "https://www.hankookilbo.com/news/article/A2026122215530003333",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
      "title": "이재명 대통령이 피고인인 사건으로 최근 면직된 검사는?",
      "link": "https://www.hankookilbo.com/news/article/A2026122310580004048",
      "pubDate": null,
@@ -554,6 +682,12 @@
     {
      "title": "연명의료 중단 '말기'로 확대, 의학적 안전장치 선행돼야",
      "link": "https://www.hankookilbo.com/news/article/A2026122215580000652",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "편향성 논란 검찰미래위 권고, 대통령 공소취소 빌드업인가",
+     "link": "https://www.hankookilbo.com/news/article/A2026122215530003333",
      "pubDate": null,
      "kind": "칼럼"
     },
