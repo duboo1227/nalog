@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generatedAt": "2026-12-24T17:45:30.742Z",
+ "generatedAt": "2026-12-24T20:06:43.769Z",
  "core": [
   {
    "title": "서울 아파트값 4주 연속 하락… 양천-영등포구도 내림세",
@@ -16,10 +16,10 @@
    "n": 4,
    "top": true,
    "excl": false,
-   "score": 12.5,
+   "score": 14,
    "why": [
     "4개 신문",
-    "메인 1",
+    "메인 2",
     "시장·정책"
    ],
    "more": [
@@ -376,7 +376,7 @@
      "link": "https://www.joongang.co.kr/article/25490712",
      "pubDate": "2026-12-24T15:05:27.000Z",
      "n": 4,
-     "score": 12.5
+     "score": 14
     },
     {
      "title": "한은 노조 “지방 이전 국정조사를”…금융노조, 청와대 앞 시위",
@@ -453,14 +453,14 @@
      "link": "https://www.joongang.co.kr/article/25490469",
      "pubDate": "2026-12-23T23:20:07.000Z",
      "n": 1,
-     "score": 3.5
+     "score": 1.5
     },
     {
      "title": "반도체 담보로 1000조 빌린다…美테크기업 빚, 한국 덮치나 [팩플]",
      "link": "https://www.joongang.co.kr/article/25490425",
      "pubDate": "2026-12-23T20:00:01.000Z",
      "n": 1,
-     "score": 2.8
+     "score": 1.3
     }
    ],
    "tops": [
@@ -469,14 +469,7 @@
      "link": "https://www.joongang.co.kr/article/25490425",
      "pubDate": "2026-12-23T20:00:01.000Z",
      "n": 1,
-     "score": 2.8
-    },
-    {
-     "title": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑",
-     "link": "https://www.joongang.co.kr/article/25490469",
-     "pubDate": "2026-12-23T23:20:07.000Z",
-     "n": 1,
-     "score": 3.5
+     "score": 1.3
     },
     {
      "title": "수십만 AI가 은어 쓰며 업무…앤트로픽은 ‘그림자 회사’",
@@ -484,11 +477,18 @@
      "pubDate": "2026-12-24T15:32:41.000Z",
      "n": 1,
      "score": 2.8
+    },
+    {
+     "title": "서울 아파트값 하락에 집값 상승 기대도 꺾여",
+     "link": "https://www.joongang.co.kr/article/25490712",
+     "pubDate": "2026-12-24T15:05:27.000Z",
+     "n": 4,
+     "score": 14
     }
    ],
    "topsFrom": "page",
-   "added": 15,
-   "kept": 1
+   "added": 14,
+   "kept": 2
   },
   {
    "id": "mk",
@@ -496,6 +496,13 @@
    "home": "https://www.mk.co.kr/news/economy/",
    "via": "rss",
    "items": [
+    {
+     "title": "“노후, 지방 살며 월 463만원 받는다” … 새해부터 주택연금 ‘확’ 바뀐다",
+     "link": "https://www.mk.co.kr/news/economy/12242412",
+     "pubDate": "2026-12-24T19:30:00.000Z",
+     "n": 1,
+     "score": 1.5
+    },
     {
      "title": "국민연금, 내년 국내주식 비중 상한 24.8%…주식시장 영향은",
      "link": "https://www.mk.co.kr/news/economy/12242659",
@@ -641,7 +648,7 @@
      "link": "https://www.mk.co.kr/news/economy/12241894",
      "pubDate": "2026-12-23T22:31:34.000Z",
      "n": 4,
-     "score": 12.5
+     "score": 14
     },
     {
      "title": "“주식창 열었다가 조용히 배달앱 닫았습니다”…석 달째 꺾이는 소비심리",
@@ -802,7 +809,7 @@
    ],
    "topsFrom": "page",
    "added": 44,
-   "kept": 0
+   "kept": 1
   },
   {
    "id": "chosun",
@@ -818,15 +825,15 @@
      "score": 2.5
     },
     {
-     "title": "5개로 쪼개진 금융 거점… “외국 큰손 한국 오면 전국 돌아야할 판”",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/25/42LQDCWHHBDOPOQEUV3R4YVBFU/",
+     "title": "1차 땐 청사 제때 안 팔려 16곳 빚더미 이전",
+     "link": "https://www.chosun.com/economy/stock-finance/2026/12/25/X6VK2KPUQRCHFE2FUHY5YJYURM/",
      "pubDate": "2026-12-24T15:37:00.000Z",
      "n": 1,
      "score": 0
     },
     {
-     "title": "1차 땐 청사 제때 안 팔려 16곳 빚더미 이전",
-     "link": "https://www.chosun.com/economy/stock-finance/2026/12/25/X6VK2KPUQRCHFE2FUHY5YJYURM/",
+     "title": "5개로 쪼개진 금융 거점… “외국 큰손 한국 오면 전국 돌아야할 판”",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/25/42LQDCWHHBDOPOQEUV3R4YVBFU/",
      "pubDate": "2026-12-24T15:37:00.000Z",
      "n": 1,
      "score": 0
@@ -846,13 +853,6 @@
      "score": -2.2
     },
     {
-     "title": "서울 아파트값 4주째 하락… 전셋값은 98주 연속 상승",
-     "link": "https://www.chosun.com/economy/real_estate/2026/12/25/RBLONJNEFBBDJGGWKSPO34IWK4/",
-     "pubDate": "2026-12-24T15:33:00.000Z",
-     "n": 4,
-     "score": 12.5
-    },
-    {
      "title": "[주요경제지표] 2026년 12월 24일자",
      "link": "https://www.chosun.com/economy/stock-finance/2026/12/25/Q7NVFXCXZRA55C3MTY27FQ44E4/",
      "pubDate": "2026-12-24T15:33:00.000Z",
@@ -860,18 +860,25 @@
      "score": 0
     },
     {
-     "title": "[경제계 인사] 농협금융지주 차기 회장에 이세훈 내정 외",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/25/MEAS32IQVFDUZLSACCW7JN6CW4/",
-     "pubDate": "2026-12-24T15:33:00.000Z",
-     "n": 3,
-     "score": 7.5
-    },
-    {
      "title": "만성적 주차난 인천공항, 주차요금 인상 검토",
      "link": "https://www.chosun.com/economy/economy_general/2026/12/25/Z3YAJOY2WNE6JHL6FZCDW6UGZ4/",
      "pubDate": "2026-12-24T15:33:00.000Z",
      "n": 2,
      "score": 3
+    },
+    {
+     "title": "서울 아파트값 4주째 하락… 전셋값은 98주 연속 상승",
+     "link": "https://www.chosun.com/economy/real_estate/2026/12/25/RBLONJNEFBBDJGGWKSPO34IWK4/",
+     "pubDate": "2026-12-24T15:33:00.000Z",
+     "n": 4,
+     "score": 14
+    },
+    {
+     "title": "[경제계 인사] 농협금융지주 차기 회장에 이세훈 내정 외",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/25/MEAS32IQVFDUZLSACCW7JN6CW4/",
+     "pubDate": "2026-12-24T15:33:00.000Z",
+     "n": 3,
+     "score": 7.5
     },
     {
      "title": "첫 ‘리더급 국가과학기술자’ 17명 선정",
@@ -1171,8 +1178,8 @@
     }
    ],
    "topsFrom": "page",
-   "added": 50,
-   "kept": 0
+   "added": 49,
+   "kept": 1
   },
   {
    "id": "donga",
@@ -1234,7 +1241,7 @@
      "link": "https://www.donga.com/news/Economy/article/all/20261224/135264949/2",
      "pubDate": "2026-12-24T16:40:00.000Z",
      "n": 4,
-     "score": 12.5
+     "score": 14
     },
     {
      "title": "인천국제공항 주차요금 인상 등 검토",
@@ -1439,7 +1446,7 @@
      "link": "https://www.donga.com/news/Economy/article/all/20261224/135264949/2",
      "pubDate": "2026-12-24T16:40:00.000Z",
      "n": 4,
-     "score": 12.5
+     "score": 14
     }
    ],
    "topsFrom": "page",
@@ -1785,7 +1792,7 @@
      "link": "https://www.sedaily.com/article/20130283",
      "pubDate": "2026-12-23T20:00:00.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "금융 경쟁력도 국가적 과제다",
