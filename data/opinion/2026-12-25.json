@@ -1,24 +1,16 @@
 {
  "date": "2026-12-25",
- "generatedAt": "2026-12-25T12:35:55.744Z",
+ "generatedAt": "2026-12-25T14:36:29.468Z",
  "debates": [
   {
    "topic": [
     "무죄",
-    "이런",
-    "대법"
+    "비대면",
+    "진료"
    ],
    "both": true,
-   "papers": 3,
+   "papers": 5,
    "sides": [
-    {
-     "title": "재판소원 첫 인용… 헌재에서 뒤집힌 대법 판결",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258680/2",
-     "pubDate": "2026-12-23T14:27:00.000Z",
-     "kind": "사설",
-     "src": "동아일보",
-     "lean": "보수"
-    },
     {
      "title": "농협금융 회장 내정된 금감원 부원장… 이런 경우는 없었다",
      "link": "https://www.donga.com/news/Opinion/article/all/20261224/135264829/2",
@@ -28,12 +20,28 @@
      "lean": "보수"
     },
     {
+     "title": "비대면 진료 시행, 편의성 높이되 안전에 빈틈 없어야",
+     "link": "https://www.joongang.co.kr/article/25490394",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
      "title": "김명수 전 합참 무죄, 억지 ‘내란 몰이’ 역풍이 분다",
      "link": "https://www.chosun.com/opinion/editorial/2026/12/25/F4UVOZ5VLJENJNNPP2O7EIHOKA/",
      "pubDate": "2026-12-24T15:00:00.000Z",
      "kind": "사설",
      "src": "조선일보",
      "lean": "보수"
+    },
+    {
+     "title": "비대면 진료 본격 시작, 환자 안전 최우선하길",
+     "link": "https://www.khan.co.kr/article/202612231832001/",
+     "pubDate": "2026-12-23T09:32:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
     },
     {
      "title": "만시지탄 ‘윤이상 재심 무죄’, 다신 이런 일 없어야",
@@ -46,6 +54,41 @@
     {
      "title": "불법 정치자금 길 터준 윤석열 ‘공짜 여론조사 무죄’ 대법 판결",
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1293723.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "정신",
+    "전남대",
+    "학생들"
+   ],
+   "both": true,
+   "papers": 3,
+   "sides": [
+    {
+     "title": "민주당에 5·18 정신 되물은 전남대 학생들",
+     "link": "https://www.joongang.co.kr/article/25490737",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
+     "title": "진짜 5·18 정신 일깨워준 전남대 학생총회",
+     "link": "https://www.chosun.com/opinion/editorial/2026/12/25/ALMDH7OYDNFKBKODKJYNPGJH4A/",
+     "pubDate": "2026-12-24T15:10:00.000Z",
+     "kind": "사설",
+     "src": "조선일보",
+     "lean": "보수"
+    },
+    {
+     "title": "거리로 나선 학생들, 대통령·여당은 책임있게 응답해야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1293425.html",
      "pubDate": null,
      "kind": "사설",
      "src": "한겨레",
@@ -81,26 +124,51 @@
   },
   {
    "topic": [
-    "나선",
-    "학생들"
+    "전작권",
+    "전환"
    ],
-   "both": false,
+   "both": true,
    "papers": 2,
    "sides": [
     {
-     "title": "탄핵 규탄 총궐기 나선 학생들, 대통령이 답할 차례다",
-     "link": "https://www.hankookilbo.com/news/article/A2026122315320004297",
-     "pubDate": null,
-     "kind": "칼럼",
-     "src": "한국일보",
-     "lean": "중도"
-    },
-    {
-     "title": "거리로 나선 학생들, 대통령·여당은 책임있게 응답해야",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1293425.html",
+     "title": "전시 방어력 낮추는 전작권 전환은 안 된다",
+     "link": "https://www.joongang.co.kr/article/25490739",
      "pubDate": null,
      "kind": "사설",
-     "src": "한겨레",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
+     "title": "[정동칼럼]‘미군 철수론’엔 ‘전작권 전환’으로",
+     "link": "https://www.khan.co.kr/article/202612242016005/",
+     "pubDate": "2026-12-24T11:16:00.000Z",
+     "kind": "칼럼",
+     "src": "경향신문",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "대학생들"
+   ],
+   "both": true,
+   "papers": 2,
+   "sides": [
+    {
+     "title": "위기의 헌법 질서 지키자는 대학생들의 외침",
+     "link": "https://www.joongang.co.kr/article/25490396",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
+     "title": "헌법적 권한 절제 요구한 대학생들 목소리, 집권세력은 답해야",
+     "link": "https://www.khan.co.kr/article/202612241810001/",
+     "pubDate": "2026-12-24T09:10:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
      "lean": "진보"
     }
    ]
@@ -240,8 +308,128 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [],
-   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
+   "items": [
+    {
+     "title": "전시 방어력 낮추는 전작권 전환은 안 된다",
+     "link": "https://www.joongang.co.kr/article/25490739",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "민주당에 5·18 정신 되물은 전남대 학생들",
+     "link": "https://www.joongang.co.kr/article/25490737",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "더 심해진 자산불평등…일자리 없인 격차 해소 어렵다",
+     "link": "https://www.joongang.co.kr/article/25490732",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "위기의 헌법 질서 지키자는 대학생들의 외침",
+     "link": "https://www.joongang.co.kr/article/25490396",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "한은 보내고 산은 남고…‘공공기관’ 이전 기준은 뭔가",
+     "link": "https://www.joongang.co.kr/article/25490395",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "비대면 진료 시행, 편의성 높이되 안전에 빈틈 없어야",
+     "link": "https://www.joongang.co.kr/article/25490394",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "[한 컷] ‘웃양?’",
+     "link": "https://www.joongang.co.kr/article/25490698",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "시험대 오른 대통령의 통치론",
+     "link": "https://www.joongang.co.kr/article/25490729",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "대통령의 운, 나라의 운",
+     "link": "https://www.joongang.co.kr/article/25490727",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "86 민주화 세대의 마지막 소명",
+     "link": "https://www.joongang.co.kr/article/25490725",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "사법부 흔든 청구서는 시민에게 날아온다",
+     "link": "https://www.joongang.co.kr/article/25490722",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "해석·분류 거부하는 최고가 작가의 사진 추상",
+     "link": "https://www.joongang.co.kr/article/25490719",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "삼겹살과 양갈비",
+     "link": "https://www.joongang.co.kr/article/25490716",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "노래가 빵이 된다면",
+     "link": "https://www.joongang.co.kr/article/25490713",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "AI 과학자 시대, 과학자는 연구실 어디 있나",
+     "link": "https://www.joongang.co.kr/article/25490710",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "나를 결산당하기",
+     "link": "https://www.joongang.co.kr/article/25490705",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
+     "link": "https://www.joongang.co.kr/article/25400758",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
+     "link": "https://www.joongang.co.kr/article/25394046",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "역할 애매한 중수청…이대로는 사건 피해자 부담만 증가한다",
+     "link": "https://www.joongang.co.kr/article/25387011",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "순기능보다 역기능 커진 전세, 질서 있는 퇴장 정책 펴야",
+     "link": "https://www.joongang.co.kr/article/25379591",
+     "pubDate": null,
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "donga",
@@ -249,6 +437,24 @@
    "lean": "보수",
    "home": "https://www.donga.com/news/Opinion",
    "items": [
+    {
+     "title": "‘美 반도체, 中 로봇’ 수출 통제… 韓 생존 위한 틈새 전략 찾아야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261225/135268308/2",
+     "pubDate": "2026-12-25T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "“국가시험 AI 커닝 의심 8901명”… 엄두도 못 내게 발본색원을",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261225/135268312/2",
+     "pubDate": "2026-12-25T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "끝이 보이는 전기차 캐즘… 이젠 속도전에 초격차 싸움",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261225/135268310/2",
+     "pubDate": "2026-12-25T14:24:00.000Z",
+     "kind": "사설"
+    },
     {
      "title": "자산 격차에 AI 격차까지… 미래 위협하는 양극화 시한폭탄",
      "link": "https://www.donga.com/news/Opinion/article/all/20261224/135264827/2",
@@ -268,22 +474,40 @@
      "kind": "사설"
     },
     {
-     "title": "“민주주의는 그런 게 아니다”… 與 자성과 변화로 답하라",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258676/2",
-     "pubDate": "2026-12-23T14:30:00.000Z",
-     "kind": "사설"
+     "title": "“엄마 SNS에 올린 내 사진 내려줘”[횡설수설/신광영]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261225/135268299/2",
+     "pubDate": "2026-12-25T14:18:00.000Z",
+     "kind": "칼럼"
     },
     {
-     "title": "재판소원 첫 인용… 헌재에서 뒤집힌 대법 판결",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258680/2",
-     "pubDate": "2026-12-23T14:27:00.000Z",
-     "kind": "사설"
+     "title": "[오늘과 내일/유원모]빅테크가 판 늪에서 홀로 싸우는 열여덟 살",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261225/135268315/2",
+     "pubDate": "2026-12-25T14:15:00.000Z",
+     "kind": "칼럼"
     },
     {
-     "title": "공기관 174곳 2차 지방行… 기업·일자리 함께 가야 성공",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258678/2",
-     "pubDate": "2026-12-23T14:24:00.000Z",
-     "kind": "사설"
+     "title": "[동아시론/조준모]‘정년’ 숫자보다 실질 고용 기간이 중요하다",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261225/135268301/2",
+     "pubDate": "2026-12-25T14:12:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[광화문에서/박훈상]靑에 걸린 ‘석청 사진’ 차라리 떼는 게 낫겠다",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261225/135268303/2",
+     "pubDate": "2026-12-25T14:09:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[고양이 눈]집으로 가는 길",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261225/135268296/2",
+     "pubDate": "2026-12-25T14:06:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "편지[박연준의 토요일은 시가 좋아]〈73〉",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261225/135268305/2",
+     "pubDate": "2026-12-25T14:00:00.000Z",
+     "kind": "칼럼"
     },
     {
      "title": "[횡설수설/장원재]AI 안경 쓰고 6번 합격",
@@ -331,42 +555,6 @@
      "title": "소방관 건강 지킴, ‘기록’에서 시작해야 한다[기고/김수진]",
      "link": "https://www.donga.com/news/Opinion/article/all/20261224/135264775/2",
      "pubDate": "2026-12-24T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "제대로 익지 않은 공짜 김치… 이제 반찬에도 제값 치를 때[이용재의 식사의 窓]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261224/135264780/2",
-     "pubDate": "2026-12-24T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[HBR 인사이트]럭셔리 브랜드의 숨은 자산 ‘옴니로열 고객’",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261224/135264777/2",
-     "pubDate": "2026-12-24T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "누굴 미워할 시간에 우리 맛있는 거 먹으러 가자[고수리의 관계의 재발견]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261224/135264750/2",
-     "pubDate": "2026-12-24T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[횡설수설/이진영]알고리즘서 벗어날 자유를",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258663/2",
-     "pubDate": "2026-12-23T14:18:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[동아광장/정소연]‘비숙련’ 노동은 없다",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258667/2",
-     "pubDate": "2026-12-23T14:15:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[오늘과 내일/이헌재]‘딸깍’의 시대, 야구선수들은 왜 손편지를 쓸까",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258683/2",
-     "pubDate": "2026-12-23T14:12:00.000Z",
      "kind": "칼럼"
     }
    ]
