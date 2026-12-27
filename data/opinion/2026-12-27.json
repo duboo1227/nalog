@@ -1,7 +1,42 @@
 {
  "date": "2026-12-27",
- "generatedAt": "2026-12-27T06:53:25.126Z",
+ "generatedAt": "2026-12-27T07:16:18.433Z",
  "debates": [
+  {
+   "topic": [
+    "정신",
+    "전남대",
+    "학생들"
+   ],
+   "both": true,
+   "papers": 3,
+   "sides": [
+    {
+     "title": "민주당에 5·18 정신 되물은 전남대 학생들",
+     "link": "https://www.joongang.co.kr/article/25490737",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
+     "title": "진짜 5·18 정신 일깨워준 전남대 학생총회",
+     "link": "https://www.chosun.com/opinion/editorial/2026/12/25/ALMDH7OYDNFKBKODKJYNPGJH4A/",
+     "pubDate": "2026-12-24T15:10:00.000Z",
+     "kind": "사설",
+     "src": "조선일보",
+     "lean": "보수"
+    },
+    {
+     "title": "거리로 나선 학생들, 대통령·여당은 책임있게 응답해야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1293425.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
   {
    "topic": [
     "심판"
@@ -139,8 +174,128 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [],
-   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
+   "items": [
+    {
+     "title": "청년들 ‘앙시앙 레짐’ 된 86정치에 종언 고하다",
+     "link": "https://www.joongang.co.kr/article/25490891",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "전시 방어력 낮추는 전작권 전환은 안 된다",
+     "link": "https://www.joongang.co.kr/article/25490739",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "민주당에 5·18 정신 되물은 전남대 학생들",
+     "link": "https://www.joongang.co.kr/article/25490737",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "더 심해진 자산불평등…일자리 없인 격차 해소 어렵다",
+     "link": "https://www.joongang.co.kr/article/25490732",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "위기의 헌법 질서 지키자는 대학생들의 외침",
+     "link": "https://www.joongang.co.kr/article/25490396",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "한은 보내고 산은 남고…‘공공기관’ 이전 기준은 뭔가",
+     "link": "https://www.joongang.co.kr/article/25490395",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "[한 컷] ‘웃양?’",
+     "link": "https://www.joongang.co.kr/article/25490698",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "정치적 자기 구원의 역설",
+     "link": "https://www.joongang.co.kr/article/25490889",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "기다려야 할 아름다운 것들에 대하여",
+     "link": "https://www.joongang.co.kr/article/25490884",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "시험대 오른 대통령의 통치론",
+     "link": "https://www.joongang.co.kr/article/25490729",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "대통령의 운, 나라의 운",
+     "link": "https://www.joongang.co.kr/article/25490727",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "86 민주화 세대의 마지막 소명",
+     "link": "https://www.joongang.co.kr/article/25490725",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "사법부 흔든 청구서는 시민에게 날아온다",
+     "link": "https://www.joongang.co.kr/article/25490722",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "해석·분류 거부하는 최고가 작가의 사진 추상",
+     "link": "https://www.joongang.co.kr/article/25490719",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "삼겹살과 양갈비",
+     "link": "https://www.joongang.co.kr/article/25490716",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
+     "link": "https://www.joongang.co.kr/article/25400758",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
+     "link": "https://www.joongang.co.kr/article/25394046",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "역할 애매한 중수청…이대로는 사건 피해자 부담만 증가한다",
+     "link": "https://www.joongang.co.kr/article/25387011",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "순기능보다 역기능 커진 전세, 질서 있는 퇴장 정책 펴야",
+     "link": "https://www.joongang.co.kr/article/25379591",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "[리셋 코리아] 혜택이 일부에 쏠리는 정년연장 해선 안 된다",
+     "link": "https://www.joongang.co.kr/article/25487168",
+     "pubDate": null,
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "donga",
