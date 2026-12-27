@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generatedAt": "2026-12-27T11:19:18.363Z",
+ "generatedAt": "2026-12-27T13:20:27.680Z",
  "core": [
   {
    "title": "부동산 34억 있어야 상위 1%…중위값과 격차 16.7→20배로",
@@ -9,18 +9,19 @@
    "pubDate": "2026-12-27T05:26:00.000Z",
    "papers": [
     "중앙일보",
+    "매일경제",
     "조선일보",
     "동아일보",
     "한국경제",
     "서울경제",
     "연합뉴스"
    ],
-   "n": 6,
+   "n": 7,
    "top": true,
    "excl": false,
    "score": 20,
    "why": [
-    "6개 신문",
+    "7개 신문",
     "메인 2",
     "시장·정책"
    ],
@@ -29,6 +30,11 @@
      "src": "중앙일보",
      "title": "부동산 34억은 있어야 상위 1%…1년 만에 4억 뛰었다",
      "link": "https://www.joongang.co.kr/article/25491008"
+    },
+    {
+     "src": "매일경제",
+     "title": "부동산 상위 1%는 34억 vs 중간은 1억7000만원…1년새 격차 ‘무려 20배로’",
+     "link": "https://www.mk.co.kr/news/economy/12243809"
     },
     {
      "src": "조선일보",
@@ -41,6 +47,11 @@
      "link": "https://www.hankyung.com/article/202612273906i"
     },
     {
+     "src": "한국경제",
+     "title": "부동산 '상위 1%' 34억…1년새 4억 높아졌다",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmYnd2ZUVZeHBnQndnbzlyZ1hNMGNneUJSNGJiV05QdWlEX1pudzA2SGFFWTVMN2M2LUsyUHNpVi1sSDJDR3VTck1kRGdHM21IUGIwOXU5QWxwUQ?oc=5"
+    },
+    {
      "src": "서울경제",
      "title": "부동산 부자 상위 1% 기준 34억…중위 가구의 20배",
      "link": "https://www.sedaily.com/article/20131337"
@@ -51,26 +62,27 @@
      "link": "https://www.yna.co.kr/view/AKR20261225000200002"
     }
    ],
-   "_size": 6
+   "_size": 8
   },
   {
-   "title": "하이닉스 세계 첫 HBM4E 양산…8단 먼저 찍는다",
-   "link": "https://www.sedaily.com/article/20131326",
-   "src": "서울경제",
-   "pubDate": "2026-12-27T08:24:36.000Z",
+   "title": "삼전닉스 ‘7세대 HBM’ 주도권 경쟁…脫엔비디아에 판도 바뀌나",
+   "link": "https://www.donga.com/news/Economy/article/all/20261227/135271602/1",
+   "src": "동아일보",
+   "pubDate": "2026-12-27T08:49:00.000Z",
    "papers": [
     "중앙일보",
     "조선일보",
+    "동아일보",
     "한국경제",
     "서울경제"
    ],
-   "n": 4,
+   "n": 5,
    "top": true,
    "excl": false,
-   "score": 11.8,
+   "score": 16.3,
    "why": [
-    "4개 신문",
-    "메인 1",
+    "5개 신문",
+    "메인 2",
     "산업"
    ],
    "more": [
@@ -98,9 +110,14 @@
      "src": "한국경제",
      "title": "SK하이닉스, HBM4E 8단 개발 완료…양산 체제 돌입",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OQkE5RmpBRmNVZHQ5MXVUaTVLZWI1OXFEbDZDeGttaklLYUMzaUdFQVk3R0ZEd2dLMXJsaGY0bjdGbU5zQ2RuOTJTWE1YOEtEVnF1SG9pMVU2dw?oc=5"
+    },
+    {
+     "src": "서울경제",
+     "title": "하이닉스 세계 첫 HBM4E 양산…8단 먼저 찍는다",
+     "link": "https://www.sedaily.com/article/20131326"
     }
    ],
-   "_size": 6
+   "_size": 7
   },
   {
    "title": "네이버클라우드도 해킹 당해…공공기관용 서비스 관리자 정보 유출",
@@ -277,6 +294,11 @@
     },
     {
      "src": "한국경제",
+     "title": "삼전닉스 취업 보장돼도 안 간다…연고대 반도체학과 줄이탈한 이유",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vemJyN0JDUHNHSlBvQUZYMUtNSFpTT0tSWUFrYnoxWFF2OElHM0VlYkVlNHBvbE1UVlBiRHFpd3dRMXh0Y0ZaV0djUHYtX3RXN1g3Uy1rRGxpdw?oc=5"
+    },
+    {
+     "src": "한국경제",
      "title": "\"그래도 의대\"…반도체학과 취업보장에도 60%가 등록 포기",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CeTNlcEVENl96Ymh5Q092MGpsdVFUWDZYd3R6WVNybnZaR1BvRnduWk90X0hQSkExMmM4ZWxWek5DTXFtQ2ZKMXp6TUVFc29uRDlyczhWVGxrUQ?oc=5"
     },
@@ -286,7 +308,7 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FSnYzTHc1aEctZFdVMTJ1NFVOR2RZXy1TTjBGMG5QM3JZZEh6eFdZc1BPTy1YWnl4NUxjYmZtbC1rc0F2a1RzaVhYS3J6TXVwVzZiZEpRdGpzQQ?oc=5"
     }
    ],
-   "_size": 4
+   "_size": 5
   },
   {
    "title": "내년 전국 민간아파트 분양 18만6천호…올해보다 3.5% 감소",
@@ -321,6 +343,33 @@
    "_size": 3
   },
   {
+   "title": "李 “집값 실질가치 이하로 떨어질 때까진 시장 개입 않겠다”",
+   "link": "https://www.donga.com/news/Politics/article/all/20261227/135272959/1",
+   "src": "동아일보",
+   "pubDate": "2026-12-27T10:07:00.000Z",
+   "papers": [
+    "동아일보",
+    "서울경제"
+   ],
+   "n": 2,
+   "top": true,
+   "excl": false,
+   "score": 6.5,
+   "why": [
+    "2개 신문",
+    "메인 1",
+    "시장·정책"
+   ],
+   "more": [
+    {
+     "src": "서울경제",
+     "title": "李대통령 “집값 경착륙해도 실질가치 이하 떨어질 때까지 시장 개입 않겠다”",
+     "link": "https://www.sedaily.com/article/20131382"
+    }
+   ],
+   "_size": 2
+  },
+  {
    "title": "코인베이스, 성탄절에 1000억원대 규모 해킹 피해",
    "link": "https://www.chosun.com/economy/stock-finance/2026/12/27/GNQTKMJYMI2GCY3EMFSDSMDFGY/",
    "src": "조선일보",
@@ -347,37 +396,6 @@
      "src": "연합뉴스",
      "title": "코인베이스 성탄절에 해킹당해…1천억원대 유출 추정",
      "link": "https://www.yna.co.kr/view/AKR20261227026900002"
-    }
-   ],
-   "_size": 3
-  },
-  {
-   "title": "이재용 회장, 내달 2일 삼성 사장단과 신년 만찬… 경영 전략 논의",
-   "link": "https://www.chosun.com/economy/tech_it/2026/12/27/GU3WGYRYHBRGKNRRMNRTEZDEMM/",
-   "src": "조선일보",
-   "pubDate": "2026-12-27T04:12:51.000Z",
-   "papers": [
-    "조선일보",
-    "동아일보",
-    "서울경제"
-   ],
-   "n": 3,
-   "top": false,
-   "excl": false,
-   "score": 6,
-   "why": [
-    "3개 신문"
-   ],
-   "more": [
-    {
-     "src": "동아일보",
-     "title": "이재용, 새해 첫 주말 사장단 만찬…‘사즉생’ ‘자만할 때 아니다’ 이어 올해 메시지 주목",
-     "link": "https://www.donga.com/news/Economy/article/all/20261227/135270916/1"
-    },
-    {
-     "src": "서울경제",
-     "title": "이재용 회장, 사장단 만찬 참석 새해 첫 경영 행보",
-     "link": "https://www.sedaily.com/article/20131251"
     }
    ],
    "_size": 3
@@ -555,8 +573,8 @@
      "title": "12단보다 8단 먼저…SK하이닉스, 7세대 HBM4E 조기 양산",
      "link": "https://www.joongang.co.kr/article/25491017",
      "pubDate": "2026-12-27T01:07:00.000Z",
-     "n": 4,
-     "score": 11.8
+     "n": 5,
+     "score": 16.3
     },
     {
      "title": "‘세종 이전 반발’ 한은, TF 가동…“장기적·체계적 대응”",
@@ -590,7 +608,7 @@
      "title": "부동산 34억은 있어야 상위 1%…1년 만에 4억 뛰었다",
      "link": "https://www.joongang.co.kr/article/25491008",
      "pubDate": "2026-12-26T23:35:34.000Z",
-     "n": 6,
+     "n": 7,
      "score": 20
     },
     {
@@ -612,7 +630,7 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nNmdQNVZkZ1IwWWk0VTN4U0V6a1BwMHVoTnNJamVneVVZaUw0MWRRYkIzSGdRbUh5UmY3bEE4YUYzaHVDMGxUenRnTmE4ZVNnUGZuX1RB?oc=5",
      "pubDate": "2026-12-26T11:59:18.000Z",
      "n": 1,
-     "score": 2.5
+     "score": 1
     },
     {
      "title": "장동혁 “李, 한은 이전 본인이 결정하고 국힘 탓…찌질한 인간”",
@@ -725,6 +743,20 @@
    "home": "https://www.mk.co.kr/news/economy/",
    "via": "rss",
    "items": [
+    {
+     "title": "부동산 상위 1%는 34억 vs 중간은 1억7000만원…1년새 격차 ‘무려 20배로’",
+     "link": "https://www.mk.co.kr/news/economy/12243809",
+     "pubDate": "2026-12-27T13:17:55.000Z",
+     "n": 7,
+     "score": 20
+    },
+    {
+     "title": "李대통령, 한은 노조위원장 발언에 “세종 이전 이유 스스로 밝혀” 직격",
+     "link": "https://www.mk.co.kr/news/economy/12243798",
+     "pubDate": "2026-12-27T11:31:48.000Z",
+     "n": 2,
+     "score": 5.5
+    },
     {
      "title": "“300만원 벌면 82만원이 사회보험료”…20년뒤 한국서 벌어질 일",
      "link": "https://www.mk.co.kr/news/economy/12243750",
@@ -1171,7 +1203,7 @@
    ],
    "topsFrom": "page",
    "added": 47,
-   "kept": 15
+   "kept": 16
   },
   {
    "id": "chosun",
@@ -1179,6 +1211,13 @@
    "home": "https://www.chosun.com/economy/",
    "via": "rss",
    "items": [
+    {
+     "title": "李대통령 “한은 노조위원장, 세종 이전 선비정신 제대로 발휘해 달라”",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/27/MUZTMNRWGI3TSZBVMFQWCZRXMI/",
+     "pubDate": "2026-12-27T12:03:03.000Z",
+     "n": 2,
+     "score": 5.5
+    },
     {
      "title": "“이 정도면 사기”…조선 팰리스 10만원 케이크 실물에 ‘경악’",
      "link": "https://www.chosun.com/economy/realty/realestate_news/2026/12/27/HEZWKY3GMEZGMM3GGVRDKODDMY/",
@@ -1435,8 +1474,8 @@
      "title": "“내년 엔비디아 HBM 점유율, 50% 아래로”… 삼성전자·SK하이닉스 주도권 경쟁 격화",
      "link": "https://www.chosun.com/economy/tech_it/2026/12/27/MQ3GIYRZGMZDSNTCMQYTSMLFGM/",
      "pubDate": "2026-12-27T01:19:08.000Z",
-     "n": 4,
-     "score": 11.8
+     "n": 5,
+     "score": 16.3
     },
     {
      "title": "마천2구역, 3일 만에 조합설립인가… 뉴타운 지정 후 21년 만에 후속 절차",
@@ -1463,7 +1502,7 @@
      "title": "부동산 상위 1% 되려면 34억원 필요… 1년 만에 4억원↑",
      "link": "https://www.chosun.com/economy/economy_general/2026/12/27/GZQTSYZWGE2TIZRQGY3TIYTCGE/",
      "pubDate": "2026-12-27T01:05:27.000Z",
-     "n": 6,
+     "n": 7,
      "score": 20
     },
     {
@@ -1780,13 +1819,6 @@
      "pubDate": "2026-12-25T21:00:00.000Z",
      "n": 1,
      "score": 0
-    },
-    {
-     "title": "[경제 포커스] 물가 높이는 반도체, 전 세계 금리 변수로 부상",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/26/G43DEMBZGA2TOYJRMVSWGZDFHA/",
-     "pubDate": "2026-12-25T21:00:00.000Z",
-     "n": 1,
-     "score": 1
     }
    ],
    "tops": [
@@ -1823,6 +1855,20 @@
    "via": "google",
    "items": [
     {
+     "title": "작년 국내 벤처기업 매출 251조2000억…재계 3위 수준",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WWGJnUzBBSGx3UG1jVG5xRThoUjJwZktiQ3lDN3VkNG9EQ3NtV1N1TzVVbDhGZFl6azNva1VKME9pb05MNktLMW1LQk04T2txNVA1eVJocWNaSDdXaTRreGE3SGpyTFdnLWdtaHFFdnVKd241WlHSAWZBVV95cUxNR3RpX1J4OXdERDBwY3EtYTNjSXdYcjlhM0NGOE8xd3NxNkhoR01pbTFKcDNLUjM4LUJibC1XSTlLLVdSeGZwckhteVNyT2E0emRWS2NlckRIYjd4cW1zS1lMR2hCakE?oc=5",
+     "pubDate": "2026-12-27T12:36:00.000Z",
+     "n": 1,
+     "score": 0.8
+    },
+    {
+     "title": "中 청년들 왜 다시 마오쩌둥인가…경제 불만 속 커지는 추앙 열기",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53Vm9aU2Z3N0tDTDR0MjVIZUx6N0huQlZ2WUpOT1BOSXgwaF9NcUpsYklhVnlmVTJ3dldTUG5LY1Y5Y2NKZmFRU04wZDRGWDAyZVFGR0dndWdfdG5ib254RmlVNllHTzNIM3hRZEZFT3ljajTSAWZBVV95cUxNS3U1dGt6NTh2UTBsb1lQMTNKOTlLX0NoMTZHQnBhdzZkZTdFTWJETmNQY3c2a2FiMFZHNkVuMXQxZGE0WUUweWtrYUlrTTBIdVRYT3U5RDVlMGJiUnZnWHo4MGVPRkE?oc=5",
+     "pubDate": "2026-12-27T11:33:00.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
      "title": "“기준금리 0.75%포인트 오르면, 자영업자 年이자 5.8조 늘어”",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxVHMwNk1IZG9ELUppLVNkREdRNXluWXJhandlZUxYX2k1SUV3Q01wcEU2LVJIeGxUTlloUkp3WVYxOVlWeHBWTXIxWTJzdHVLUDh4NXdMa1FGUVgwUGZieVNtZkc3N21PczY0a0M3emNBNTBGdlHSAWZBVV95cUxNQVZENzc2UjA1Y1lFcktCOHZjVU1WTTNfeHdCRm5PTVFwNXdTb3Byc2dvVnNXUmhJcUJMd19CQjN6WEFOSGNWbEpQOVJvUVE5eDNobG9IQ2VuX1JUdWxzeWdXY0hnS0E?oc=5",
      "pubDate": "2026-12-27T09:27:00.000Z",
@@ -1856,6 +1902,13 @@
      "pubDate": "2026-12-27T05:29:46.000Z",
      "n": 1,
      "score": 2.5
+    },
+    {
+     "title": "롤러코스터 증시에…올해 ETF 자산총액 293조→504조→403조",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pS0QxbmgtdFdLbG9IRXpGOWstV2FOSE5ZSmZwRnBlT0liLWhlbmE3T2JqbDZDZzNMc2Zxa25QTzNGT0Zvb0hxR0xSZ3FWbVNWOVB6VXNUZG1ZZk95THlWUm1RUXNYaEdPeE5FWm9hMHk0QU1VUFHSAWZBVV95cUxOM2R2Q1VJZllVcWlPcEdpc2RBQVZZbG4tVEFZQUJ2bU11UU9aT0x6MFF1TEFkS1R4M3EyUldUT2xiNEZTZlh4SV83YXhtVktWR1I1azYtRmRxd25vRVRkRmtWT1NDZEE?oc=5",
+     "pubDate": "2026-12-27T05:27:00.000Z",
+     "n": 1,
+     "score": 1.5
     },
     {
      "title": "“환희가 절망과 공포로”…FT가 짚은 한국 증시 광풍의 그늘",
@@ -1925,7 +1978,7 @@
      "link": "https://www.donga.com/news/Economy/article/all/20261227/135269645/1",
      "pubDate": "2026-12-26T23:14:00.000Z",
      "n": 1,
-     "score": 3.5
+     "score": 1.5
     },
     {
      "title": "연말 대목에도 문 닫은 홈플러스…재휴업 한 달, 밀린 월급만 넉 달치 육박",
@@ -2273,29 +2326,29 @@
    ],
    "tops": [
     {
+     "title": "李 “집값 실질가치 이하로 떨어질 때까진 시장 개입 않겠다”",
+     "link": "https://www.donga.com/news/Politics/article/all/20261227/135272959/1",
+     "pubDate": "2026-12-27T10:07:00.000Z",
+     "n": 2,
+     "score": 6.5
+    },
+    {
+     "title": "삼전닉스 ‘7세대 HBM’ 주도권 경쟁…脫엔비디아에 판도 바뀌나",
+     "link": "https://www.donga.com/news/Economy/article/all/20261227/135271602/1",
+     "pubDate": "2026-12-27T08:49:00.000Z",
+     "n": 5,
+     "score": 16.3
+    },
+    {
      "title": "부동산 34억 있어야 상위 1%…중위값과 격차 16.7→20배로",
      "link": "https://www.donga.com/news/Economy/article/all/20261227/135270945/1",
      "pubDate": "2026-12-27T05:26:00.000Z",
-     "n": 6,
+     "n": 7,
      "score": 20
-    },
-    {
-     "title": "롤러코스터 증시에…올해 ETF 자산총액 293조→504조→403조",
-     "link": "https://www.donga.com/news/Economy/article/all/20261227/135270686/1",
-     "pubDate": "2026-12-27T05:27:00.000Z",
-     "n": 1,
-     "score": 3.5
-    },
-    {
-     "title": "부모상(喪) 당한 뒤 상속세 신고까지, 결코 길지 않은 6개월",
-     "link": "https://www.donga.com/news/Economy/article/all/20261227/135269645/1",
-     "pubDate": "2026-12-26T23:14:00.000Z",
-     "n": 1,
-     "score": 3.5
     }
    ],
    "topsFrom": "page",
-   "added": 11,
+   "added": 12,
    "kept": 57
   },
   {
@@ -2304,6 +2357,20 @@
    "home": "https://www.hankyung.com/economy",
    "via": "google",
    "items": [
+    {
+     "title": "제니, 200억에 산 용산 건물 헐고 6층짜리 빌딩 올린다 [집코노미-핫!부동산]",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53ZmFFa052UFdldTZ6RUZyN3BlRDV2Y0N6Nzl1ZXczLWc3eUNjZ1p6blAzYWJ6YXBDLW9YU1Jacmg4S2RzN2xuQjdwd0MweUFCMHFrendNQXJoUQ?oc=5",
+     "pubDate": "2026-12-27T13:02:50.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "삼성전자 반도체부문 임직원 개인정보 유출",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HQWtqZ29vektOc1lXQlV1blprbjAzaHhaeHVYd1VnRDlNWmJoX0FlTFhsNUhMcm0zRFhSWTZWVS1wajZmazlSWjcyZ2M2VjRITjh5bHVnRnQzQQ?oc=5",
+     "pubDate": "2026-12-27T11:35:33.000Z",
+     "n": 1,
+     "score": 0.8
+    },
     {
      "title": "'현대냐? 삼성이냐?'…세계 3위 일궈낸 정주영의 결단",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzQVdMc0liVEY2SW5qUmJIamhCNWFNaTk1TFR0SXY4LXdYb2FRQUFObGNZUFJjbFRRQVZVd3VPcldIQ1pjOWZRbnd4RlQzZzBrcnVfUUVZSGRWZw?oc=5",
@@ -2623,8 +2690,8 @@
      "title": "SK하이닉스, HBM4E 8단 개발 완료…양산 체제 돌입",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OQkE5RmpBRmNVZHQ5MXVUaTVLZWI1OXFEbDZDeGttaklLYUMzaUdFQVk3R0ZEd2dLMXJsaGY0bjdGbU5zQ2RuOTJTWE1YOEtEVnF1SG9pMVU2dw?oc=5",
      "pubDate": "2026-12-27T01:20:53.000Z",
-     "n": 4,
-     "score": 11.8
+     "n": 5,
+     "score": 16.3
     },
     {
      "title": "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망]",
@@ -2821,13 +2888,13 @@
      "title": "부동산 상위 1% 기준선 34억…집값 상승 영향에 1년새 4억↑",
      "link": "https://www.hankyung.com/article/202612273906i",
      "pubDate": "2026-12-27T05:02:10.000Z",
-     "n": 6,
+     "n": 7,
      "score": 20
     }
    ],
    "topsFrom": "rss",
    "added": 50,
-   "kept": 26
+   "kept": 30
   },
   {
    "id": "sedaily",
@@ -2839,8 +2906,8 @@
      "title": "李대통령 “집값 경착륙해도 실질가치 이하 떨어질 때까지 시장 개입 않겠다”",
      "link": "https://www.sedaily.com/article/20131382",
      "pubDate": "2026-12-27T09:07:27.000Z",
-     "n": 1,
-     "score": 1.5
+     "n": 2,
+     "score": 6.5
     },
     {
      "title": "‘2배’ 베팅하던 개미, 연말 美 지수·월배당으로 이동",
@@ -2916,7 +2983,7 @@
      "title": "부동산 부자 상위 1% 기준 34억…중위 가구의 20배",
      "link": "https://www.sedaily.com/article/20131337",
      "pubDate": "2026-12-27T08:28:42.000Z",
-     "n": 6,
+     "n": 7,
      "score": 20
     },
     {
@@ -2930,8 +2997,8 @@
      "title": "하이닉스 세계 첫 HBM4E 양산…8단 먼저 찍는다",
      "link": "https://www.sedaily.com/article/20131326",
      "pubDate": "2026-12-27T08:24:36.000Z",
-     "n": 4,
-     "score": 11.8
+     "n": 5,
+     "score": 16.3
     },
     {
      "title": "글로벌 임상 장악한 중국…바이오 ‘제2 희토류’ 되나",
@@ -3043,7 +3110,7 @@
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ENkNQNm12UXF5M0tTeWJuUS1ZckpnR09fakY5MlpaSUVOTjQ2Q0ZlZmNIUG4yUW1hOU9TcC13VFpiWFcxNUZnUXZybnBiMFBaYXfSAVNBVV95cUxQZmk2OXRTRzVpRDMyWng2bTJvbTdWMW9yNVIwaFlHQW5wME54bEVPcDVwajZ2SGZJbWdBa0dXcWtCSW9vZ056YjR1SlFnVHVjMG9rQQ?oc=5",
      "pubDate": "2026-12-26T13:14:00.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "성탄절 삼남매 잃고 집마저 불탔는데…안전보험금 못 받는다",
@@ -3443,8 +3510,8 @@
      "title": "하이닉스 세계 첫 HBM4E 양산…8단 먼저 찍는다",
      "link": "https://www.sedaily.com/article/20131326",
      "pubDate": "2026-12-27T08:24:36.000Z",
-     "n": 4,
-     "score": 11.8
+     "n": 5,
+     "score": 16.3
     }
    ],
    "topsFrom": "page",
@@ -3475,6 +3542,13 @@
      "title": "대구시, 올해 취약계층 주거 지원 806건·상담 8천933건",
      "link": "https://www.yna.co.kr/view/AKR20261227038200053",
      "pubDate": "2026-12-27T05:48:23.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "대구시, 내년 서울에 섬유 상설전시장 조성…판로 확대 지원",
+     "link": "https://www.yna.co.kr/view/AKR20261227037300053",
+     "pubDate": "2026-12-27T05:44:24.000Z",
      "n": 1,
      "score": 0
     },
@@ -3874,7 +3948,7 @@
      "title": "부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져",
      "link": "https://www.yna.co.kr/view/AKR20261225000200002",
      "pubDate": "2026-12-26T20:51:00.000Z",
-     "n": 6,
+     "n": 7,
      "score": 20
     },
     {
@@ -4044,16 +4118,16 @@
      "pubDate": "2026-12-25T21:00:00.000Z",
      "n": 1,
      "score": -0.7
-    },
-    {
-     "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
-     "link": "https://www.yna.co.kr/view/AKR20261225047800001",
-     "pubDate": "2026-12-25T08:01:33.000Z",
-     "n": 1,
-     "score": 1
     }
    ],
    "tops": [
+    {
+     "title": "이형일 부총리, 경제현안간담회서 양극화 대응 추진방향 논의",
+     "link": "https://www.yna.co.kr/view/AKR20261227061700002?section=economy/all",
+     "pubDate": "2026-12-27T12:36:50.000Z",
+     "n": 1,
+     "score": -1
+    },
     {
      "title": "李대통령 \"일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것\"",
      "link": "https://www.yna.co.kr/view/AKR20261227055000001?section=economy/all",
@@ -4067,13 +4141,6 @@
      "pubDate": "2026-12-27T07:18:21.000Z",
      "n": 2,
      "score": 5
-    },
-    {
-     "title": "대구시, 내년 서울에 섬유 상설전시장 조성…판로 확대 지원",
-     "link": "https://www.yna.co.kr/view/AKR20261227037300053?section=economy/all",
-     "pubDate": "2026-12-27T05:44:24.000Z",
-     "n": 1,
-     "score": 2
     }
    ],
    "topsFrom": "page",
