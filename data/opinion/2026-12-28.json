@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generatedAt": "2026-12-27T19:48:59.167Z",
+ "generatedAt": "2026-12-27T21:50:04.361Z",
  "debates": [
   {
    "topic": [
@@ -20,6 +20,33 @@
     {
      "title": "불법 정치자금 길 터준 윤석열 ‘공짜 여론조사 무죄’ 대법 판결",
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1293723.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "핵잠",
+    "건조",
+    "시작"
+   ],
+   "both": true,
+   "papers": 2,
+   "sides": [
+    {
+     "title": "“핵잠 건조 시작”… 한미 공동의 로드맵부터 서둘러야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273256/2",
+     "pubDate": "2026-12-27T14:30:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "이 대통령 “핵잠 건조 시작”, 대미 안보협상 속도 내야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1293846.html",
      "pubDate": null,
      "kind": "사설",
      "src": "한겨레",
@@ -70,6 +97,12 @@
    "home": "https://www.chosun.com/opinion/",
    "items": [
     {
+     "title": "文정부 7.6배 공정위의 과잉 과징금, 칭찬받을 일인가",
+     "link": "https://www.chosun.com/opinion/editorial/2026/12/28/EZR7S4GBBNAKHMG6EWUYEE46PU/",
+     "pubDate": "2026-12-27T15:00:00.000Z",
+     "kind": "사설"
+    },
+    {
      "title": "영하 20도 광장의 외침, 귀 닫은 대통령의 공허한 딴청",
      "link": "https://www.chosun.com/opinion/editorial/2026/12/28/7SQQUOVNHNCRPFO65LV2W7EX7I/",
      "pubDate": "2026-12-27T15:20:00.000Z",
@@ -79,12 +112,6 @@
      "title": "궁지 몰린 민주당, 탄핵 심판에 음모론까지 끌어들였다",
      "link": "https://www.chosun.com/opinion/editorial/2026/12/28/VC5NZYX3DFE65BMCXDMIM5J7ZM/",
      "pubDate": "2026-12-27T15:10:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "文정부 7.6배 공정위의 과잉 과징금, 칭찬받을 일인가",
-     "link": "https://www.chosun.com/opinion/editorial/2026/12/28/EZR7S4GBBNAKHMG6EWUYEE46PU/",
-     "pubDate": "2026-12-27T15:00:00.000Z",
      "kind": "사설"
     },
     {
@@ -294,8 +321,80 @@
    "name": "동아일보",
    "lean": "보수",
    "home": "https://www.donga.com/news/Opinion",
-   "items": [],
-   "error": "https://rss.donga.com/editorials.xml… The operation was aborted due to timeout"
+   "items": [
+    {
+     "title": "“핵잠 건조 시작”… 한미 공동의 로드맵부터 서둘러야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273256/2",
+     "pubDate": "2026-12-27T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "李 “권한은 의사 반해 강제할 수 있는 힘”… 설득부터 하고 할 말",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273260/2",
+     "pubDate": "2026-12-27T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "호주 SNS 규제하니 “폰 대신 친구”… 먼저 발의한 우리는?",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273258/2",
+     "pubDate": "2026-12-27T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "[천광암 칼럼]李, 한준호 경질로 ‘불통의 벽’ 허물어야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273249/2",
+     "pubDate": "2026-12-27T14:18:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[횡설수설/김창덕]中의 비밀무기 ‘光모듈’",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273247/2",
+     "pubDate": "2026-12-27T14:15:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[특파원 칼럼/곽도영]돌아온 실리콘 장벽과 트럼프의 딜레마",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273263/2",
+     "pubDate": "2026-12-27T14:12:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[광화문에서/위은지]AI로 쉬운 일 사라진 일터… 흔들리는 ‘숙련 사다리’",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273251/2",
+     "pubDate": "2026-12-27T14:09:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[고양이 눈]끈기",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273244/2",
+     "pubDate": "2026-12-27T14:06:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "우린, 달에 갈 거니까[내가 만난 명문장/박수빈]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273253/2",
+     "pubDate": "2026-12-27T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "14년 선배보다 연봉 80% 더 받은 신참… 파격 대우에 명작으로 답하다[양정무의 미술과 경제]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273164/2",
+     "pubDate": "2026-12-27T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "숲의 향기를 품은 겨울 치즈, 몽도르[정기범의 본 아페티]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273156/2",
+     "pubDate": "2026-12-27T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "내 자산 수명을 늘리는 네 가지 전략[김동엽의 금퇴 이야기]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273158/2",
+     "pubDate": "2026-12-27T14:00:00.000Z",
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "hankook",
@@ -378,6 +477,18 @@
      "kind": "사설"
     },
     {
+     "title": "올공 시즌2는 없다 [한겨레 프리즘]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1293887.html",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "트럼프와 푸틴의 ‘혼자 추는 탱고’ [세계의 창]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1293881.html",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
      "title": "진실과 책임 없는 2년 [기고]",
      "link": "https://www.hani.co.kr/arti/opinion/column/1293855.html",
      "pubDate": null,
@@ -446,18 +557,6 @@
     {
      "title": "‘준비 없는 이별’은 그만 부르리 [박중철 당신의 마침표]",
      "link": "https://www.hani.co.kr/arti/opinion/column/1293593.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "젠슨 황, 왕이 되려던 남자 [제정임의 탐조등]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1293592.html",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "AfD 돌풍 이끈 독일의 ‘새로운 분단시대’ [특파원 칼럼]",
-     "link": "https://www.hani.co.kr/arti/opinion/column/1293591.html",
      "pubDate": null,
      "kind": "칼럼"
     }
