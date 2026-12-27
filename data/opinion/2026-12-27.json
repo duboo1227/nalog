@@ -1,7 +1,41 @@
 {
  "date": "2026-12-27",
- "generatedAt": "2026-12-27T13:20:43.583Z",
+ "generatedAt": "2026-12-27T14:39:43.612Z",
  "debates": [
+  {
+   "topic": [
+    "반도체",
+    "새해"
+   ],
+   "both": true,
+   "papers": 3,
+   "sides": [
+    {
+     "title": "‘美 반도체, 中 로봇’ 수출 통제… 韓 생존 위한 틈새 전략 찾아야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261225/135268308/2",
+     "pubDate": "2026-12-25T14:30:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "새해 반도체 빼곤 경기 빨간불, 비상한 대응으로 헤쳐나가길",
+     "link": "https://www.khan.co.kr/article/202612271816001/",
+     "pubDate": "2026-12-27T09:16:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    },
+    {
+     "title": "한은 새해도 ‘금리인상’ 시사, 취약계층 고통 살피길",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1293845.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
   {
    "topic": [
     "심판"
@@ -45,6 +79,33 @@
     {
      "title": "불법 정치자금 길 터준 윤석열 ‘공짜 여론조사 무죄’ 대법 판결",
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1293723.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "핵잠",
+    "건조",
+    "시작"
+   ],
+   "both": true,
+   "papers": 2,
+   "sides": [
+    {
+     "title": "“핵잠 건조 시작”… 한미 공동의 로드맵부터 서둘러야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273256/2",
+     "pubDate": "2026-12-27T14:30:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "이 대통령 “핵잠 건조 시작”, 대미 안보협상 속도 내야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1293846.html",
      "pubDate": null,
      "kind": "사설",
      "src": "한겨레",
@@ -95,6 +156,12 @@
      "link": "https://www.chosun.com/opinion/editorial/2026/12/25/F4UVOZ5VLJENJNNPP2O7EIHOKA/",
      "pubDate": "2026-12-24T15:00:00.000Z",
      "kind": "사설"
+    },
+    {
+     "title": "[기고] 청년들이 깨운 K정치, 세계가 주목하는 민주주의",
+     "link": "https://www.chosun.com/opinion/contribution/2026/12/27/LDPV4FQIK5AJHNIZZWLFWAGKKM/",
+     "pubDate": "2026-12-27T14:36:00.000Z",
+     "kind": "칼럼"
     },
     {
      "title": "[만물상] 김주애 ‘명품 사랑’",
@@ -273,8 +340,128 @@
    "name": "동아일보",
    "lean": "보수",
    "home": "https://www.donga.com/news/Opinion",
-   "items": [],
-   "error": "https://rss.donga.com/editorials.xml… The operation was aborted due to timeout"
+   "items": [
+    {
+     "title": "“핵잠 건조 시작”… 한미 공동의 로드맵부터 서둘러야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273256/2",
+     "pubDate": "2026-12-27T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "李 “권한은 의사 반해 강제할 수 있는 힘”… 설득부터 하고 할 말",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273260/2",
+     "pubDate": "2026-12-27T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "호주 SNS 규제하니 “폰 대신 친구”… 먼저 발의한 우리는?",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273258/2",
+     "pubDate": "2026-12-27T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "‘美 반도체, 中 로봇’ 수출 통제… 韓 생존 위한 틈새 전략 찾아야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261225/135268308/2",
+     "pubDate": "2026-12-25T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "“국가시험 AI 커닝 의심 8901명”… 엄두도 못 내게 발본색원을",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261225/135268312/2",
+     "pubDate": "2026-12-25T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "끝이 보이는 전기차 캐즘… 이젠 속도전에 초격차 싸움",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261225/135268310/2",
+     "pubDate": "2026-12-25T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "[천광암 칼럼]李, 한준호 경질로 ‘불통의 벽’ 허물어야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273249/2",
+     "pubDate": "2026-12-27T14:18:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "中의 비밀무기 ‘光모듈’ [횡설수설/김창덕]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273247/2",
+     "pubDate": "2026-12-27T14:15:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[특파원 칼럼/곽도영]돌아온 실리콘 장벽과 트럼프의 딜레마",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273263/2",
+     "pubDate": "2026-12-27T14:12:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[광화문에서/위은지]AI로 쉬운 일 사라진 일터… 흔들리는 ‘숙련 사다리’",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273251/2",
+     "pubDate": "2026-12-27T14:09:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[고양이 눈]끈기",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273244/2",
+     "pubDate": "2026-12-27T14:06:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "우린, 달에 갈 거니까[내가 만난 명문장/박수빈]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273253/2",
+     "pubDate": "2026-12-27T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "14년 선배보다 연봉 80% 더 받은 신참… 파격 대우에 명작으로 답하다[양정무의 미술과 경제]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273164/2",
+     "pubDate": "2026-12-27T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "숲의 향기를 품은 겨울 치즈, 몽도르[정기범의 본 아페티]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273156/2",
+     "pubDate": "2026-12-27T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "내 자산 수명을 늘리는 네 가지 전략[김동엽의 금퇴 이야기]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273158/2",
+     "pubDate": "2026-12-27T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[횡설수설/신광영]“엄마 SNS에 올린 내 사진 내려줘”",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261225/135268299/2",
+     "pubDate": "2026-12-25T14:18:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[오늘과 내일/유원모]빅테크가 판 늪에서 홀로 싸우는 열여덟 살",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261225/135268315/2",
+     "pubDate": "2026-12-25T14:15:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[동아시론/조준모]‘정년’ 숫자보다 실질 고용 기간이 중요하다",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261225/135268301/2",
+     "pubDate": "2026-12-25T14:12:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[광화문에서/박훈상]靑에 걸린 ‘석청 사진’ 차라리 떼는 게 낫겠다",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261225/135268303/2",
+     "pubDate": "2026-12-25T14:09:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[고양이 눈]집으로 가는 길",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261225/135268296/2",
+     "pubDate": "2026-12-25T14:06:00.000Z",
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "hankook",
