@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generatedAt": "2026-12-29T20:16:31.153Z",
+ "generatedAt": "2026-12-29T21:50:41.959Z",
  "debates": [
   {
    "topic": [
@@ -9,8 +9,16 @@
     "가점"
    ],
    "both": true,
-   "papers": 4,
+   "papers": 5,
    "sides": [
+    {
+     "title": "탄핵 밀어붙여 놓고 책임질 일 아니라는 여당 대표",
+     "link": "https://www.joongang.co.kr/article/25491483",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
     {
      "title": "탄핵 결정은 자기 몫, 책임은 남의 몫이라는 與 대표",
      "link": "https://www.chosun.com/opinion/editorial/2026/12/29/AV23ER5D2NAI3I2K2TSEXNV7CU/",
@@ -55,12 +63,12 @@
   },
   {
    "topic": [
-    "쿠바",
     "트럼프",
+    "쿠바",
     "공습"
    ],
    "both": true,
-   "papers": 4,
+   "papers": 5,
    "sides": [
     {
      "title": "美, 쿠바 공습… ‘트럼프 남은 2년’ 이런 장면 몇 번 더 보게 될까",
@@ -68,6 +76,14 @@
      "pubDate": "2026-12-28T14:30:00.000Z",
      "kind": "사설",
      "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "국제 질서 초불확실성 키운 트럼프의 군사모험주의",
+     "link": "https://www.joongang.co.kr/article/25491832",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
      "lean": "보수"
     },
     {
@@ -89,6 +105,41 @@
     {
      "title": "트럼프의 불법적 쿠바 공격, 단호히 규탄한다",
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1294047.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "제주항공",
+    "참사",
+    "2주기"
+   ],
+   "both": true,
+   "papers": 3,
+   "sides": [
+    {
+     "title": "책임지는 사람 아무도 없는 무안 제주항공 참사 2주기",
+     "link": "https://www.joongang.co.kr/article/25491480",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
+     "title": "제주항공 참사 2주기에 사과한 이 대통령, 말뿐이어선 안 될 것",
+     "link": "https://www.khan.co.kr/article/202612291815001/",
+     "pubDate": "2026-12-29T09:15:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    },
+    {
+     "title": "제주항공 여객기 참사 2년인데, 진상규명도 안 됐다니",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1294019.html",
      "pubDate": null,
      "kind": "사설",
      "src": "한겨레",
@@ -167,6 +218,12 @@
      "kind": "사설"
     },
     {
+     "title": "[김철중의 생로병사] 1400억 상금 걸린 ‘회춘술’ 대회, 75세를 55세로 돌려라",
+     "link": "https://www.chosun.com/opinion/essay/2026/12/29/UGPGDPYHVREULLLKT2FKNNHKTU/",
+     "pubDate": "2026-12-29T14:31:00.000Z",
+     "kind": "칼럼"
+    },
+    {
      "title": "[朝鮮칼럼] 정치가 금융을 뒤흔든 한 해",
      "link": "https://www.chosun.com/opinion/chosun_column/2026/12/29/CRIIVLCOYBCR7FPNNMRGHSCIME/",
      "pubDate": "2026-12-29T14:55:00.000Z",
@@ -206,12 +263,6 @@
      "title": "[신문 속 작은 창문] [27] 이 사진은 ‘가짜’입니다",
      "link": "https://www.chosun.com/opinion/column/2026/12/29/TTZURK4FJFE6XLZYYAQECJM2FA/",
      "pubDate": "2026-12-29T14:32:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[김철중의 생로병사] 1400억 상금 걸린 ‘회춘술’ 대회, 75세를 55세로 돌려라",
-     "link": "https://www.chosun.com/opinion/essay/2026/12/29/UGPGDPYHVREULLLKT2FKNNHKTU/",
-     "pubDate": "2026-12-29T14:31:00.000Z",
      "kind": "칼럼"
     },
     {
@@ -257,8 +308,128 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [],
-   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
+   "items": [
+    {
+     "title": "하필이면 한준호 장관에게 가짜뉴스 대응 맡기나",
+     "link": "https://www.joongang.co.kr/article/25491833",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "국제 질서 초불확실성 키운 트럼프의 군사모험주의",
+     "link": "https://www.joongang.co.kr/article/25491832",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "공공기관 지방 이전, 당위만 앞세워선 성공할 수 없다",
+     "link": "https://www.joongang.co.kr/article/25491831",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "탄핵 밀어붙여 놓고 책임질 일 아니라는 여당 대표",
+     "link": "https://www.joongang.co.kr/article/25491483",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "전월세난에도 강남 아파트만 바라보는 대통령",
+     "link": "https://www.joongang.co.kr/article/25491481",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "책임지는 사람 아무도 없는 무안 제주항공 참사 2주기",
+     "link": "https://www.joongang.co.kr/article/25491480",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "[한 컷] 뜨거운 노병",
+     "link": "https://www.joongang.co.kr/article/25491436",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "전작권 전환, 핵심은 대북 억제력이다",
+     "link": "https://www.joongang.co.kr/article/25491830",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "대통령 말대로 이기면 다 해도 되나",
+     "link": "https://www.joongang.co.kr/article/25491829",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "이재명과 윤석열의 평행이론",
+     "link": "https://www.joongang.co.kr/article/25491828",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "이석연 “조희대 탄핵, 2월 안에 헌재서 ‘전원일치’ 기각 확신”",
+     "link": "https://www.joongang.co.kr/article/25491826",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "노쇠는 ‘삶의 마지막 단계 진입구’…초고령 여성 66~86% 위험",
+     "link": "https://www.joongang.co.kr/article/25491824",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "무가치함을 지운 어느 시상식의 울림",
+     "link": "https://www.joongang.co.kr/article/25491821",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "코러스, 서강대교를 파라도이 삼아",
+     "link": "https://www.joongang.co.kr/article/25491817",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "헤매고 다닐 준비",
+     "link": "https://www.joongang.co.kr/article/25491816",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "붕괴된 신뢰 자본의 복원과 AI 거버넌스",
+     "link": "https://www.joongang.co.kr/article/25491814",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "선비정신의 수난",
+     "link": "https://www.joongang.co.kr/article/25491779",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
+     "link": "https://www.joongang.co.kr/article/25400758",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
+     "link": "https://www.joongang.co.kr/article/25394046",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "역할 애매한 중수청…이대로는 사건 피해자 부담만 증가한다",
+     "link": "https://www.joongang.co.kr/article/25387011",
+     "pubDate": null,
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "donga",
@@ -455,8 +626,8 @@
      "kind": "칼럼"
     },
     {
-     "title": "수사기관장, 믿음이 자격인가",
-     "link": "https://www.hankookilbo.com/news/article/A2026122814340000130",
+     "title": "미중 반도체-희토류 충돌 현실화, 둑 단단히 쌓아야",
+     "link": "https://www.hankookilbo.com/news/article/A2026122815300001156",
      "pubDate": null,
      "kind": "칼럼"
     },
@@ -473,14 +644,14 @@
      "kind": "칼럼"
     },
     {
-     "title": "미중 반도체-희토류 충돌 현실화, 둑 단단히 쌓아야",
-     "link": "https://www.hankookilbo.com/news/article/A2026122815300001156",
+     "title": "교육 대계 청사진서 ‘대입’ 빠져… 국교위 1년간 뭘 했나",
+     "link": "https://www.hankookilbo.com/news/article/A2026122814170005167",
      "pubDate": null,
      "kind": "칼럼"
     },
     {
-     "title": "교육 대계 청사진서 ‘대입’ 빠져… 국교위 1년간 뭘 했나",
-     "link": "https://www.hankookilbo.com/news/article/A2026122814170005167",
+     "title": "수사기관장, 믿음이 자격인가",
+     "link": "https://www.hankookilbo.com/news/article/A2026122814340000130",
      "pubDate": null,
      "kind": "칼럼"
     }
