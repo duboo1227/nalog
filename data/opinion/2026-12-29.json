@@ -1,26 +1,88 @@
 {
  "date": "2026-12-29",
- "generatedAt": "2026-12-29T00:04:14.249Z",
+ "generatedAt": "2026-12-29T02:06:00.111Z",
  "debates": [
   {
    "topic": [
-    "제주항공",
-    "참사"
+    "쿠바",
+    "트럼프",
+    "공습"
+   ],
+   "both": true,
+   "papers": 3,
+   "sides": [
+    {
+     "title": "美, 쿠바 공습… ‘트럼프 남은 2년’ 이런 장면 몇 번 더 보게 될까",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135279998/2",
+     "pubDate": "2026-12-28T14:30:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "미 의회도 초당적으로 반대한 트럼프 정부의 쿠바 공습 규탄한다",
+     "link": "https://www.khan.co.kr/article/202612281915001/",
+     "pubDate": "2026-12-28T10:15:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    },
+    {
+     "title": "트럼프의 불법적 쿠바 공격, 단호히 규탄한다",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1294047.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "맹탕",
+    "국교위"
    ],
    "both": true,
    "papers": 2,
    "sides": [
     {
-     "title": "책임지는 사람 아무도 없는 무안 제주항공 참사 2주기",
-     "link": "https://www.joongang.co.kr/article/25491480",
-     "pubDate": null,
+     "title": "대입-내신 빠진 ‘맹탕’ 백년대계… 4년 허송한 ‘옥상옥’ 국교위",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135280000/2",
+     "pubDate": "2026-12-28T14:24:00.000Z",
      "kind": "사설",
-     "src": "중앙일보",
+     "src": "동아일보",
      "lean": "보수"
     },
     {
-     "title": "제주항공 여객기 참사 2년인데, 진상규명도 안 됐다니",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1294019.html",
+     "title": "대입 개편 등 난제 빠진 국교위의 ‘맹탕’ 10년 국가교육계획 시안",
+     "link": "https://www.khan.co.kr/article/202612281810011/",
+     "pubDate": "2026-12-28T09:10:01.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "핵잠",
+    "건조",
+    "시작"
+   ],
+   "both": true,
+   "papers": 2,
+   "sides": [
+    {
+     "title": "“핵잠 건조 시작”… 한미 공동의 로드맵부터 서둘러야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273256/2",
+     "pubDate": "2026-12-27T14:30:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "이 대통령 “핵잠 건조 시작”, 대미 안보협상 속도 내야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1293846.html",
      "pubDate": null,
      "kind": "사설",
      "src": "한겨레",
@@ -36,11 +98,11 @@
    "papers": 2,
    "sides": [
     {
-     "title": "대통령에겐 강제할 권한보다 타협의 리더십이 필요하다",
-     "link": "https://www.joongang.co.kr/article/25491166",
-     "pubDate": null,
+     "title": "李 “권한은 의사 반해 강제할 수 있는 힘”… 설득부터 하고 할 말",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273260/2",
+     "pubDate": "2026-12-27T14:27:00.000Z",
      "kind": "사설",
-     "src": "중앙일보",
+     "src": "동아일보",
      "lean": "보수"
     },
     {
@@ -59,16 +121,8 @@
     "탄핵"
    ],
    "both": false,
-   "papers": 3,
+   "papers": 2,
    "sides": [
-    {
-     "title": "탄핵 밀어붙여 놓고 책임질 일 아니라는 여당 대표",
-     "link": "https://www.joongang.co.kr/article/25491483",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
     {
      "title": "탄핵 결정은 자기 몫, 책임은 남의 몫이라는 與 대표",
      "link": "https://www.chosun.com/opinion/editorial/2026/12/29/AV23ER5D2NAI3I2K2TSEXNV7CU/",
@@ -84,32 +138,6 @@
      "kind": "칼럼",
      "src": "한국일보",
      "lean": "중도"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "대입",
-    "국교위"
-   ],
-   "both": false,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "교육 대계 청사진서 ‘대입’ 빠져… 국교위 1년간 뭘 했나",
-     "link": "https://www.hankookilbo.com/news/article/A2026122814170005167",
-     "pubDate": null,
-     "kind": "칼럼",
-     "src": "한국일보",
-     "lean": "중도"
-    },
-    {
-     "title": "대입 개편 등 난제 빠진 국교위의 ‘맹탕’ 10년 국가교육계획 시안",
-     "link": "https://www.khan.co.kr/article/202612281810011/",
-     "pubDate": "2026-12-28T09:10:01.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
     }
    ]
   },
@@ -274,136 +302,136 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [
-    {
-     "title": "탄핵 밀어붙여 놓고 책임질 일 아니라는 여당 대표",
-     "link": "https://www.joongang.co.kr/article/25491483",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "전월세난에도 강남 아파트만 바라보는 대통령",
-     "link": "https://www.joongang.co.kr/article/25491481",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "책임지는 사람 아무도 없는 무안 제주항공 참사 2주기",
-     "link": "https://www.joongang.co.kr/article/25491480",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "대통령에겐 강제할 권한보다 타협의 리더십이 필요하다",
-     "link": "https://www.joongang.co.kr/article/25491166",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "장탄식으로 끝나는 증시, 책임은 누가 지나",
-     "link": "https://www.joongang.co.kr/article/25491165",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "종합특검 기소한 7명 모두 무죄…검사라면 중징계감이다",
-     "link": "https://www.joongang.co.kr/article/25491164",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "[한 컷] 뜨거운 노병",
-     "link": "https://www.joongang.co.kr/article/25491436",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "금리 올리며 재정지출 늘리면 벌어지는 일",
-     "link": "https://www.joongang.co.kr/article/25491478",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "2026 한국 정치, 위선마저 버리다",
-     "link": "https://www.joongang.co.kr/article/25491474",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "초등 교과서의 삼권분립 정신 훼손한 정치권",
-     "link": "https://www.joongang.co.kr/article/25491473",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "내치 안정 없이 외치 성공 어렵다",
-     "link": "https://www.joongang.co.kr/article/25491472",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "눈물 흘린 독일, 빗장 건 미국",
-     "link": "https://www.joongang.co.kr/article/25491468",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "김수환의 사심 없는 민주 실천, 오만한 정치가 배워야",
-     "link": "https://www.joongang.co.kr/article/25491467",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "너의 목소리가 들려",
-     "link": "https://www.joongang.co.kr/article/25491462",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "AI가 바꾼 자본의 향방",
-     "link": "https://www.joongang.co.kr/article/25491459",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "민주당의 선택적 평등",
-     "link": "https://www.joongang.co.kr/article/25491456",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
-     "link": "https://www.joongang.co.kr/article/25400758",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
-     "link": "https://www.joongang.co.kr/article/25394046",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "역할 애매한 중수청…이대로는 사건 피해자 부담만 증가한다",
-     "link": "https://www.joongang.co.kr/article/25387011",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "순기능보다 역기능 커진 전세, 질서 있는 퇴장 정책 펴야",
-     "link": "https://www.joongang.co.kr/article/25379591",
-     "pubDate": null,
-     "kind": "칼럼"
-    }
-   ]
+   "items": [],
+   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
   },
   {
    "id": "donga",
    "name": "동아일보",
    "lean": "보수",
    "home": "https://www.donga.com/news/Opinion",
-   "items": [],
-   "error": "https://rss.donga.com/editorials.xml… The operation was aborted due to timeout"
+   "items": [
+    {
+     "title": "美, 쿠바 공습… ‘트럼프 남은 2년’ 이런 장면 몇 번 더 보게 될까",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135279998/2",
+     "pubDate": "2026-12-28T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "도움받은 이가 돕는 이로… 우리 사회 데우는 기부의 힘",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135280002/2",
+     "pubDate": "2026-12-28T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "대입-내신 빠진 ‘맹탕’ 백년대계… 4년 허송한 ‘옥상옥’ 국교위",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135280000/2",
+     "pubDate": "2026-12-28T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "“핵잠 건조 시작”… 한미 공동의 로드맵부터 서둘러야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273256/2",
+     "pubDate": "2026-12-27T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "李 “권한은 의사 반해 강제할 수 있는 힘”… 설득부터 하고 할 말",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273260/2",
+     "pubDate": "2026-12-27T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "호주 SNS 규제하니 “폰 대신 친구”… 먼저 발의한 우리는?",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273258/2",
+     "pubDate": "2026-12-27T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "[이철희 칼럼]내치를 외교로 만회할 수 있다는 착각",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135280017/2",
+     "pubDate": "2026-12-28T14:21:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "세계 집값 16개 분기 연속 하락 [횡설수설/박용]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135280015/2",
+     "pubDate": "2026-12-28T14:18:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[오늘과 내일/이상훈]고금리 청구서, 이자는 자영업자가 낸다",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135280005/2",
+     "pubDate": "2026-12-28T14:15:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[광화문에서/박성민]어느 괴짜 의사가 사재 털어 필수과 병원 짓는 이유",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135280009/2",
+     "pubDate": "2026-12-28T14:12:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "등잔불 아래서 읽었던 ‘국부론’[주성하의 서울과 평양 사이]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135279793/2",
+     "pubDate": "2026-12-28T14:09:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[고양이 눈]사랑의 볶음밥",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135280012/2",
+     "pubDate": "2026-12-28T14:06:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "엔랴쿠지에서 만난 평화의 가치[임용한의 전쟁사]〈448〉",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135280007/2",
+     "pubDate": "2026-12-28T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "진화냐 멸종이냐… 인간의 미래묻는 ‘AI 문명시대’[강인욱의 세상만사의 기원]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135279838/2",
+     "pubDate": "2026-12-28T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "인연의 물리학[이기진의 만만한 과학]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135279791/2",
+     "pubDate": "2026-12-28T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[신문과 놀자!/인문학으로 세상 읽기]“이쪽이냐 저쪽이냐” 듣는 조선족… 소설로 본 ‘경계인의 삶’",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135279522/2",
+     "pubDate": "2026-12-28T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[신문과 놀자!/피플 in 뉴스]노벨 평화상 받은 ‘남아공 인권 수호자’ 나비 필라이",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135279529/2",
+     "pubDate": "2026-12-28T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[신문과 놀자!/미션 나의 문해력]대두(擡頭)",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135279525/2",
+     "pubDate": "2026-12-28T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[천광암 칼럼]李, 한준호 경질로 ‘불통의 벽’ 허물어야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273249/2",
+     "pubDate": "2026-12-27T14:18:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[횡설수설/김창덕]中의 비밀무기 ‘光모듈’",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273247/2",
+     "pubDate": "2026-12-27T14:15:00.000Z",
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "hankook",
