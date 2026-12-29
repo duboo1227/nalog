@@ -1,7 +1,40 @@
 {
  "date": "2026-12-29",
- "generatedAt": "2026-12-29T02:06:00.111Z",
+ "generatedAt": "2026-12-29T03:43:02.919Z",
  "debates": [
+  {
+   "topic": [
+    "권한"
+   ],
+   "both": true,
+   "papers": 3,
+   "sides": [
+    {
+     "title": "李 “권한은 의사 반해 강제할 수 있는 힘”… 설득부터 하고 할 말",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273260/2",
+     "pubDate": "2026-12-27T14:27:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "대통령에겐 강제할 권한보다 타협의 리더십이 필요하다",
+     "link": "https://www.joongang.co.kr/article/25491166",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
+     "title": "‘강제할 권한’ 강조한 이 대통령, 지금 필요한 건 국정 신뢰 회복",
+     "link": "https://www.khan.co.kr/article/202612281810001/",
+     "pubDate": "2026-12-28T09:10:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    }
+   ]
+  },
   {
    "topic": [
     "쿠바",
@@ -30,6 +63,32 @@
     {
      "title": "트럼프의 불법적 쿠바 공격, 단호히 규탄한다",
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1294047.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "제주항공",
+    "참사"
+   ],
+   "both": true,
+   "papers": 2,
+   "sides": [
+    {
+     "title": "책임지는 사람 아무도 없는 무안 제주항공 참사 2주기",
+     "link": "https://www.joongang.co.kr/article/25491480",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
+     "title": "제주항공 여객기 참사 2년인데, 진상규명도 안 됐다니",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1294019.html",
      "pubDate": null,
      "kind": "사설",
      "src": "한겨레",
@@ -92,37 +151,20 @@
   },
   {
    "topic": [
-    "권한"
-   ],
-   "both": true,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "李 “권한은 의사 반해 강제할 수 있는 힘”… 설득부터 하고 할 말",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261227/135273260/2",
-     "pubDate": "2026-12-27T14:27:00.000Z",
-     "kind": "사설",
-     "src": "동아일보",
-     "lean": "보수"
-    },
-    {
-     "title": "‘강제할 권한’ 강조한 이 대통령, 지금 필요한 건 국정 신뢰 회복",
-     "link": "https://www.khan.co.kr/article/202612281810001/",
-     "pubDate": "2026-12-28T09:10:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
     "대표",
     "탄핵"
    ],
    "both": false,
-   "papers": 2,
+   "papers": 3,
    "sides": [
+    {
+     "title": "탄핵 밀어붙여 놓고 책임질 일 아니라는 여당 대표",
+     "link": "https://www.joongang.co.kr/article/25491483",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
     {
      "title": "탄핵 결정은 자기 몫, 책임은 남의 몫이라는 與 대표",
      "link": "https://www.chosun.com/opinion/editorial/2026/12/29/AV23ER5D2NAI3I2K2TSEXNV7CU/",
@@ -212,6 +254,30 @@
      "kind": "사설"
     },
     {
+     "title": "[전문기자의 시선] 미·중이 상대에게 빼든 칼, 한국이 먼저 베일 수 있다",
+     "link": "https://www.chosun.com/opinion/column/2026/12/28/NAKJARN4OJEQZAOO4NLTICSGEU/",
+     "pubDate": "2026-12-28T14:31:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[윤영호의 게임의 시선] 골프는 운 좋으면 챔피언, 규칙 어기면 ‘벌타’",
+     "link": "https://www.chosun.com/opinion/specialist_column/2026/12/28/IMFEP47TL5G5XP33XUUCML7UYM/",
+     "pubDate": "2026-12-28T14:34:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[윤희영의 News English] 윗몸 일으키기로는 뱃살 못 뺀다",
+     "link": "https://www.chosun.com/opinion/specialist_column/2026/12/28/AVG3ANSNXFDLPK2IOQN7EOWGDM/",
+     "pubDate": "2026-12-28T14:35:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[류호정의 톱밥 먹는 중입니다] [37] 임신과 목공 사이에서",
+     "link": "https://www.chosun.com/opinion/specialist_column/2026/12/28/6V3G4BOTTZHANDCIPI6NQK73OA/",
+     "pubDate": "2026-12-28T14:36:00.000Z",
+     "kind": "칼럼"
+    },
+    {
      "title": "[朝鮮칼럼] 새로운 ‘악의 축’ 드론 공세, 이대로 당할 것인가",
      "link": "https://www.chosun.com/opinion/chosun_column/2026/12/28/WX3Q7XXSARDMTNGVVREOQLPMDA/",
      "pubDate": "2026-12-28T14:55:00.000Z",
@@ -248,24 +314,6 @@
      "kind": "칼럼"
     },
     {
-     "title": "[류호정의 톱밥 먹는 중입니다] [37] 임신과 목공 사이에서",
-     "link": "https://www.chosun.com/opinion/specialist_column/2026/12/28/6V3G4BOTTZHANDCIPI6NQK73OA/",
-     "pubDate": "2026-12-28T14:36:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[윤희영의 News English] 윗몸 일으키기로는 뱃살 못 뺀다",
-     "link": "https://www.chosun.com/opinion/specialist_column/2026/12/28/AVG3ANSNXFDLPK2IOQN7EOWGDM/",
-     "pubDate": "2026-12-28T14:35:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[윤영호의 게임의 시선] 골프는 운 좋으면 챔피언, 규칙 어기면 ‘벌타’",
-     "link": "https://www.chosun.com/opinion/specialist_column/2026/12/28/IMFEP47TL5G5XP33XUUCML7UYM/",
-     "pubDate": "2026-12-28T14:34:00.000Z",
-     "kind": "칼럼"
-    },
-    {
      "title": "[김교석의 남자의 물건] [48] 청춘의 목소리를 담은 옷",
      "link": "https://www.chosun.com/opinion/specialist_column/2026/12/28/7TAEMQ5VENHNZKQEFFGJW7PMWY/",
      "pubDate": "2026-12-28T14:33:00.000Z",
@@ -275,12 +323,6 @@
      "title": "[김성수의 지평선 너머] 민주주의는 자신에게 불리할 때 증명된다",
      "link": "https://www.chosun.com/opinion/specialist_column/2026/12/29/UJ7NFTWCGFDPLDDQM3EFKFU4WY/",
      "pubDate": "2026-12-28T14:32:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[전문기자의 시선] 미·중이 상대에게 빼든 칼, 한국이 먼저 베일 수 있다",
-     "link": "https://www.chosun.com/opinion/column/2026/12/28/NAKJARN4OJEQZAOO4NLTICSGEU/",
-     "pubDate": "2026-12-28T14:31:00.000Z",
      "kind": "칼럼"
     },
     {
@@ -302,8 +344,128 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [],
-   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
+   "items": [
+    {
+     "title": "탄핵 밀어붙여 놓고 책임질 일 아니라는 여당 대표",
+     "link": "https://www.joongang.co.kr/article/25491483",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "전월세난에도 강남 아파트만 바라보는 대통령",
+     "link": "https://www.joongang.co.kr/article/25491481",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "책임지는 사람 아무도 없는 무안 제주항공 참사 2주기",
+     "link": "https://www.joongang.co.kr/article/25491480",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "대통령에겐 강제할 권한보다 타협의 리더십이 필요하다",
+     "link": "https://www.joongang.co.kr/article/25491166",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "장탄식으로 끝나는 증시, 책임은 누가 지나",
+     "link": "https://www.joongang.co.kr/article/25491165",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "종합특검 기소한 7명 모두 무죄…검사라면 중징계감이다",
+     "link": "https://www.joongang.co.kr/article/25491164",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "[한 컷] 뜨거운 노병",
+     "link": "https://www.joongang.co.kr/article/25491436",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "금리 올리며 재정지출 늘리면 벌어지는 일",
+     "link": "https://www.joongang.co.kr/article/25491478",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "2026 한국 정치, 위선마저 버리다",
+     "link": "https://www.joongang.co.kr/article/25491474",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "초등 교과서의 삼권분립 정신 훼손한 정치권",
+     "link": "https://www.joongang.co.kr/article/25491473",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "내치 안정 없이 외치 성공 어렵다",
+     "link": "https://www.joongang.co.kr/article/25491472",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "눈물 흘린 독일, 빗장 건 미국",
+     "link": "https://www.joongang.co.kr/article/25491468",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "김수환의 사심 없는 민주 실천, 오만한 정치가 배워야",
+     "link": "https://www.joongang.co.kr/article/25491467",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "너의 목소리가 들려",
+     "link": "https://www.joongang.co.kr/article/25491462",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "AI가 바꾼 자본의 향방",
+     "link": "https://www.joongang.co.kr/article/25491459",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "민주당의 선택적 평등",
+     "link": "https://www.joongang.co.kr/article/25491456",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
+     "link": "https://www.joongang.co.kr/article/25400758",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
+     "link": "https://www.joongang.co.kr/article/25394046",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "역할 애매한 중수청…이대로는 사건 피해자 부담만 증가한다",
+     "link": "https://www.joongang.co.kr/article/25387011",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "순기능보다 역기능 커진 전세, 질서 있는 퇴장 정책 펴야",
+     "link": "https://www.joongang.co.kr/article/25379591",
+     "pubDate": null,
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "donga",
@@ -470,12 +632,6 @@
      "kind": "칼럼"
     },
     {
-     "title": "조희대 탄핵 정쟁에 볼모 잡힌 민생·청년 일몰법",
-     "link": "https://www.hankookilbo.com/news/article/A2026122713430001997",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
      "title": "미국 공정주택법과 '부동산, 설계된 절망'",
      "link": "https://www.hankookilbo.com/news/article/A2026122812120002767",
      "pubDate": null,
@@ -490,6 +646,12 @@
     {
      "title": "JFS 허송세월 1년",
      "link": "https://www.hankookilbo.com/news/article/A2026122708250002578",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "조희대 탄핵 정쟁에 볼모 잡힌 민생·청년 일몰법",
+     "link": "https://www.hankookilbo.com/news/article/A2026122713430001997",
      "pubDate": null,
      "kind": "칼럼"
     }
