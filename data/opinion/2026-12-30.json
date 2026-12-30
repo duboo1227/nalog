@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generatedAt": "2026-12-30T11:37:04.635Z",
+ "generatedAt": "2026-12-30T12:51:31.912Z",
  "debates": [
   {
    "topic": [
@@ -9,8 +9,16 @@
     "가점"
    ],
    "both": true,
-   "papers": 4,
+   "papers": 5,
    "sides": [
+    {
+     "title": "탄핵 밀어붙여 놓고 책임질 일 아니라는 여당 대표",
+     "link": "https://www.joongang.co.kr/article/25491483",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
     {
      "title": "탄핵 결정은 자기 몫, 책임은 남의 몫이라는 與 대표",
      "link": "https://www.chosun.com/opinion/editorial/2026/12/29/AV23ER5D2NAI3I2K2TSEXNV7CU/",
@@ -77,6 +85,33 @@
      "lean": "진보"
     }
    ]
+  },
+  {
+   "topic": [
+    "제주항공",
+    "참사",
+    "2주기"
+   ],
+   "both": true,
+   "papers": 2,
+   "sides": [
+    {
+     "title": "책임지는 사람 아무도 없는 무안 제주항공 참사 2주기",
+     "link": "https://www.joongang.co.kr/article/25491480",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
+     "title": "제주항공 참사 2주기에 사과한 이 대통령, 말뿐이어선 안 될 것",
+     "link": "https://www.khan.co.kr/article/202612291815001/",
+     "pubDate": "2026-12-29T09:15:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    }
+   ]
   }
  ],
  "outlets": [
@@ -121,6 +156,12 @@
      "link": "https://www.chosun.com/opinion/editorial/2026/12/29/OQPTFX25R5DFHKORJJCOHKBF54/",
      "pubDate": "2026-12-28T15:00:00.000Z",
      "kind": "사설"
+    },
+    {
+     "title": "[만물상] AI發 ‘최후의 날’과 벙커",
+     "link": "https://www.chosun.com/opinion/manmulsang/2026/12/30/L6TPQALFSVD33IOV3XBBG5V6WE/",
+     "pubDate": "2026-12-30T12:12:18.000Z",
+     "kind": "칼럼"
     },
     {
      "title": "[태평로] 떠나길 거부하는 86세대의 마지막 추태",
@@ -199,12 +240,6 @@
      "link": "https://www.chosun.com/opinion/specialist_column/2026/12/28/6V3G4BOTTZHANDCIPI6NQK73OA/",
      "pubDate": "2026-12-28T14:36:00.000Z",
      "kind": "칼럼"
-    },
-    {
-     "title": "[朝鮮칼럼] 새로운 ‘악의 축’ 드론 공세, 이대로 당할 것인가",
-     "link": "https://www.chosun.com/opinion/chosun_column/2026/12/28/WX3Q7XXSARDMTNGVVREOQLPMDA/",
-     "pubDate": "2026-12-28T14:55:00.000Z",
-     "kind": "칼럼"
     }
    ]
   },
@@ -213,16 +248,256 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [],
-   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
+   "items": [
+    {
+     "title": "하필이면 한준호 장관에게 가짜뉴스 대응 맡기나",
+     "link": "https://www.joongang.co.kr/article/25491833",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "국제 질서 초불확실성 키운 트럼프의 군사모험주의",
+     "link": "https://www.joongang.co.kr/article/25491832",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "공공기관 지방 이전, 당위만 앞세워선 성공할 수 없다",
+     "link": "https://www.joongang.co.kr/article/25491831",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "탄핵 밀어붙여 놓고 책임질 일 아니라는 여당 대표",
+     "link": "https://www.joongang.co.kr/article/25491483",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "전월세난에도 강남 아파트만 바라보는 대통령",
+     "link": "https://www.joongang.co.kr/article/25491481",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "책임지는 사람 아무도 없는 무안 제주항공 참사 2주기",
+     "link": "https://www.joongang.co.kr/article/25491480",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "[한 컷] 뜨거운 노병",
+     "link": "https://www.joongang.co.kr/article/25491436",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "전작권 전환, 핵심은 대북 억제력이다",
+     "link": "https://www.joongang.co.kr/article/25491830",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "대통령 말대로 이기면 다 해도 되나",
+     "link": "https://www.joongang.co.kr/article/25491829",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "이재명과 윤석열의 평행이론",
+     "link": "https://www.joongang.co.kr/article/25491828",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "이석연 “조희대 탄핵, 2월 안에 헌재 ‘전원일치’ 기각 확신”",
+     "link": "https://www.joongang.co.kr/article/25491826",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "노쇠는 ‘삶의 마지막 단계 진입구’…초고령 여성 66~86% 위험",
+     "link": "https://www.joongang.co.kr/article/25491824",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "무가치함을 지운 어느 시상식의 울림",
+     "link": "https://www.joongang.co.kr/article/25491821",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "코러스, 서강대교를 파라도이 삼아",
+     "link": "https://www.joongang.co.kr/article/25491817",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "헤매고 다닐 준비",
+     "link": "https://www.joongang.co.kr/article/25491816",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "붕괴된 신뢰 자본의 복원과 AI 거버넌스",
+     "link": "https://www.joongang.co.kr/article/25491814",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "선비정신의 수난",
+     "link": "https://www.joongang.co.kr/article/25491779",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
+     "link": "https://www.joongang.co.kr/article/25400758",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
+     "link": "https://www.joongang.co.kr/article/25394046",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "역할 애매한 중수청…이대로는 사건 피해자 부담만 증가한다",
+     "link": "https://www.joongang.co.kr/article/25387011",
+     "pubDate": null,
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "donga",
    "name": "동아일보",
    "lean": "보수",
    "home": "https://www.donga.com/news/Opinion",
-   "items": [],
-   "error": "https://rss.donga.com/editorials.xml… The operation was aborted due to timeout"
+   "items": [
+    {
+     "title": "‘인플레 증세’ 손질… 19년째 묶인 과표 ‘찔끔 조정’으론 부족",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287961/2",
+     "pubDate": "2026-12-29T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "‘붕괴 조짐 경시-무단 계획 변경’이 서소문 고가 참변 불렀다",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287965/2",
+     "pubDate": "2026-12-29T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "불길 뚫고 57명 구조… 올해도 빛난 제복의 헌신",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287963/2",
+     "pubDate": "2026-12-29T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "美, 쿠바 공습… ‘트럼프 남은 2년’ 이런 장면 몇 번 더 보게 될까",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135279998/2",
+     "pubDate": "2026-12-28T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "도움받은 이가 돕는 이로… 우리 사회 데우는 기부의 힘",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135280002/2",
+     "pubDate": "2026-12-28T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "대입-내신 빠진 ‘맹탕’ 백년대계… 4년 허송한 ‘옥상옥’ 국교위",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135280000/2",
+     "pubDate": "2026-12-28T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "[횡설수설/김창덕]좌충우돌 ‘AI 비서’",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287719/2",
+     "pubDate": "2026-12-29T14:18:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[오늘과 내일/윤완준]집권당 대표가 참모장일 수는 없다",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287968/2",
+     "pubDate": "2026-12-29T14:15:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[박상준 칼럼]기만과 증오의 시대, 캠퍼스에서 피어난 새 희망",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287721/2",
+     "pubDate": "2026-12-29T14:12:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[광화문에서/박민우]전세의 월세화가 앞당긴 서울 국평 300만원 시대",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287723/2",
+     "pubDate": "2026-12-29T14:09:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[이원주의 하늘속談]비행기는 서로의 위치를 어떻게 알까",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287538/2",
+     "pubDate": "2026-12-29T14:06:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "AI發 취업난 속 “대면 면접이라도 하고 싶어요”… 美 청년층의 호소[글로벌 현장을 가다/곽도영]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287534/2",
+     "pubDate": "2026-12-29T14:06:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[고양이 눈]주인을 찾습니다",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287714/2",
+     "pubDate": "2026-12-29T14:03:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "알고 보면 사랑[정덕현의 그 영화 이 대사]〈139〉",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287738/2",
+     "pubDate": "2026-12-29T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "돌봄 인력 처우 개선, 보수 인상은 끝이 아닌 시작이다[기고/정석왕]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287548/2",
+     "pubDate": "2026-12-29T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "‘치료 가능한 치매’ 정상압 수두증… 조기 발견과 치료가 중요[이진형의 뇌, 우리 속의 우주]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287546/2",
+     "pubDate": "2026-12-29T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "마음의 체증 풀기[정도언의 마음의 지도]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287540/2",
+     "pubDate": "2026-12-29T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[이철희 칼럼]내치를 외교로 만회할 수 있다는 착각",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135280017/2",
+     "pubDate": "2026-12-28T14:21:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[횡설수설/박용]세계 집값 16개 분기 연속 하락",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135280015/2",
+     "pubDate": "2026-12-28T14:18:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[오늘과 내일/이상훈]고금리 청구서, 이자는 자영업자가 낸다",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261228/135280005/2",
+     "pubDate": "2026-12-28T14:15:00.000Z",
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "hankook",
