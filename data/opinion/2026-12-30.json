@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generatedAt": "2026-12-30T07:34:11.594Z",
+ "generatedAt": "2026-12-30T09:35:30.181Z",
  "debates": [
   {
    "topic": [
@@ -9,16 +9,8 @@
     "가점"
    ],
    "both": true,
-   "papers": 5,
+   "papers": 4,
    "sides": [
-    {
-     "title": "탄핵 밀어붙여 놓고 책임질 일 아니라는 여당 대표",
-     "link": "https://www.joongang.co.kr/article/25491483",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
     {
      "title": "탄핵 결정은 자기 몫, 책임은 남의 몫이라는 與 대표",
      "link": "https://www.chosun.com/opinion/editorial/2026/12/29/AV23ER5D2NAI3I2K2TSEXNV7CU/",
@@ -63,12 +55,12 @@
   },
   {
    "topic": [
-    "트럼프",
     "쿠바",
+    "트럼프",
     "공습"
    ],
    "both": true,
-   "papers": 5,
+   "papers": 4,
    "sides": [
     {
      "title": "美, 쿠바 공습… ‘트럼프 남은 2년’ 이런 장면 몇 번 더 보게 될까",
@@ -76,14 +68,6 @@
      "pubDate": "2026-12-28T14:30:00.000Z",
      "kind": "사설",
      "src": "동아일보",
-     "lean": "보수"
-    },
-    {
-     "title": "국제 질서 초불확실성 키운 트럼프의 군사모험주의",
-     "link": "https://www.joongang.co.kr/article/25491832",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
      "lean": "보수"
     },
     {
@@ -114,35 +98,25 @@
   },
   {
    "topic": [
-    "제주항공",
-    "참사",
-    "2주기"
+    "민심"
    ],
    "both": true,
-   "papers": 3,
+   "papers": 2,
    "sides": [
     {
-     "title": "책임지는 사람 아무도 없는 무안 제주항공 참사 2주기",
-     "link": "https://www.joongang.co.kr/article/25491480",
-     "pubDate": null,
+     "title": "‘거짓말 장관’에 ‘가짜 뉴스’ 대책 지시, 민심에 어깃장 놓나",
+     "link": "https://www.chosun.com/opinion/editorial/2026/12/30/WK3LS5WFFZBNDICA4SB3LNAAUE/",
+     "pubDate": "2026-12-29T15:20:00.000Z",
      "kind": "사설",
-     "src": "중앙일보",
+     "src": "조선일보",
      "lean": "보수"
     },
     {
-     "title": "제주항공 참사 2주기에 사과한 이 대통령, 말뿐이어선 안 될 것",
-     "link": "https://www.khan.co.kr/article/202612291815001/",
-     "pubDate": "2026-12-29T09:15:00.000Z",
+     "title": "[사설 중]이정현 검찰총장 내정자, 민심의 정치 중립 우려 깊이 새기길",
+     "link": "https://www.khan.co.kr/article/202612301816001/",
+     "pubDate": "2026-12-30T09:16:00.000Z",
      "kind": "사설",
      "src": "경향신문",
-     "lean": "진보"
-    },
-    {
-     "title": "제주항공 여객기 참사 2년인데, 진상규명도 안 됐다니",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1294019.html",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
      "lean": "진보"
     }
    ]
@@ -308,128 +282,8 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [
-    {
-     "title": "하필이면 한준호 장관에게 가짜뉴스 대응 맡기나",
-     "link": "https://www.joongang.co.kr/article/25491833",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "국제 질서 초불확실성 키운 트럼프의 군사모험주의",
-     "link": "https://www.joongang.co.kr/article/25491832",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "공공기관 지방 이전, 당위만 앞세워선 성공할 수 없다",
-     "link": "https://www.joongang.co.kr/article/25491831",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "탄핵 밀어붙여 놓고 책임질 일 아니라는 여당 대표",
-     "link": "https://www.joongang.co.kr/article/25491483",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "전월세난에도 강남 아파트만 바라보는 대통령",
-     "link": "https://www.joongang.co.kr/article/25491481",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "책임지는 사람 아무도 없는 무안 제주항공 참사 2주기",
-     "link": "https://www.joongang.co.kr/article/25491480",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "[한 컷] 뜨거운 노병",
-     "link": "https://www.joongang.co.kr/article/25491436",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "전작권 전환, 핵심은 대북 억제력이다",
-     "link": "https://www.joongang.co.kr/article/25491830",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "대통령 말대로 이기면 다 해도 되나",
-     "link": "https://www.joongang.co.kr/article/25491829",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "이재명과 윤석열의 평행이론",
-     "link": "https://www.joongang.co.kr/article/25491828",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "이석연 “조희대 탄핵, 2월 안에 헌재 ‘전원일치’ 기각 확신”",
-     "link": "https://www.joongang.co.kr/article/25491826",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "노쇠는 ‘삶의 마지막 단계 진입구’…초고령 여성 66~86% 위험",
-     "link": "https://www.joongang.co.kr/article/25491824",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "무가치함을 지운 어느 시상식의 울림",
-     "link": "https://www.joongang.co.kr/article/25491821",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "코러스, 서강대교를 파라도이 삼아",
-     "link": "https://www.joongang.co.kr/article/25491817",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "헤매고 다닐 준비",
-     "link": "https://www.joongang.co.kr/article/25491816",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "붕괴된 신뢰 자본의 복원과 AI 거버넌스",
-     "link": "https://www.joongang.co.kr/article/25491814",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "선비정신의 수난",
-     "link": "https://www.joongang.co.kr/article/25491779",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
-     "link": "https://www.joongang.co.kr/article/25400758",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
-     "link": "https://www.joongang.co.kr/article/25394046",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "역할 애매한 중수청…이대로는 사건 피해자 부담만 증가한다",
-     "link": "https://www.joongang.co.kr/article/25387011",
-     "pubDate": null,
-     "kind": "칼럼"
-    }
-   ]
+   "items": [],
+   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
   },
   {
    "id": "donga",
@@ -614,20 +468,32 @@
      "kind": "칼럼"
     },
     {
-     "title": "다 보여준다는 사람",
-     "link": "https://www.hankookilbo.com/news/article/A2026122916250004154",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
      "title": "탄핵 기각돼도 물러나지 않겠다는 여당 대표의 무책임",
      "link": "https://www.hankookilbo.com/news/article/A2026122814420004413",
      "pubDate": null,
      "kind": "칼럼"
     },
     {
+     "title": "눈은 소복이 내리고",
+     "link": "https://www.hankookilbo.com/news/article/A2026123009330005543",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "'판사 김민기'의 진심이 궁금하다",
+     "link": "https://www.hankookilbo.com/news/article/A2026122815230001326",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
      "title": "아버지 무하마드 알리의 고집을 꺾은 딸 라일라",
      "link": "https://www.hankookilbo.com/news/article/A2026122812280002383",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "다 보여준다는 사람",
+     "link": "https://www.hankookilbo.com/news/article/A2026122916250004154",
      "pubDate": null,
      "kind": "칼럼"
     },
@@ -648,12 +514,6 @@
      "link": "https://www.hankookilbo.com/news/article/A2026122814170005167",
      "pubDate": null,
      "kind": "칼럼"
-    },
-    {
-     "title": "수사기관장, 믿음이 자격인가",
-     "link": "https://www.hankookilbo.com/news/article/A2026122814340000130",
-     "pubDate": null,
-     "kind": "칼럼"
     }
    ]
   },
@@ -663,6 +523,12 @@
    "lean": "진보",
    "home": "https://www.hani.co.kr/arti/opinion",
    "items": [
+    {
+     "title": "남북관계 엄혹한 현실 보여준 북 시정연설",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1294394.html",
+     "pubDate": null,
+     "kind": "사설"
+    },
     {
      "title": "드론이 ‘위협’이라는 미국, 세계 이끌 영도력 잃었다",
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1294234.html",
@@ -694,10 +560,10 @@
      "kind": "사설"
     },
     {
-     "title": "제주항공 여객기 참사 2년인데, 진상규명도 안 됐다니",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1294019.html",
+     "title": "아바나항의 되풀이되는 비극 [유레카]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1294388.html",
      "pubDate": null,
-     "kind": "사설"
+     "kind": "칼럼"
     },
     {
      "title": "학생들은 ‘다수는 어디서 멈춰야 하는가’ 묻고 있어 [릴레이 기고]",
@@ -776,12 +642,6 @@
      "link": "https://www.hani.co.kr/arti/opinion/because/1294015.html",
      "pubDate": null,
      "kind": "칼럼"
-    },
-    {
-     "title": "‘일터의 경험’ 가르치는 대학에 ‘학력주의’ 들이대다니 [왜냐면]",
-     "link": "https://www.hani.co.kr/arti/opinion/because/1294014.html",
-     "pubDate": null,
-     "kind": "칼럼"
     }
    ]
   },
@@ -791,6 +651,12 @@
    "lean": "진보",
    "home": "https://www.khan.co.kr/opinion",
    "items": [
+    {
+     "title": "[사설 중]이정현 검찰총장 내정자, 민심의 정치 중립 우려 깊이 새기길",
+     "link": "https://www.khan.co.kr/article/202612301816001/",
+     "pubDate": "2026-12-30T09:16:00.000Z",
+     "kind": "사설"
+    },
     {
      "title": "경주 공무원 캄보디아 구금 사태, 계절노동제 전면 개선 계기 삼아야",
      "link": "https://www.khan.co.kr/article/202612291817001/",
@@ -819,12 +685,6 @@
      "title": "대입 개편 등 난제 빠진 국교위의 ‘맹탕’ 10년 국가교육계획 시안",
      "link": "https://www.khan.co.kr/article/202612281810011/",
      "pubDate": "2026-12-28T09:10:01.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "‘강제할 권한’ 강조한 이 대통령, 지금 필요한 건 국정 신뢰 회복",
-     "link": "https://www.khan.co.kr/article/202612281810001/",
-     "pubDate": "2026-12-28T09:10:00.000Z",
      "kind": "사설"
     },
     {
