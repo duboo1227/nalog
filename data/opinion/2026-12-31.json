@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generatedAt": "2026-12-31T12:57:46.781Z",
+ "generatedAt": "2026-12-31T14:59:28.843Z",
  "debates": [
   {
    "topic": [
@@ -32,40 +32,6 @@
      "pubDate": null,
      "kind": "사설",
      "src": "한겨레",
-     "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "민심",
-    "검찰총장"
-   ],
-   "both": true,
-   "papers": 3,
-   "sides": [
-    {
-     "title": "친정권 검찰총장 후보자 발탁, 공소취소 라인업 완성인가",
-     "link": "https://www.joongang.co.kr/article/25492258",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
-     "title": "‘거짓말 장관’에 ‘가짜 뉴스’ 대책 지시, 민심에 어깃장 놓나",
-     "link": "https://www.chosun.com/opinion/editorial/2026/12/30/WK3LS5WFFZBNDICA4SB3LNAAUE/",
-     "pubDate": "2026-12-29T15:20:00.000Z",
-     "kind": "사설",
-     "src": "조선일보",
-     "lean": "보수"
-    },
-    {
-     "title": "이정현 검찰총장 내정자, 민심의 정치 중립 우려 깊이 새기길",
-     "link": "https://www.khan.co.kr/article/202612301816001/",
-     "pubDate": "2026-12-30T09:16:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
      "lean": "진보"
     }
    ]
@@ -122,27 +88,26 @@
   },
   {
    "topic": [
-    "고독사",
-    "4000명"
+    "민심"
    ],
-   "both": false,
+   "both": true,
    "papers": 2,
    "sides": [
     {
-     "title": "지난해 고독사 4000명 넘어… 외로운 삶이 외로운 죽음으로",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261230/135294468/2",
-     "pubDate": "2026-12-30T14:24:00.000Z",
+     "title": "‘거짓말 장관’에 ‘가짜 뉴스’ 대책 지시, 민심에 어깃장 놓나",
+     "link": "https://www.chosun.com/opinion/editorial/2026/12/30/WK3LS5WFFZBNDICA4SB3LNAAUE/",
+     "pubDate": "2026-12-29T15:20:00.000Z",
      "kind": "사설",
-     "src": "동아일보",
+     "src": "조선일보",
      "lean": "보수"
     },
     {
-     "title": "연 4000명 넘어선 고독사, 국가와 공동체가 돌아봐야 할 세밑",
-     "link": "https://www.hankookilbo.com/news/article/A2026123014120005248",
-     "pubDate": null,
-     "kind": "칼럼",
-     "src": "한국일보",
-     "lean": "중도"
+     "title": "이정현 검찰총장 내정자, 민심의 정치 중립 우려 깊이 새기길",
+     "link": "https://www.khan.co.kr/article/202612301816001/",
+     "pubDate": "2026-12-30T09:16:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
     }
    ]
   }
@@ -189,6 +154,30 @@
      "link": "https://www.chosun.com/opinion/editorial/2026/12/30/UUKXN2ME45GKBPM2RJPDWJYHQM/",
      "pubDate": "2026-12-29T15:00:00.000Z",
      "kind": "사설"
+    },
+    {
+     "title": "[朝鮮칼럼] 86세대 넘어선 26세대… 대한민국 희망을 보았다",
+     "link": "https://www.chosun.com/opinion/chosun_column/2026/12/31/7N5WQQHZJFDYDPB7P6N4IFMPHE/",
+     "pubDate": "2026-12-31T14:55:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[특파원 리포트] ‘거짓말 말자’ 새해 다짐하며",
+     "link": "https://www.chosun.com/opinion/correspondent_column/2026/12/31/EPBLFSFF3JEYXG6FEQPCT7TZDI/",
+     "pubDate": "2026-12-31T14:35:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[동서남북] 한 번도 경험 못한 국가유산청장",
+     "link": "https://www.chosun.com/opinion/dongseonambuk/2026/12/31/5JW7HI5DPZBNHDJ7IOAWAARJEY/",
+     "pubDate": "2026-12-31T14:37:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[팀 알퍼의 런던 Eye] [68] 1월의 금주 캠페인",
+     "link": "https://www.chosun.com/opinion/specialist_column/2026/12/31/EGDHAGIH7BHZJNKS7ETEIRYBIE/",
+     "pubDate": "2026-12-31T14:36:00.000Z",
+     "kind": "칼럼"
     },
     {
      "title": "[만물상] 하늘을 나는 羊",
@@ -249,30 +238,6 @@
      "link": "https://www.chosun.com/opinion/specialist_column/2026/12/30/J3EBGKJ5HRCLRA3Z6TO3STBTBA/",
      "pubDate": "2026-12-30T14:33:00.000Z",
      "kind": "칼럼"
-    },
-    {
-     "title": "[만물상] AI發 ‘최후의 날’과 벙커",
-     "link": "https://www.chosun.com/opinion/manmulsang/2026/12/30/L6TPQALFSVD33IOV3XBBG5V6WE/",
-     "pubDate": "2026-12-30T12:12:18.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[태평로] 떠나길 거부하는 86세대의 마지막 추태",
-     "link": "https://www.chosun.com/opinion/taepyeongro/2026/12/29/5UGGX7BBXJCLXOQQNADZ6NEFDA/",
-     "pubDate": "2026-12-29T14:36:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[김철중의 생로병사] 1400억 상금 걸린 ‘회춘술’ 대회, 75세를 55세로 돌려라",
-     "link": "https://www.chosun.com/opinion/essay/2026/12/29/UGPGDPYHVREULLLKT2FKNNHKTU/",
-     "pubDate": "2026-12-29T14:31:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[기고] 선진국형 한국인 2030세대가 기성 세대에 ‘절차’를 묻는다",
-     "link": "https://www.chosun.com/opinion/contribution/2026/12/29/W2RIPI55GNFFVOROTWJ5DDB5YY/",
-     "pubDate": "2026-12-29T14:33:00.000Z",
-     "kind": "칼럼"
     }
    ]
   },
@@ -281,256 +246,16 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [
-    {
-     "title": "친정권 검찰총장 후보자 발탁, 공소취소 라인업 완성인가",
-     "link": "https://www.joongang.co.kr/article/25492258",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "민생 법안 처리 못 하는 여당, 탄핵 무리수 결자해지해야",
-     "link": "https://www.joongang.co.kr/article/25492256",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "서울 잔류 산은 노조의 정치인 후원설, 진실 규명해야",
-     "link": "https://www.joongang.co.kr/article/25492252",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "하필이면 한준호 장관에게 가짜뉴스 대응 맡기나",
-     "link": "https://www.joongang.co.kr/article/25491833",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "국제 질서 초불확실성 키운 트럼프의 군사모험주의",
-     "link": "https://www.joongang.co.kr/article/25491832",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "공공기관 지방 이전, 당위만 앞세워선 성공할 수 없다",
-     "link": "https://www.joongang.co.kr/article/25491831",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "[한 컷] 집으로 가는 길",
-     "link": "https://www.joongang.co.kr/article/25492197",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "대통령 권한 vs 주권자 권력",
-     "link": "https://www.joongang.co.kr/article/25492250",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "힘은 평화를 만들까",
-     "link": "https://www.joongang.co.kr/article/25492247",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "헌재의 ‘외국인 정치활동 원칙적 허용’과 파장",
-     "link": "https://www.joongang.co.kr/article/25492246",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "윤상현 “대법원장 지킨다며 대법 판결 부인, 국민 납득하겠나”",
-     "link": "https://www.joongang.co.kr/article/25492242",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "‘말산업 등’으로 묶어 한국원자력안전재단 옮긴다는 정부",
-     "link": "https://www.joongang.co.kr/article/25492239",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "아아! 그리운 선비여!士者國之寶 儒爲席上珍(사자국지보 유위석상진)",
-     "link": "https://www.joongang.co.kr/article/25492237",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "대‘해줘체’의 시대",
-     "link": "https://www.joongang.co.kr/article/25492235",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "일본차 아성 흔드는 중국 전기차 립프로깅",
-     "link": "https://www.joongang.co.kr/article/25492232",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "그라쿠스 형제와 어머니 코르넬리아",
-     "link": "https://www.joongang.co.kr/article/25492229",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "(361) 태산에 올라앉아",
-     "link": "https://www.joongang.co.kr/article/25492227",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
-     "link": "https://www.joongang.co.kr/article/25400758",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
-     "link": "https://www.joongang.co.kr/article/25394046",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "역할 애매한 중수청…이대로는 사건 피해자 부담만 증가한다",
-     "link": "https://www.joongang.co.kr/article/25387011",
-     "pubDate": null,
-     "kind": "칼럼"
-    }
-   ]
+   "items": [],
+   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
   },
   {
    "id": "donga",
    "name": "동아일보",
    "lean": "보수",
    "home": "https://www.donga.com/news/Opinion",
-   "items": [
-    {
-     "title": "‘돌맹이’ 아닌 ‘모두의 대통령’ 다짐 다시 새겨야",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261230/135294466/2",
-     "pubDate": "2026-12-30T14:30:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "수출 1조 달러 잔치 속 재계 경고 ‘축배보다 각성과 분발을’",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261230/135294470/2",
-     "pubDate": "2026-12-30T14:27:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "지난해 고독사 4000명 넘어… 외로운 삶이 외로운 죽음으로",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261230/135294468/2",
-     "pubDate": "2026-12-30T14:24:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "‘인플레 증세’ 손질… 19년째 묶인 과표 ‘찔끔 조정’으론 부족",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287961/2",
-     "pubDate": "2026-12-29T14:30:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "‘붕괴 조짐 경시-무단 계획 변경’이 서소문 고가 참변 불렀다",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287965/2",
-     "pubDate": "2026-12-29T14:27:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "불길 뚫고 57명 구조… 올해도 빛난 제복의 헌신",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287963/2",
-     "pubDate": "2026-12-29T14:24:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "[횡설수설/이정은]“구찌 최상위 고객들은 미쳤다”",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261230/135294477/2",
-     "pubDate": "2026-12-30T14:18:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[김형석 칼럼]민주주의에 역행하는 정치나 국가는 성공하지 못한다",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261230/135294481/2",
-     "pubDate": "2026-12-30T14:15:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[오늘과 내일/홍수영]올해 당신의 세금이 이런 데 쓰였습니다",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261230/135294473/2",
-     "pubDate": "2026-12-30T14:12:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[광화문에서/이새샘]2차 공공기관 지방 이전… 정주여건 개선 로드맵부터",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261230/135294483/2",
-     "pubDate": "2026-12-30T14:09:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[고양이 눈]겨울의 맛",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261230/135294479/2",
-     "pubDate": "2026-12-30T14:03:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "말에 대한 책임[이은화의 미술시간]〈455〉",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261230/135294463/2",
-     "pubDate": "2026-12-30T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "용산 연병장에서 시작해 과천까지… ‘도시 대중 오락’ 경마의 발전[염복규의 경성, 서울의 기원]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261230/135294423/2",
-     "pubDate": "2026-12-30T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "가격 남용 규제 확대의 함정[기고/홍대식]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261230/135294392/2",
-     "pubDate": "2026-12-30T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[횡설수설/김창덕]좌충우돌 ‘AI 비서’",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287719/2",
-     "pubDate": "2026-12-29T14:18:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[오늘과 내일/윤완준]집권당 대표가 참모장일 수는 없다",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287968/2",
-     "pubDate": "2026-12-29T14:15:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[박상준 칼럼]기만과 증오의 시대, 캠퍼스에서 피어난 새 희망",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287721/2",
-     "pubDate": "2026-12-29T14:12:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[광화문에서/박민우]전세의 월세화가 앞당긴 서울 국평 300만원 시대",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287723/2",
-     "pubDate": "2026-12-29T14:09:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[이원주의 하늘속談]비행기는 서로의 위치를 어떻게 알까",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287538/2",
-     "pubDate": "2026-12-29T14:06:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "AI發 취업난 속 “대면 면접이라도 하고 싶어요”… 美 청년층의 호소[글로벌 현장을 가다/곽도영]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261229/135287534/2",
-     "pubDate": "2026-12-29T14:06:00.000Z",
-     "kind": "칼럼"
-    }
-   ]
+   "items": [],
+   "error": "https://rss.donga.com/editorials.xml… The operation was aborted due to timeout"
   },
   {
    "id": "hankook",
