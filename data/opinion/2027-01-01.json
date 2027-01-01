@@ -1,7 +1,40 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2027-01-01T09:57:32.868Z",
+ "generatedAt": "2027-01-01T11:07:16.578Z",
  "debates": [
+  {
+   "topic": [
+    "YTN"
+   ],
+   "both": true,
+   "papers": 3,
+   "sides": [
+    {
+     "title": "자신들이 만든 ‘2인 체제’ 문제 삼아 YTN 민영화 뒤집기",
+     "link": "https://www.chosun.com/opinion/editorial/2027/01/01/IHFCJFSN6VGSFCOWJKT27F7I7Q/",
+     "pubDate": "2026-12-31T15:00:00.000Z",
+     "kind": "사설",
+     "src": "조선일보",
+     "lean": "보수"
+    },
+    {
+     "title": "유진의 YTN 최대주주 취소, 권력의 방송장악 시도 다신 없어야",
+     "link": "https://www.khan.co.kr/article/202612311833001/",
+     "pubDate": "2026-12-31T09:33:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    },
+    {
+     "title": "‘유진 YTN 인수’ 직권취소, 후속 조처 서둘러야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1294562.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
   {
    "topic": [
     "양극화",
@@ -9,16 +42,8 @@
     "다짐한"
    ],
    "both": true,
-   "papers": 4,
+   "papers": 3,
    "sides": [
-    {
-     "title": "전국 선거 없는 2027년… ‘고용 연장-연금 개혁’ 골든타임",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300790/2",
-     "pubDate": "2026-12-31T14:24:00.000Z",
-     "kind": "사설",
-     "src": "동아일보",
-     "lean": "보수"
-    },
     {
      "title": "제주대 학생들이 보여준 ‘진짜 탄핵’의 원칙",
      "link": "https://www.chosun.com/opinion/editorial/2026/12/31/PYSO2V33MFEBDNUKNHDUPX5BRY/",
@@ -63,39 +88,6 @@
   },
   {
    "topic": [
-    "YTN"
-   ],
-   "both": true,
-   "papers": 3,
-   "sides": [
-    {
-     "title": "자신들이 만든 ‘2인 체제’ 문제 삼아 YTN 민영화 뒤집기",
-     "link": "https://www.chosun.com/opinion/editorial/2027/01/01/IHFCJFSN6VGSFCOWJKT27F7I7Q/",
-     "pubDate": "2026-12-31T15:00:00.000Z",
-     "kind": "사설",
-     "src": "조선일보",
-     "lean": "보수"
-    },
-    {
-     "title": "유진의 YTN 최대주주 취소, 권력의 방송장악 시도 다신 없어야",
-     "link": "https://www.khan.co.kr/article/202612311833001/",
-     "pubDate": "2026-12-31T09:33:00.000Z",
-     "kind": "사설",
-     "src": "경향신문",
-     "lean": "진보"
-    },
-    {
-     "title": "‘유진 YTN 인수’ 직권취소, 후속 조처 서둘러야",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1294562.html",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
-     "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
     "증시"
    ],
    "both": true,
@@ -116,58 +108,6 @@
      "kind": "사설",
      "src": "한겨레",
      "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "후보자",
-    "공소취소"
-   ],
-   "both": false,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "친정권 검찰총장 후보자 발탁, 공소취소 라인업 완성인가",
-     "link": "https://www.joongang.co.kr/article/25492258",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
-     "title": "논란의 첫 공소청장 후보자, 대통령 공소취소 없다 약속부터",
-     "link": "https://www.hankookilbo.com/news/article/A2026123015560005320",
-     "pubDate": null,
-     "kind": "칼럼",
-     "src": "한국일보",
-     "lean": "중도"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "고독사",
-    "4000명"
-   ],
-   "both": false,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "지난해 고독사 4000명 넘어… 외로운 삶이 외로운 죽음으로",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261230/135294468/2",
-     "pubDate": "2026-12-30T14:24:00.000Z",
-     "kind": "사설",
-     "src": "동아일보",
-     "lean": "보수"
-    },
-    {
-     "title": "연 4000명 넘어선 고독사, 국가와 공동체가 돌아봐야 할 세밑",
-     "link": "https://www.hankookilbo.com/news/article/A2026123014120005248",
-     "pubDate": null,
-     "kind": "칼럼",
-     "src": "한국일보",
-     "lean": "중도"
     }
    ]
   }
@@ -306,256 +246,16 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [
-    {
-     "title": "‘민주주의 새 주인’ 알린 26세대, 대한민국의 희망이다",
-     "link": "https://www.joongang.co.kr/article/25492592",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "갈라파고스 규제에 멈춰 선 디지털 금융 혁신",
-     "link": "https://www.joongang.co.kr/article/25492591",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "친정권 검찰총장 후보자 발탁, 공소취소 라인업 완성인가",
-     "link": "https://www.joongang.co.kr/article/25492258",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "민생 법안 처리 못 하는 여당, 탄핵 무리수 결자해지해야",
-     "link": "https://www.joongang.co.kr/article/25492256",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "서울 잔류 산은 노조의 정치인 후원설, 진실 규명해야",
-     "link": "https://www.joongang.co.kr/article/25492252",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "하필이면 한준호 장관에게 가짜뉴스 대응 맡기나",
-     "link": "https://www.joongang.co.kr/article/25491833",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "[한 컷] 덕분에 따뜻합니다",
-     "link": "https://www.joongang.co.kr/article/25492559",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "집단적 환각에 빠진 정치인들",
-     "link": "https://www.joongang.co.kr/article/25492590",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "새해의 소망, 새해의 망상",
-     "link": "https://www.joongang.co.kr/article/25492589",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "18년 전 미네르바 사건이 던지는 질문",
-     "link": "https://www.joongang.co.kr/article/25492588",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "권력자가 절박함·진정성 안 보이면 구조개혁은 언감생심",
-     "link": "https://www.joongang.co.kr/article/25492587",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "우리의 등 떠미는 진보, 과연 선이기만 한 걸까",
-     "link": "https://www.joongang.co.kr/article/25492585",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "존엄한 삶의 권리와 웰다잉 국가책임제",
-     "link": "https://www.joongang.co.kr/article/25492584",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "우리가 본 것은 과연 진실일까",
-     "link": "https://www.joongang.co.kr/article/25492581",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "화장하는 남자들의 문명①",
-     "link": "https://www.joongang.co.kr/article/25492580",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "활명수와 민음사",
-     "link": "https://www.joongang.co.kr/article/25492568",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
-     "link": "https://www.joongang.co.kr/article/25400758",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
-     "link": "https://www.joongang.co.kr/article/25394046",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "역할 애매한 중수청…이대로는 사건 피해자 부담만 증가한다",
-     "link": "https://www.joongang.co.kr/article/25387011",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "순기능보다 역기능 커진 전세, 질서 있는 퇴장 정책 펴야",
-     "link": "https://www.joongang.co.kr/article/25379591",
-     "pubDate": null,
-     "kind": "칼럼"
-    }
-   ]
+   "items": [],
+   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
   },
   {
    "id": "donga",
    "name": "동아일보",
    "lean": "보수",
    "home": "https://www.donga.com/news/Opinion",
-   "items": [
-    {
-     "title": "불확실한 세계, 양극단의 정치",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300788/2",
-     "pubDate": "2026-12-31T14:30:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "심상찮은 ‘AI 체르노빌 징후’… 정부-기업 준비돼 있나",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300792/2",
-     "pubDate": "2026-12-31T14:27:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "전국 선거 없는 2027년… ‘고용 연장-연금 개혁’ 골든타임",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300790/2",
-     "pubDate": "2026-12-31T14:24:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "‘돌맹이’ 아닌 ‘모두의 대통령’ 다짐 다시 새겨야",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261230/135294466/2",
-     "pubDate": "2026-12-30T14:30:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "수출 1조 달러 잔치 속 재계 경고 ‘축배보다 각성과 분발을’",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261230/135294470/2",
-     "pubDate": "2026-12-30T14:27:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "지난해 고독사 4000명 넘어… 외로운 삶이 외로운 죽음으로",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261230/135294468/2",
-     "pubDate": "2026-12-30T14:24:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "[횡설수설/박희창]인턴 위한 인턴",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300575/2",
-     "pubDate": "2026-12-31T14:18:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[동아시론/조원빈]87년 체제 40년, 헌정 위기를 넘어 새로운 공화국의 질서로",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300577/2",
-     "pubDate": "2026-12-31T14:15:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[오늘과 내일/한상준]”도움은 갚는 것이 아니라 나누는 것“",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300783/2",
-     "pubDate": "2026-12-31T14:12:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[광화문에서/김도형]車 운반선 호황의 역설… 한국 車에 드리운 그늘",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300579/2",
-     "pubDate": "2026-12-31T14:09:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[고양이 눈]생명의 힘",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300572/2",
-     "pubDate": "2026-12-31T14:06:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[이진한의 메디컬리포트]제2의 보라매병원 사건으로 번지나",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300422/2",
-     "pubDate": "2026-12-31T14:03:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "지금을 아껴라[이준식의 한시 한 수]〈400〉",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300785/2",
-     "pubDate": "2026-12-31T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "전통시장의 비상한 지혜, 함께 만든 맛있는 고깃집[김도언의 너희가 노포를 아느냐]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300507/2",
-     "pubDate": "2026-12-31T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "대학 소멸시대의 과제[기고/임정묵]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300509/2",
-     "pubDate": "2026-12-31T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[HBR 인사이트]디지털 혁신 앞서려면 기술에 능숙한 직원과 적극 소통하라",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300517/2",
-     "pubDate": "2026-12-31T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "바다 밑 줄무늬가 말하는 독도의 기원[기고/최한진]",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300416/2",
-     "pubDate": "2026-12-31T14:00:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[횡설수설/이정은]“구찌 최상위 고객들은 미쳤다”",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261230/135294477/2",
-     "pubDate": "2026-12-30T14:18:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[김형석 칼럼]민주주의에 역행하는 정치나 국가는 성공하지 못한다",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261230/135294481/2",
-     "pubDate": "2026-12-30T14:15:00.000Z",
-     "kind": "칼럼"
-    },
-    {
-     "title": "[오늘과 내일/홍수영]올해 당신의 세금이 이런 데 쓰였습니다",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261230/135294473/2",
-     "pubDate": "2026-12-30T14:12:00.000Z",
-     "kind": "칼럼"
-    }
-   ]
+   "items": [],
+   "error": "https://rss.donga.com/editorials.xml… The operation was aborted due to timeout"
   },
   {
    "id": "hankook",
@@ -624,12 +324,6 @@
      "kind": "칼럼"
     },
     {
-     "title": "연 4000명 넘어선 고독사, 국가와 공동체가 돌아봐야 할 세밑",
-     "link": "https://www.hankookilbo.com/news/article/A2026123014120005248",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
      "title": "묵묵히 일하는 이들에게 박수를",
      "link": "https://www.hankookilbo.com/news/article/A2026123017390003779",
      "pubDate": null,
@@ -650,6 +344,12 @@
     {
      "title": "5000 턱걸이로 끝난 올해 증시, 정책 실패 되풀이 없어야",
      "link": "https://www.hankookilbo.com/news/article/A2026123015170000654",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "연 4000명 넘어선 고독사, 국가와 공동체가 돌아봐야 할 세밑",
+     "link": "https://www.hankookilbo.com/news/article/A2026123014120005248",
      "pubDate": null,
      "kind": "칼럼"
     }
