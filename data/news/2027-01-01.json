@@ -1,34 +1,45 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2027-01-01T01:54:58.727Z",
+ "generatedAt": "2027-01-01T03:55:41.232Z",
  "core": [
   {
-   "title": "2026년 수출 1조1931억달러로 68％ 증가…역대 사상 최대",
-   "link": "https://www.joongang.co.kr/article/25492628",
-   "src": "중앙일보",
-   "pubDate": "2027-01-01T00:01:43.000Z",
+   "title": "작년 수출 1조1931억 달러 ‘세계 4위’…반도체가 끌고갔다",
+   "link": "https://www.donga.com/news/Economy/article/all/20270101/135301828/1",
+   "src": "동아일보",
+   "pubDate": "2027-01-01T01:44:55.000Z",
    "papers": [
     "중앙일보",
     "매일경제",
     "조선일보",
+    "동아일보",
     "한국경제",
     "서울경제",
     "연합뉴스"
    ],
-   "n": 6,
+   "n": 7,
    "top": true,
    "excl": false,
-   "score": 22.5,
+   "score": 24,
    "why": [
-    "6개 신문",
-    "메인 3",
+    "7개 신문",
+    "메인 4",
     "거시"
    ],
    "more": [
     {
+     "src": "중앙일보",
+     "title": "2026년 수출 1조1931억달러로 68％ 증가…역대 사상 최대",
+     "link": "https://www.joongang.co.kr/article/25492628"
+    },
+    {
      "src": "매일경제",
      "title": "[속보] 작년 수출 1조1931억달러로 68％ 증가…사상 최대",
      "link": "https://www.mk.co.kr/news/economy/12247628"
+    },
+    {
+     "src": "조선일보",
+     "title": "작년 수출, 1조1931억달러 ‘사상 최대’...수출 4강 눈 앞",
+     "link": "https://www.chosun.com/economy/economy_general/2027/01/01/JPUN6ZFQCVBDHDH73KJ6EQDVMM/"
     },
     {
      "src": "조선일보",
@@ -54,14 +65,9 @@
      "src": "서울경제",
      "title": "지난해 수출 1조 1931억弗 사상 최대 반도체 한 품목이 6년 전 韓 총수출 추월",
      "link": "https://www.sedaily.com/article/20133377"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "작년 수출, 역대 최대 1조1천931억달러…세계 4위 전망(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20270101023952003?section=economy/all"
     }
    ],
-   "_size": 8
+   "_size": 11
   },
   {
    "title": "10개월간 묶어둔 휘발유 최고가격, 오늘 푼다",
@@ -260,33 +266,6 @@
    "_size": 2
   },
   {
-   "title": "[속보] 작년 무역수지 역대 최대…4048억달러 흑자",
-   "link": "https://www.hankyung.com/article/2027010147377",
-   "src": "한국경제",
-   "pubDate": "2027-01-01T00:07:20.000Z",
-   "papers": [
-    "한국경제",
-    "연합뉴스"
-   ],
-   "n": 2,
-   "top": true,
-   "excl": false,
-   "score": 7.5,
-   "why": [
-    "2개 신문",
-    "메인 1",
-    "거시"
-   ],
-   "more": [
-    {
-     "src": "연합뉴스",
-     "title": "[속보] 작년 무역수지 역대 최대 4천48억달러 흑자",
-     "link": "https://www.yna.co.kr/view/AKR20270101025600003"
-    }
-   ],
-   "_size": 2
-  },
-  {
    "title": "정용진 회장, 트럼프와 네 번째 만남…마러라고 신년맞이 행사는 처음",
    "link": "https://www.donga.com/news/Economy/article/all/20261231/135298613/1",
    "src": "동아일보",
@@ -315,17 +294,12 @@
      "link": "https://www.chosun.com/international/us/2027/01/01/ZYYU7ZHEUZB57NLKYZPKQIBAQI/"
     },
     {
-     "src": "조선일보",
-     "title": "정용진, 트럼프 신년행사 참석한다",
-     "link": "https://www.chosun.com/economy/2027/01/01/UB2OJ4ZZCBF3NHDIHKOGQ3WT7M/"
-    },
-    {
      "src": "동아일보",
      "title": "정용진, 트럼프 마러라고 신년맞이 행사 참석",
      "link": "https://www.donga.com/news/Economy/article/all/20261231/135300177/2"
     }
    ],
-   "_size": 5
+   "_size": 4
   },
   {
    "title": "삼성전자·SK하이닉스 中 공장 장비 반입… 美 승인 갱신 불투명",
@@ -383,6 +357,32 @@
     }
    ],
    "_size": 2
+  },
+  {
+   "title": "오유경 식약처장 “AI로 신약 허가 앞당기고 K바이오 수출 지원”",
+   "link": "https://www.sedaily.com/article/20133140",
+   "src": "서울경제",
+   "pubDate": "2026-12-31T22:00:05.000Z",
+   "papers": [
+    "조선일보",
+    "서울경제"
+   ],
+   "n": 2,
+   "top": false,
+   "excl": false,
+   "score": 5.5,
+   "why": [
+    "2개 신문",
+    "거시"
+   ],
+   "more": [
+    {
+     "src": "조선일보",
+     "title": "[신년사] 오유경 식약처장 “AI로 허가 단축…K바이오·뷰티·푸드 성장 지원”",
+     "link": "https://www.chosun.com/economy/science/2027/01/01/GY4GMZJSGZSGCZJRGFQWCMTGMQ/"
+    }
+   ],
+   "_size": 2
   }
  ],
  "sources": [
@@ -396,8 +396,8 @@
      "title": "2026년 수출 1조1931억달러로 68％ 증가…역대 사상 최대",
      "link": "https://www.joongang.co.kr/article/25492628",
      "pubDate": "2027-01-01T00:01:43.000Z",
-     "n": 6,
-     "score": 22.5
+     "n": 7,
+     "score": 24
     },
     {
      "title": "10개월간 묶어둔 휘발유 최고가격, 오늘 푼다",
@@ -559,8 +559,8 @@
      "title": "2026년 수출 1조1931억달러로 68％ 증가…역대 사상 최대",
      "link": "https://www.joongang.co.kr/article/25492628",
      "pubDate": "2027-01-01T00:01:43.000Z",
-     "n": 6,
-     "score": 22.5
+     "n": 7,
+     "score": 24
     }
    ],
    "topsFrom": "page",
@@ -577,8 +577,8 @@
      "title": "[속보] 작년 수출 1조1931억달러로 68％ 증가…사상 최대",
      "link": "https://www.mk.co.kr/news/economy/12247628",
      "pubDate": "2027-01-01T00:03:39.000Z",
-     "n": 6,
-     "score": 22.5
+     "n": 7,
+     "score": 24
     },
     {
      "title": "“오늘부터 전세대출 꽉 막힌다”…서울 아파트 실거주 안 한 1주택자 규제 강화",
@@ -746,49 +746,49 @@
      "link": "https://www.mk.co.kr/news/economy/12246826",
      "pubDate": "2026-12-31T03:14:42.000Z",
      "n": 1,
-     "score": 1.5
+     "score": 0
     },
     {
      "title": "고령화가 기회로…생보협회, 연금·요양사업 키우고 수익 다변화",
      "link": "https://www.mk.co.kr/news/economy/12246818",
      "pubDate": "2026-12-31T02:37:30.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "손보업계 새해 화두는 수익성…실손보험 손질·신사업 발굴 나선다",
      "link": "https://www.mk.co.kr/news/economy/12246817",
      "pubDate": "2026-12-31T02:36:19.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "이동철 여신협회장 “스테이블코인·AI 결제 새 성장동력으로”",
      "link": "https://www.mk.co.kr/news/economy/12246815",
      "pubDate": "2026-12-31T02:34:08.000Z",
      "n": 1,
-     "score": 0.8
+     "score": -0.7
     },
     {
      "title": "이동철 여신금융협회장 “생산적 금융 대전환과 디지털 혁신, 새로운 성장 기회”",
      "link": "https://www.mk.co.kr/news/economy/12246813",
      "pubDate": "2026-12-31T02:31:27.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "박종복 은행연합회장 “국민과 경제, 은행이 함께 성장하는 선순환 만들어야”",
      "link": "https://www.mk.co.kr/news/economy/12246810",
      "pubDate": "2026-12-31T02:29:29.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "“1000만원도 빌리기 어려웠는데”…새해 은행 대출 빗장 열린다",
      "link": "https://www.mk.co.kr/news/economy/12246774",
      "pubDate": "2026-12-31T01:56:50.000Z",
      "n": 1,
-     "score": 0
+     "score": -1.5
     },
     {
      "title": "[속보]새해 혼인신고 부부에 100만원…지방 국립대 신입생 등록금 무료",
@@ -937,11 +937,81 @@
    "via": "rss",
    "items": [
     {
+     "title": "강신철 국방장관, 새해 첫날 KF-21 지휘비행… 군 대비태세 점검",
+     "link": "https://www.chosun.com/economy/economy_general/2027/01/01/MM3TSNTCGYZTCOJQMYZDMMZYGE/",
+     "pubDate": "2027-01-01T03:37:00.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "재산 34조 이재용 세계 부호 95위... 반도체 호황에 58단계 올라",
+     "link": "https://www.chosun.com/economy/industry-company/2027/01/01/2T226237YFDLBEKO6UUPXDBQYQ/",
+     "pubDate": "2027-01-01T03:23:35.000Z",
+     "n": 1,
+     "score": 0.8
+    },
+    {
+     "title": "배곧신도시 한복판 59㎡ 풀옵션 단기임대…복층·투룸에 조망 좋아",
+     "link": "https://www.chosun.com/economy/realty/2027/01/01/GQ2TGYZTMVRTSMBZGA4GEN3DG4/",
+     "pubDate": "2027-01-01T02:55:05.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "서울서 만원으로 해결되는 외식 메뉴는 3개 뿐...고물가에 ‘슬림 다이닝’ 유행 전망",
+     "link": "https://www.chosun.com/economy/economy_general/2027/01/01/YYF7DM72EFAPNEB2BXNEDIN2VI/",
+     "pubDate": "2027-01-01T02:47:16.000Z",
+     "n": 1,
+     "score": 2.5
+    },
+    {
+     "title": "[2027 신년사] 정재헌 SKT 사장 “통신·AI 결합으로 AI 시장 선점”",
+     "link": "https://www.chosun.com/economy/tech_it/2027/01/01/HE2TGMBQMNRGGNZRGAYTIMDGMY/",
+     "pubDate": "2027-01-01T02:32:56.000Z",
+     "n": 1,
+     "score": 0.8
+    },
+    {
+     "title": "드리블하는 테슬라 로봇, 안에 사람 들어있는줄...",
+     "link": "https://www.chosun.com/economy/tech_it/2027/01/01/WJG5QQCS4BHSLPM7VEPBA6NDRM/",
+     "pubDate": "2027-01-01T02:20:09.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "공정위원장 “과징금 상한 선진국 수준으로” “담합, 독과점 집중 감시”",
+     "link": "https://www.chosun.com/economy/economy_general/2027/01/01/O2YI27GFL5EI3F6YHEIVPIBIDU/",
+     "pubDate": "2027-01-01T02:18:26.000Z",
+     "n": 1,
+     "score": 1.5
+    },
+    {
+     "title": "장동혁 “임기 반드시 채울 것”… 한동훈 재징계도 시사",
+     "link": "https://www.chosun.com/economy/economy_general/2027/01/01/MEZWIZRUMJSWEOBSMY3WEZBVMQ/",
+     "pubDate": "2027-01-01T02:03:48.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "작년 수출, 1조1931억달러 ‘사상 최대’...수출 4강 눈 앞",
+     "link": "https://www.chosun.com/economy/economy_general/2027/01/01/JPUN6ZFQCVBDHDH73KJ6EQDVMM/",
+     "pubDate": "2027-01-01T01:57:10.000Z",
+     "n": 7,
+     "score": 24
+    },
+    {
      "title": "‘입장료 330만원’ 트럼프의 마러라고 파티… 거기서 포착된 정용진 회장",
      "link": "https://www.chosun.com/international/us/2027/01/01/ZYYU7ZHEUZB57NLKYZPKQIBAQI/",
      "pubDate": "2027-01-01T01:47:49.000Z",
      "n": 3,
      "score": 6
+    },
+    {
+     "title": "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임",
+     "link": "https://www.chosun.com/economy/tech_it/2027/01/01/MI4DEOJZGNQTOM3GHA2TIN3DGE/",
+     "pubDate": "2027-01-01T01:38:00.000Z",
+     "n": 2,
+     "score": 3
     },
     {
      "title": "[2027 신년사] 박정원 두산 회장 “적기 투자로 AI 시대 성장 기반 공고히”",
@@ -958,13 +1028,6 @@
      "score": 0.8
     },
     {
-     "title": "지난해 수출 1조1931억달러 ‘역대 최대’…세계 4위 전망",
-     "link": "https://www.chosun.com/economy/economy_general/2027/01/01/MFRWIOJZMM4TCNJUME3WEYRWMQ/",
-     "pubDate": "2027-01-01T01:12:03.000Z",
-     "n": 6,
-     "score": 22.5
-    },
-    {
      "title": "기름값 7개월째 하락… 이란전쟁 이후 최저",
      "link": "https://www.chosun.com/economy/industry-company/2027/01/01/MZRDCMDDGI3DKZTBGJRTCOBSGI/",
      "pubDate": "2027-01-01T00:40:56.000Z",
@@ -979,22 +1042,22 @@
      "score": 3
     },
     {
-     "title": "달러 2015년 이후 최대 강세...유로·엔 밀릴 때 원화는 반도체 호황에 8.5% 절상",
+     "title": "달러 2015년 이후 최대 강세... 유로·엔 밀릴 때 원화는 반도체 호황에 8.5% 절상",
      "link": "https://www.chosun.com/economy/money/2027/01/01/YKERS5RUBNHNFIOQQZKD33TXSU/",
      "pubDate": "2027-01-01T00:12:21.000Z",
      "n": 2,
      "score": 7.5
     },
     {
-     "title": "홍지선 국토장관 “공공기관 2차 이전 차질 없이”…신년 5대 과제 중 첫째로 꼽아",
-     "link": "https://www.chosun.com/economy/real_estate/2027/01/01/XOQP6276NVATJKALVGRHE6QGLA/",
+     "title": "[2027 신년사] 공정위원장 “네이버-두나무 합병 불허, 경쟁당국 본연의 역할한 것”",
+     "link": "https://www.chosun.com/economy/economy_general/2027/01/01/HE2TONLGHAZGKOLBGAYTGMBSHE/",
      "pubDate": "2027-01-01T00:00:00.000Z",
      "n": 1,
      "score": 1.5
     },
     {
-     "title": "[2027 신년사] 공정위원장 “네이버-두나무 합병 불허, 경쟁당국 본연의 역할한 것”",
-     "link": "https://www.chosun.com/economy/economy_general/2027/01/01/HE2TONLGHAZGKOLBGAYTGMBSHE/",
+     "title": "홍지선 국토장관 “공공기관 2차 이전 차질 없이”…신년 5대 과제 중 첫째로 꼽아",
+     "link": "https://www.chosun.com/economy/real_estate/2027/01/01/XOQP6276NVATJKALVGRHE6QGLA/",
      "pubDate": "2027-01-01T00:00:00.000Z",
      "n": 1,
      "score": 1.5
@@ -1028,13 +1091,6 @@
      "score": 0
     },
     {
-     "title": "[2027 정치 캘린더] 상반기 조희대 탄핵·강릉 보궐, 하반기 총선 공천 경쟁",
-     "link": "https://www.chosun.com/economy/economy_general/2027/01/01/GZQWKN3CHA2TGM3BGY4TMNJXMQ/",
-     "pubDate": "2026-12-31T21:00:01.000Z",
-     "n": 1,
-     "score": 0
-    },
-    {
      "title": "“佛 마트 냉장고 해킹 남 일 아냐”… 노후 장비·유지보수 부실 韓 산업설비도 ‘보안 경고등’",
      "link": "https://www.chosun.com/economy/tech_it/2027/01/01/GRSDKZTBGJTGEZRTMNSGMZBXGM/",
      "pubDate": "2026-12-31T21:00:01.000Z",
@@ -1049,18 +1105,25 @@
      "score": 0
     },
     {
+     "title": "[2027 정치 캘린더] 상반기 조희대 탄핵·강릉 보궐, 하반기 총선 공천 경쟁",
+     "link": "https://www.chosun.com/economy/economy_general/2027/01/01/GZQWKN3CHA2TGM3BGY4TMNJXMQ/",
+     "pubDate": "2026-12-31T21:00:01.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
+     "title": "뇌물비리로 부산저축은행 파산시킨 36만평 캄코시티..피해자 구제 먼 길",
+     "link": "https://www.chosun.com/economy/realty/realestate_finance/2027/01/01/G42WKMTDMRRTQMJRGNRWEOBZGY/",
+     "pubDate": "2026-12-31T21:00:00.000Z",
+     "n": 1,
+     "score": 0
+    },
+    {
      "title": "'30% 폭락' 반포 대장 아파트, 고령자 양도세 회피 매물까지 쏟아진다",
      "link": "https://www.chosun.com/economy/realty/redevelop/2027/01/01/MY3TSZBYMM2DGMDDHEZGGYJVMY/",
      "pubDate": "2026-12-31T21:00:00.000Z",
      "n": 1,
      "score": 1.5
-    },
-    {
-     "title": "HUG 보증 가입했는데 644억 떼일 위기…동두천서 무슨 일이",
-     "link": "https://www.chosun.com/economy/realty/realestate_news/2027/01/01/HAYWMYZRGMYWKYLDHE4WINBUHA/",
-     "pubDate": "2026-12-31T21:00:00.000Z",
-     "n": 1,
-     "score": 0
     },
     {
      "title": "'가평~원주' 28분 시대..리조트·전원주택·물류센터 지각변동",
@@ -1091,8 +1154,8 @@
      "score": 0
     },
     {
-     "title": "뇌물비리로 부산저축은행 파산시킨 36만평 캄코시티..피해자 구제 먼 길",
-     "link": "https://www.chosun.com/economy/realty/realestate_finance/2027/01/01/G42WKMTDMRRTQMJRGNRWEOBZGY/",
+     "title": "HUG 보증 가입했는데 644억 떼일 위기…동두천서 무슨 일이",
+     "link": "https://www.chosun.com/economy/realty/realestate_news/2027/01/01/HAYWMYZRGMYWKYLDHE4WINBUHA/",
      "pubDate": "2026-12-31T21:00:00.000Z",
      "n": 1,
      "score": 0
@@ -1154,18 +1217,18 @@
      "score": 10.5
     },
     {
-     "title": "윤영미 한국소비자원장",
-     "link": "https://www.chosun.com/economy/economy_general/2027/01/01/3LGMUSLD25E5RBUPCCTVAME2IQ/",
-     "pubDate": "2026-12-31T15:42:00.000Z",
-     "n": 2,
-     "score": 3
-    },
-    {
      "title": "김선동 ‘아마존 연구상’",
      "link": "https://www.chosun.com/economy/science/2027/01/01/PBMK6IITUNEO3PYBBXMXNIIXWM/",
      "pubDate": "2026-12-31T15:42:00.000Z",
      "n": 1,
      "score": 0
+    },
+    {
+     "title": "윤영미 한국소비자원장",
+     "link": "https://www.chosun.com/economy/economy_general/2027/01/01/3LGMUSLD25E5RBUPCCTVAME2IQ/",
+     "pubDate": "2026-12-31T15:42:00.000Z",
+     "n": 2,
+     "score": 3
     },
     {
      "title": "미지의 천체 찾고, 난치병 치료제 설계… AI가 ‘과학 시계’ 앞당긴다",
@@ -1480,7 +1543,7 @@
    ],
    "topsFrom": "page",
    "added": 48,
-   "kept": 29
+   "kept": 38
   },
   {
    "id": "donga",
@@ -1489,11 +1552,18 @@
    "via": "rss",
    "items": [
     {
-     "title": "반도체 호황에 날개 단 수출…세계 수출국 4위 고지",
-     "link": "https://www.donga.com/news/Economy/article/all/20270101/135301828/1",
-     "pubDate": "2027-01-01T01:44:55.000Z",
+     "title": "“퇴직 후 지게차 자격증 땄어요”…의류사업가 출신 60대 여성의 인생2막 [다시현역]",
+     "link": "https://www.donga.com/news/Economy/article/all/20261231/135275471/2",
+     "pubDate": "2027-01-01T02:00:00.000Z",
      "n": 1,
-     "score": 2.5
+     "score": 0
+    },
+    {
+     "title": "작년 수출 1조1931억 달러 ‘세계 4위’…반도체가 끌고갔다",
+     "link": "https://www.donga.com/news/Economy/article/all/20270101/135301828/1",
+     "pubDate": "2027-01-01T01:44:00.000Z",
+     "n": 7,
+     "score": 24
     },
     {
      "title": "LG전자 베스트샵 인천본점, ‘리뉴얼 오픈 1주년’ 기념 행사 연다",
@@ -1549,14 +1619,14 @@
      "link": "https://www.donga.com/news/Economy/article/all/20270101/135301345/1",
      "pubDate": "2026-12-31T23:05:00.000Z",
      "n": 1,
-     "score": 0
+     "score": 2
     },
     {
      "title": "중국에 판 韓 반도체 장비, 수리도 美 허락받아야 하나",
      "link": "https://www.donga.com/news/Inter/article/all/20270101/135301340/1",
      "pubDate": "2026-12-31T23:04:00.000Z",
      "n": 1,
-     "score": 0.8
+     "score": 2.8
     },
     {
      "title": "[새해 달라지는 것] 생산적금융 ISA 상반기 출시…연 4.5% 민생지킴크레딧 신설",
@@ -1619,7 +1689,7 @@
      "link": "https://www.donga.com/news/Society/article/all/20261231/135300748/2",
      "pubDate": "2026-12-31T16:40:00.000Z",
      "n": 1,
-     "score": 2
+     "score": 0
     },
     {
      "title": "전국 주택 인허가 1년새 20% 감소, 역대 최저",
@@ -1640,7 +1710,7 @@
      "link": "https://www.donga.com/news/Economy/article/all/20261231/135300102/2",
      "pubDate": "2026-12-31T15:30:00.000Z",
      "n": 1,
-     "score": 4.5
+     "score": 2.5
     },
     {
      "title": "금값, 새해에는 오를까",
@@ -1703,7 +1773,7 @@
      "link": "https://www.donga.com/news/Economy/article/all/20261231/135300094/2",
      "pubDate": "2026-12-31T15:30:00.000Z",
      "n": 1,
-     "score": 2.8
+     "score": 0.8
     },
     {
      "title": "청년 年 최대 1400만원 월세 세액공제… 우리아이자립펀드 출시",
@@ -1869,30 +1939,30 @@
    ],
    "tops": [
     {
-     "title": "한은 “1월 물가 3%안팎 상승” 고금리까지 이중고",
-     "link": "https://www.donga.com/news/Economy/article/all/20261231/135300102/2",
-     "pubDate": "2026-12-31T15:30:00.000Z",
-     "n": 1,
-     "score": 4.5
+     "title": "작년 수출 1조1931억 달러 ‘세계 4위’…반도체가 끌고갔다",
+     "link": "https://www.donga.com/news/Economy/article/all/20270101/135301828/1",
+     "pubDate": "2027-01-01T01:44:55.000Z",
+     "n": 7,
+     "score": 24
     },
     {
-     "title": "“평범한 노후생활에 月202만원 필요”… 국민연금 수급은 평균 71만원 그쳐",
-     "link": "https://www.donga.com/news/Society/article/all/20261231/135300748/2",
-     "pubDate": "2026-12-31T16:40:00.000Z",
+     "title": "글로벌 IB들이 꼽은 2027년 투자 승부처는 전력망·광통신·헬스케어",
+     "link": "https://www.donga.com/news/Economy/article/all/20270101/135301345/1",
+     "pubDate": "2026-12-31T23:05:00.000Z",
      "n": 1,
      "score": 2
     },
     {
-     "title": "발목잡힌 中공장 장비 반입, 속 타는 K반도체",
-     "link": "https://www.donga.com/news/Economy/article/all/20261231/135300094/2",
-     "pubDate": "2026-12-31T15:30:00.000Z",
+     "title": "중국에 판 韓 반도체 장비, 수리도 美 허락받아야 하나",
+     "link": "https://www.donga.com/news/Inter/article/all/20270101/135301340/1",
+     "pubDate": "2026-12-31T23:04:42.000Z",
      "n": 1,
      "score": 2.8
     }
    ],
    "topsFrom": "page",
    "added": 48,
-   "kept": 9
+   "kept": 10
   },
   {
    "id": "hankyung",
@@ -1905,7 +1975,7 @@
      "link": "https://www.hankyung.com/article/2027010147377",
      "pubDate": "2027-01-01T00:07:20.000Z",
      "n": 2,
-     "score": 7.5
+     "score": 5.5
     },
     {
      "title": "[속보] 12월 반도체 수출 745억달러…월간 첫 700달러 돌파",
@@ -1932,8 +2002,8 @@
      "title": "작년 수출 1조1931억달러로 68％ 증가…사상 최대",
      "link": "https://www.hankyung.com/article/2027010147237",
      "pubDate": "2027-01-01T00:01:09.000Z",
-     "n": 6,
-     "score": 22.5
+     "n": 7,
+     "score": 24
     },
     {
      "title": "삼성전자는 하루 1조씩 버는데…내 지갑만 얇아진 이유 [박종관의 정책관통]",
@@ -2195,18 +2265,11 @@
      "pubDate": "2026-12-31T08:28:59.000Z",
      "n": 1,
      "score": 4.5
-    },
-    {
-     "title": "[속보] 작년 무역수지 역대 최대…4048억달러 흑자",
-     "link": "https://www.hankyung.com/article/2027010147377",
-     "pubDate": "2027-01-01T00:07:20.000Z",
-     "n": 2,
-     "score": 7.5
     }
    ],
    "topsFrom": "page",
-   "added": 36,
-   "kept": 6
+   "added": 35,
+   "kept": 7
   },
   {
    "id": "sedaily",
@@ -2225,8 +2288,8 @@
      "title": "지난해 수출 1조 1931억弗 사상 최대 반도체 한 품목이 6년 전 韓 총수출 추월",
      "link": "https://www.sedaily.com/article/20133377",
      "pubDate": "2027-01-01T00:32:08.000Z",
-     "n": 6,
-     "score": 22.5
+     "n": 7,
+     "score": 24
     },
     {
      "title": "연소득 40% 올라도…올해 주담대 5500만원 덜 나온다",
@@ -2262,6 +2325,13 @@
      "pubDate": "2026-12-31T23:00:05.000Z",
      "n": 1,
      "score": 0
+    },
+    {
+     "title": "트럼프, 캐나다 車관세 35%로 인상...“韓도 미국서 막대한 흑자”",
+     "link": "https://www.sedaily.com/article/20133364",
+     "pubDate": "2026-12-31T22:36:44.000Z",
+     "n": 1,
+     "score": 1.5
     },
     {
      "title": "반토막 난 서버용 D램 현물가 급락세 진정…재고 조정 막바지",
@@ -2647,8 +2717,8 @@
      "title": "지난해 수출 1조 1931억弗 사상 최대 반도체 한 품목이 6년 전 韓 총수출 추월",
      "link": "https://www.sedaily.com/article/20133377",
      "pubDate": "2027-01-01T00:32:08.000Z",
-     "n": 6,
-     "score": 22.5
+     "n": 7,
+     "score": 24
     },
     {
      "title": "서울 집값 하락 전환했지만 주택 공급 확대 ‘숙제’",
@@ -2659,8 +2729,8 @@
     }
    ],
    "topsFrom": "page",
-   "added": 46,
-   "kept": 14
+   "added": 44,
+   "kept": 17
   },
   {
    "id": "yna",
@@ -2683,6 +2753,20 @@
      "score": 0
     },
     {
+     "title": "[신년사] SK 최태원 \"기회 맞물려 더 큰 성장 이끄는 AI 플라이휠 돌려야\"",
+     "link": "https://www.yna.co.kr/view/AKR20270101028900003",
+     "pubDate": "2027-01-01T01:14:15.000Z",
+     "n": 1,
+     "score": 0.8
+    },
+    {
+     "title": "노태문 삼성전자 사장, 전자정보통신산업진흥회장 취임",
+     "link": "https://www.yna.co.kr/view/AKR20270101030600003",
+     "pubDate": "2027-01-01T01:10:52.000Z",
+     "n": 2,
+     "score": 3
+    },
+    {
      "title": "[신년사] 나명석 프랜차이즈협회장 \"윤리경영 뿌리내리도록 노력할 것\"",
      "link": "https://www.yna.co.kr/view/AKR20270101026600030",
      "pubDate": "2027-01-01T00:56:51.000Z",
@@ -2701,7 +2785,7 @@
      "link": "https://www.yna.co.kr/view/AKR20270101025600003",
      "pubDate": "2027-01-01T00:05:55.000Z",
      "n": 2,
-     "score": 7.5
+     "score": 5.5
     },
     {
      "title": "[속보] 12월 반도체 수출 745억달러…월간 첫 700억달러 돌파",
@@ -3224,30 +3308,30 @@
    ],
    "tops": [
     {
-     "title": "작년 수출, 역대 최대 1조1천931억달러…세계 4위 전망(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20270101023952003?section=economy/all",
-     "pubDate": "2027-01-01T01:41:11.000Z",
-     "n": 6,
-     "score": 22.5
+     "title": "작년 수출 1조2천억달러·세계 4위 반열…12월 역대 최대로 마감(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20270101023953003?section=economy/all",
+     "pubDate": "2027-01-01T02:54:16.000Z",
+     "n": 7,
+     "score": 24
     },
     {
-     "title": "[신년사] SK 최태원 \"기회 맞물려 더 큰 성장 이끄는 AI 플라이휠 돌려야\"",
-     "link": "https://www.yna.co.kr/view/AKR20270101028900003?section=economy/all",
-     "pubDate": "2027-01-01T01:14:15.000Z",
+     "title": "日 대형은행들, AI 해킹 대응해 필요없는 고객정보 폐기하기로",
+     "link": "https://www.yna.co.kr/view/AKR20270101038200073?section=economy/all",
+     "pubDate": "2027-01-01T02:50:13.000Z",
      "n": 1,
      "score": 2.8
     },
     {
-     "title": "노태문 삼성전자 사장, 전자정보통신산업진흥회장 취임",
-     "link": "https://www.yna.co.kr/view/AKR20270101030600003?section=economy/all",
-     "pubDate": "2027-01-01T01:10:52.000Z",
+     "title": "반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나",
+     "link": "https://www.yna.co.kr/view/AKR20270101032500003?section=economy/all",
+     "pubDate": "2027-01-01T02:14:45.000Z",
      "n": 1,
-     "score": 2
+     "score": 4.5
     }
    ],
    "topsFrom": "page",
    "added": 50,
-   "kept": 34
+   "kept": 36
   }
  ]
 }
