@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generatedAt": "2027-01-01T15:09:13.149Z",
+ "generatedAt": "2027-01-01T17:29:44.139Z",
  "debates": [
   {
    "topic": [
@@ -47,11 +47,11 @@
   {
    "topic": [
     "양극화",
-    "다짐한",
-    "2027년"
+    "2027년",
+    "다짐한"
    ],
    "both": true,
-   "papers": 3,
+   "papers": 4,
    "sides": [
     {
      "title": "전국 선거 없는 2027년… ‘고용 연장-연금 개혁’ 골든타임",
@@ -67,6 +67,14 @@
      "pubDate": "2027-01-01T14:24:00.000Z",
      "kind": "사설",
      "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "2027년 한반도 정세…득보다 실이 큰 선택 안 된다",
+     "link": "https://www.joongang.co.kr/article/25492740",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
      "lean": "보수"
     },
     {
@@ -88,31 +96,6 @@
     {
      "title": "‘통합’ 다짐한 대통령, 대화·타협 정치 길 터야",
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1294696.html",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
-     "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "증시"
-   ],
-   "both": true,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "환호가 절망으로, ‘증시의 정치화’가 낳은 롤러코스피",
-     "link": "https://www.chosun.com/opinion/editorial/2026/12/31/TOPUTF6Z5NAB7CD74GAEOC6UIA/",
-     "pubDate": "2026-12-30T15:10:00.000Z",
-     "kind": "사설",
-     "src": "조선일보",
-     "lean": "보수"
-    },
-    {
-     "title": "롤러코스터 탄 증시, 새해엔 기본으로 돌아가야",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1294401.html",
      "pubDate": null,
      "kind": "사설",
      "src": "한겨레",
@@ -154,6 +137,24 @@
    "home": "https://www.chosun.com/opinion/",
    "items": [
     {
+     "title": "외환위기 30년, 일찍 터뜨린 ‘샴페인의 저주’ 잊지 말아야",
+     "link": "https://www.chosun.com/opinion/editorial/2027/01/02/H2IIT3XVYJC2JFLB6SHFW6NCBU/",
+     "pubDate": "2027-01-01T15:20:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "국민 70% “北 무력 도발 가능성” 근거 없는 불안 아니다",
+     "link": "https://www.chosun.com/opinion/editorial/2027/01/02/3THAGAEN4BGLVKOWLP4GULADKE/",
+     "pubDate": "2027-01-01T15:10:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "“탄핵 싸움에 모든 걸 걸자” 與 대표부터 ‘모든 것’ 걸기를",
+     "link": "https://www.chosun.com/opinion/editorial/2027/01/02/7ZQRS3ERSBAMNJYXTVU65L2GKE/",
+     "pubDate": "2027-01-01T15:09:58.000Z",
+     "kind": "사설"
+    },
+    {
      "title": "“李 정권서 왜 남편이 감옥에 있나” 이화영 아내의 말 뜻",
      "link": "https://www.chosun.com/opinion/editorial/2027/01/01/Y3DJ7V7I65AGZAWJXXQQ77WERY/",
      "pubDate": "2026-12-31T15:20:00.000Z",
@@ -169,24 +170,6 @@
      "title": "자신들이 만든 ‘2인 체제’ 문제 삼아 YTN 민영화 뒤집기",
      "link": "https://www.chosun.com/opinion/editorial/2027/01/01/IHFCJFSN6VGSFCOWJKT27F7I7Q/",
      "pubDate": "2026-12-31T15:00:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "제주대 학생들이 보여준 ‘진짜 탄핵’의 원칙",
-     "link": "https://www.chosun.com/opinion/editorial/2026/12/31/PYSO2V33MFEBDNUKNHDUPX5BRY/",
-     "pubDate": "2026-12-30T15:00:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "“죽었다 깨어나도 기각 못한다”던 탄핵안, 헌재는 “모두 보완하라”",
-     "link": "https://www.chosun.com/opinion/editorial/2026/12/31/625JATJPSFG4DJ6IFWHT3GB6H4/",
-     "pubDate": "2026-12-30T15:20:00.000Z",
-     "kind": "사설"
-    },
-    {
-     "title": "환호가 절망으로, ‘증시의 정치화’가 낳은 롤러코스피",
-     "link": "https://www.chosun.com/opinion/editorial/2026/12/31/TOPUTF6Z5NAB7CD74GAEOC6UIA/",
-     "pubDate": "2026-12-30T15:10:00.000Z",
      "kind": "사설"
     },
     {
@@ -264,6 +247,12 @@
    "home": "https://www.joongang.co.kr/opinion",
    "items": [
     {
+     "title": "2027년 한반도 정세…득보다 실이 큰 선택 안 된다",
+     "link": "https://www.joongang.co.kr/article/25492740",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
      "title": "‘민주주의 새 주인’ 알린 26세대, 대한민국의 희망이다",
      "link": "https://www.joongang.co.kr/article/25492592",
      "pubDate": null,
@@ -294,14 +283,44 @@
      "kind": "사설"
     },
     {
-     "title": "하필이면 한준호 장관에게 가짜뉴스 대응 맡기나",
-     "link": "https://www.joongang.co.kr/article/25491833",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
      "title": "[한 컷] 덕분에 따뜻합니다",
      "link": "https://www.joongang.co.kr/article/25492559",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "‘진짜 성장’을 소망하며",
+     "link": "https://www.joongang.co.kr/article/25492738",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "내가 부러워할 나의 자화상",
+     "link": "https://www.joongang.co.kr/article/25492737",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "꿈꾸던 어른이 되지 않더라도 송구영신",
+     "link": "https://www.joongang.co.kr/article/25492736",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "새해를 맞이하는 법",
+     "link": "https://www.joongang.co.kr/article/25492734",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "[신경진의 민감(敏感) 중국어] 상안",
+     "link": "https://www.joongang.co.kr/article/25492733",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "드라이 재뉴어리",
+     "link": "https://www.joongang.co.kr/article/25492731",
      "pubDate": null,
      "kind": "칼럼"
     },
@@ -342,44 +361,8 @@
      "kind": "칼럼"
     },
     {
-     "title": "우리가 본 것은 과연 진실일까",
-     "link": "https://www.joongang.co.kr/article/25492581",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "화장하는 남자들의 문명①",
-     "link": "https://www.joongang.co.kr/article/25492580",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "활명수와 민음사",
-     "link": "https://www.joongang.co.kr/article/25492568",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
      "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
      "link": "https://www.joongang.co.kr/article/25400758",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "쿠팡 청문회가 드러낸 기술과 권력의 오만...이젠 소비자가 바꿔야 한다",
-     "link": "https://www.joongang.co.kr/article/25394046",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "역할 애매한 중수청…이대로는 사건 피해자 부담만 증가한다",
-     "link": "https://www.joongang.co.kr/article/25387011",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "순기능보다 역기능 커진 전세, 질서 있는 퇴장 정책 펴야",
-     "link": "https://www.joongang.co.kr/article/25379591",
      "pubDate": null,
      "kind": "칼럼"
     }
