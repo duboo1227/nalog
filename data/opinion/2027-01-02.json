@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generatedAt": "2027-01-02T10:25:01.837Z",
+ "generatedAt": "2027-01-02T12:26:33.669Z",
  "debates": [
   {
    "topic": [
@@ -47,11 +47,11 @@
   {
    "topic": [
     "양극화",
-    "2027년",
-    "다짐한"
+    "다짐한",
+    "2027년"
    ],
    "both": true,
-   "papers": 4,
+   "papers": 3,
    "sides": [
     {
      "title": "전국 선거 없는 2027년… ‘고용 연장-연금 개혁’ 골든타임",
@@ -67,14 +67,6 @@
      "pubDate": "2027-01-01T14:24:00.000Z",
      "kind": "사설",
      "src": "동아일보",
-     "lean": "보수"
-    },
-    {
-     "title": "2027년 한반도 정세…득보다 실이 큰 선택 안 된다",
-     "link": "https://www.joongang.co.kr/article/25492740",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
      "lean": "보수"
     },
     {
@@ -96,31 +88,6 @@
     {
      "title": "‘통합’ 다짐한 대통령, 대화·타협 정치 길 터야",
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1294696.html",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "한겨레",
-     "lean": "진보"
-    }
-   ]
-  },
-  {
-   "topic": [
-    "민주주"
-   ],
-   "both": true,
-   "papers": 2,
-   "sides": [
-    {
-     "title": "‘민주주의 새 주인’ 알린 26세대, 대한민국의 희망이다",
-     "link": "https://www.joongang.co.kr/article/25492592",
-     "pubDate": null,
-     "kind": "사설",
-     "src": "중앙일보",
-     "lean": "보수"
-    },
-    {
-     "title": "‘87 항쟁’ 40년, 더 넓고 깊은 민주주의로 나아가야",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1294573.html",
      "pubDate": null,
      "kind": "사설",
      "src": "한겨레",
@@ -245,128 +212,8 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [
-    {
-     "title": "2027년 한반도 정세…득보다 실이 큰 선택 안 된다",
-     "link": "https://www.joongang.co.kr/article/25492740",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "‘민주주의 새 주인’ 알린 26세대, 대한민국의 희망이다",
-     "link": "https://www.joongang.co.kr/article/25492592",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "갈라파고스 규제에 멈춰 선 디지털 금융 혁신",
-     "link": "https://www.joongang.co.kr/article/25492591",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "친정권 검찰총장 후보자 발탁, 공소취소 라인업 완성인가",
-     "link": "https://www.joongang.co.kr/article/25492258",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "민생 법안 처리 못 하는 여당, 탄핵 무리수 결자해지해야",
-     "link": "https://www.joongang.co.kr/article/25492256",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "서울 잔류 산은 노조의 정치인 후원설, 진실 규명해야",
-     "link": "https://www.joongang.co.kr/article/25492252",
-     "pubDate": null,
-     "kind": "사설"
-    },
-    {
-     "title": "[한 컷] 덕분에 따뜻합니다",
-     "link": "https://www.joongang.co.kr/article/25492559",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "‘진짜 성장’을 소망하며",
-     "link": "https://www.joongang.co.kr/article/25492738",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "내가 부러워할 나의 자화상",
-     "link": "https://www.joongang.co.kr/article/25492737",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "꿈꾸던 어른이 되지 않더라도 송구영신",
-     "link": "https://www.joongang.co.kr/article/25492736",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "새해를 맞이하는 법",
-     "link": "https://www.joongang.co.kr/article/25492734",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "[신경진의 민감(敏感) 중국어] 상안",
-     "link": "https://www.joongang.co.kr/article/25492733",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "드라이 재뉴어리",
-     "link": "https://www.joongang.co.kr/article/25492731",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "집단적 환각에 빠진 정치인들",
-     "link": "https://www.joongang.co.kr/article/25492590",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "새해의 소망, 새해의 망상",
-     "link": "https://www.joongang.co.kr/article/25492589",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "18년 전 미네르바 사건이 던지는 질문",
-     "link": "https://www.joongang.co.kr/article/25492588",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "권력자가 절박함·진정성 안 보이면 구조개혁은 언감생심",
-     "link": "https://www.joongang.co.kr/article/25492587",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "우리의 등 떠미는 진보, 과연 선이기만 한 걸까",
-     "link": "https://www.joongang.co.kr/article/25492585",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "존엄한 삶의 권리와 웰다잉 국가책임제",
-     "link": "https://www.joongang.co.kr/article/25492584",
-     "pubDate": null,
-     "kind": "칼럼"
-    },
-    {
-     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
-     "link": "https://www.joongang.co.kr/article/25400758",
-     "pubDate": null,
-     "kind": "칼럼"
-    }
-   ]
+   "items": [],
+   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
   },
   {
    "id": "donga",
