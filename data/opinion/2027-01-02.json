@@ -1,14 +1,23 @@
 {
  "date": "2027-01-02",
- "generatedAt": "2027-01-02T01:12:15.765Z",
+ "generatedAt": "2027-01-02T01:59:12.477Z",
  "debates": [
   {
    "topic": [
-    "YTN"
+    "YTN",
+    "없어야"
    ],
    "both": true,
-   "papers": 3,
+   "papers": 4,
    "sides": [
+    {
+     "title": "서해에 中 전략핵잠 기지… 우리 안보 해치는 일은 없어야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20270101/135304188/2",
+     "pubDate": "2027-01-01T14:27:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
     {
      "title": "자신들이 만든 ‘2인 체제’ 문제 삼아 YTN 민영화 뒤집기",
      "link": "https://www.chosun.com/opinion/editorial/2027/01/01/IHFCJFSN6VGSFCOWJKT27F7I7Q/",
@@ -28,6 +37,90 @@
     {
      "title": "‘유진 YTN 인수’ 직권취소, 후속 조처 서둘러야",
      "link": "https://www.hani.co.kr/arti/opinion/editorial/1294562.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "양극화",
+    "2027년",
+    "다짐한"
+   ],
+   "both": true,
+   "papers": 4,
+   "sides": [
+    {
+     "title": "전국 선거 없는 2027년… ‘고용 연장-연금 개혁’ 골든타임",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300790/2",
+     "pubDate": "2026-12-31T14:24:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "양극화 해소에 등장한 ‘기본시리즈’… ‘현금 살포’ 변질 안 된다",
+     "link": "https://www.donga.com/news/Opinion/article/all/20270101/135304186/2",
+     "pubDate": "2027-01-01T14:24:00.000Z",
+     "kind": "사설",
+     "src": "동아일보",
+     "lean": "보수"
+    },
+    {
+     "title": "2027년 한반도 정세…득보다 실이 큰 선택 안 된다",
+     "link": "https://www.joongang.co.kr/article/25492740",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
+     "title": "‘양극화 완화’ 다짐한 이 대통령 신년사, 정교한 정책으로 성과 내야",
+     "link": "https://www.khan.co.kr/article/202701011810001/",
+     "pubDate": "2027-01-01T09:10:00.000Z",
+     "kind": "사설",
+     "src": "경향신문",
+     "lean": "진보"
+    },
+    {
+     "title": "2027년은 한국경제 ‘K자형 양극화’ 극복하는 해로",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1294601.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    },
+    {
+     "title": "‘통합’ 다짐한 대통령, 대화·타협 정치 길 터야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1294696.html",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "한겨레",
+     "lean": "진보"
+    }
+   ]
+  },
+  {
+   "topic": [
+    "민주주"
+   ],
+   "both": true,
+   "papers": 2,
+   "sides": [
+    {
+     "title": "‘민주주의 새 주인’ 알린 26세대, 대한민국의 희망이다",
+     "link": "https://www.joongang.co.kr/article/25492592",
+     "pubDate": null,
+     "kind": "사설",
+     "src": "중앙일보",
+     "lean": "보수"
+    },
+    {
+     "title": "‘87 항쟁’ 40년, 더 넓고 깊은 민주주의로 나아가야",
+     "link": "https://www.hani.co.kr/arti/opinion/editorial/1294573.html",
      "pubDate": null,
      "kind": "사설",
      "src": "한겨레",
@@ -152,16 +245,256 @@
    "name": "중앙일보",
    "lean": "보수",
    "home": "https://www.joongang.co.kr/opinion",
-   "items": [],
-   "error": "page:https://www.joongang.co.kr/opinion/editorial… fetch failed | page:https://www.joongang.co.kr/opinion… fetch failed"
+   "items": [
+    {
+     "title": "2027년 한반도 정세…득보다 실이 큰 선택 안 된다",
+     "link": "https://www.joongang.co.kr/article/25492740",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "‘민주주의 새 주인’ 알린 26세대, 대한민국의 희망이다",
+     "link": "https://www.joongang.co.kr/article/25492592",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "갈라파고스 규제에 멈춰 선 디지털 금융 혁신",
+     "link": "https://www.joongang.co.kr/article/25492591",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "친정권 검찰총장 후보자 발탁, 공소취소 라인업 완성인가",
+     "link": "https://www.joongang.co.kr/article/25492258",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "민생 법안 처리 못 하는 여당, 탄핵 무리수 결자해지해야",
+     "link": "https://www.joongang.co.kr/article/25492256",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "서울 잔류 산은 노조의 정치인 후원설, 진실 규명해야",
+     "link": "https://www.joongang.co.kr/article/25492252",
+     "pubDate": null,
+     "kind": "사설"
+    },
+    {
+     "title": "[한 컷] 덕분에 따뜻합니다",
+     "link": "https://www.joongang.co.kr/article/25492559",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "‘진짜 성장’을 소망하며",
+     "link": "https://www.joongang.co.kr/article/25492738",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "내가 부러워할 나의 자화상",
+     "link": "https://www.joongang.co.kr/article/25492737",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "꿈꾸던 어른이 되지 않더라도 송구영신",
+     "link": "https://www.joongang.co.kr/article/25492736",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "새해를 맞이하는 법",
+     "link": "https://www.joongang.co.kr/article/25492734",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "[신경진의 민감(敏感) 중국어] 상안",
+     "link": "https://www.joongang.co.kr/article/25492733",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "드라이 재뉴어리",
+     "link": "https://www.joongang.co.kr/article/25492731",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "집단적 환각에 빠진 정치인들",
+     "link": "https://www.joongang.co.kr/article/25492590",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "새해의 소망, 새해의 망상",
+     "link": "https://www.joongang.co.kr/article/25492589",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "18년 전 미네르바 사건이 던지는 질문",
+     "link": "https://www.joongang.co.kr/article/25492588",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "권력자가 절박함·진정성 안 보이면 구조개혁은 언감생심",
+     "link": "https://www.joongang.co.kr/article/25492587",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "우리의 등 떠미는 진보, 과연 선이기만 한 걸까",
+     "link": "https://www.joongang.co.kr/article/25492585",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "존엄한 삶의 권리와 웰다잉 국가책임제",
+     "link": "https://www.joongang.co.kr/article/25492584",
+     "pubDate": null,
+     "kind": "칼럼"
+    },
+    {
+     "title": "의료사고, 처벌보다 시스템 개선으로 예방해야",
+     "link": "https://www.joongang.co.kr/article/25400758",
+     "pubDate": null,
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "donga",
    "name": "동아일보",
    "lean": "보수",
    "home": "https://www.donga.com/news/Opinion",
-   "items": [],
-   "error": "https://rss.donga.com/editorials.xml… The operation was aborted due to timeout"
+   "items": [
+    {
+     "title": "다음은 K휴머노이드… ‘제조 한국’ 역량으로 美中 판 뒤집자",
+     "link": "https://www.donga.com/news/Opinion/article/all/20270101/135304184/2",
+     "pubDate": "2027-01-01T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "서해에 中 전략핵잠 기지… 우리 안보 해치는 일은 없어야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20270101/135304188/2",
+     "pubDate": "2027-01-01T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "양극화 해소에 등장한 ‘기본시리즈’… ‘현금 살포’ 변질 안 된다",
+     "link": "https://www.donga.com/news/Opinion/article/all/20270101/135304186/2",
+     "pubDate": "2027-01-01T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "불확실한 세계, 양극단의 정치",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300788/2",
+     "pubDate": "2026-12-31T14:30:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "심상찮은 ‘AI 체르노빌 징후’… 정부-기업 준비돼 있나",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300792/2",
+     "pubDate": "2026-12-31T14:27:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "전국 선거 없는 2027년… ‘고용 연장-연금 개혁’ 골든타임",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300790/2",
+     "pubDate": "2026-12-31T14:24:00.000Z",
+     "kind": "사설"
+    },
+    {
+     "title": "[횡설수설/김재영]다시 연필 쥐는 아이들",
+     "link": "https://www.donga.com/news/Opinion/article/all/20270101/135304233/2",
+     "pubDate": "2027-01-01T14:18:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[동아시론/안세영]양 떼만큼 겹겹인 경제 파고… 30년 전 외환위기 잊었나",
+     "link": "https://www.donga.com/news/Opinion/article/all/20270101/135304235/2",
+     "pubDate": "2027-01-01T14:15:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[오늘과 내일/강유현]고용 연장, 세대 간 일자리 빼앗기 싸움 아니다",
+     "link": "https://www.donga.com/news/Opinion/article/all/20270101/135304191/2",
+     "pubDate": "2027-01-01T14:12:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[광화문에서/황형준]토론 없는 무제한 토론… 개선 논의 시작해야",
+     "link": "https://www.donga.com/news/Opinion/article/all/20270101/135304237/2",
+     "pubDate": "2027-01-01T14:09:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[고양이 눈]눈밭의 삼총사",
+     "link": "https://www.donga.com/news/Opinion/article/all/20270101/135304231/2",
+     "pubDate": "2027-01-01T14:06:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "오늘[박연준의 토요일은 시가 좋아]〈74〉",
+     "link": "https://www.donga.com/news/Opinion/article/all/20270101/135304181/2",
+     "pubDate": "2027-01-01T14:03:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[횡설수설/박희창]인턴 위한 인턴",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300575/2",
+     "pubDate": "2026-12-31T14:18:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[동아시론/조원빈]87년 체제 40년, 헌정 위기를 넘어 새로운 공화국의 질서로",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300577/2",
+     "pubDate": "2026-12-31T14:15:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[오늘과 내일/한상준]”도움은 갚는 것이 아니라 나누는 것“",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300783/2",
+     "pubDate": "2026-12-31T14:12:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[광화문에서/김도형]車 운반선 호황의 역설… 한국 車에 드리운 그늘",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300579/2",
+     "pubDate": "2026-12-31T14:09:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[고양이 눈]생명의 힘",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300572/2",
+     "pubDate": "2026-12-31T14:06:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "[이진한의 메디컬리포트]제2의 보라매병원 사건으로 번지나",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300422/2",
+     "pubDate": "2026-12-31T14:03:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "지금을 아껴라[이준식의 한시 한 수]〈400〉",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300785/2",
+     "pubDate": "2026-12-31T14:00:00.000Z",
+     "kind": "칼럼"
+    },
+    {
+     "title": "전통시장의 비상한 지혜, 함께 만든 맛있는 고깃집[김도언의 너희가 노포를 아느냐]",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300507/2",
+     "pubDate": "2026-12-31T14:00:00.000Z",
+     "kind": "칼럼"
+    }
+   ]
   },
   {
    "id": "hankook",
